@@ -1,0 +1,654 @@
+[
+ {
+  "n": 1,
+  "vo": "The burger on your plate. The chocolate bar. The salt on your fries. One company may have touched all three.",
+  "vis": "a burger, an unwrapped chocolate bar and a salt shaker on a dark evidence table, red strings run from each to one blank index card, lamp light, dark investigative documentary still, warm desk-lamp light, case files, cinematic, photorealistic, film grain, no text, no logos, 16:9",
+  "vis_all": [
+   "a burger, an unwrapped chocolate bar and a salt shaker on a dark evidence table, red strings run from each to one blank index card, lamp light, dark investigative documentary still, warm desk-lamp light, case files, cinematic, photorealistic, film grain, no text, no logos, 16:9",
+   "extreme close up of salt crystals falling onto golden french fries, dramatic dark background, cinematic photorealistic documentary still, moody, film grain, no logos, no brand names, no readable text, 16:9",
+   "a single blank index card pinned at the centre of a cork board with many red strings converging on it, dark investigative documentary still, warm desk-lamp light, case files, cinematic, photorealistic, film grain, no text, no logos, 16:9"
+  ]
+ },
+ {
+  "n": 2,
+  "vo": "Last year, it brought in a hundred and sixty-four billion dollars. More than three times Coca-Cola.",
+  "vis": "an enormous industrial grain elevator complex at dusk, trains of hopper cars below, dramatic sky, cinematic photorealistic documentary still, moody, film grain, no logos, no brand names, no readable text, 16:9",
+  "vis_all": [
+   "an enormous industrial grain elevator complex at dusk, trains of hopper cars below, dramatic sky, cinematic photorealistic documentary still, moody, film grain, no logos, no brand names, no readable text, 16:9",
+   "a bottle-shaped silhouette dwarfed by a towering stack of gold coins on a dark table, dramatic light, cinematic photorealistic documentary still, moody, film grain, no logos, no brand names, no readable text, 16:9"
+  ]
+ },
+ {
+  "n": 3,
+  "vo": "It has no stock ticker. It belongs almost entirely to one family, with twenty-one billionaires.",
+  "vis": "a blank stock exchange ticker board switched off in a dark trading hall, a single empty spot glowing, cinematic photorealistic documentary still, moody, film grain, no logos, no brand names, no readable text, 16:9",
+  "vis_all": [
+   "a blank stock exchange ticker board switched off in a dark trading hall, a single empty spot glowing, cinematic photorealistic documentary still, moody, film grain, no logos, no brand names, no readable text, 16:9",
+   "a long dark wooden family dinner table in an old mansion dining room, many empty chairs, candlelight, no people, cinematic photorealistic documentary still, moody, film grain, no logos, no brand names, no readable text, 16:9"
+  ]
+ },
+ {
+  "n": 4,
+  "vo": "You'd think the brands you know decide what's in your food. Often, they don't. Behind many of them sits a company you rarely hear about. Its name is Cargill.",
+  "vis": "supermarket aisle at night with shelves of colorful generic unbranded packages, empty, eerie fluorescent light, cinematic photorealistic documentary still, moody, film grain, no logos, no brand names, no readable text, 16:9",
+  "vis_all": [
+   "supermarket aisle at night with shelves of colorful generic unbranded packages, empty, eerie fluorescent light, cinematic photorealistic documentary still, moody, film grain, no logos, no brand names, no readable text, 16:9",
+   "a hand pulling a red string that leads behind a supermarket shelf into darkness, cinematic photorealistic documentary still, moody, film grain, no logos, no brand names, no readable text, 16:9, no faces visible",
+   "a case file on a dark desk with a blank label, a handful of wheat grains spilled on it, lamp light, dark investigative documentary still, warm desk-lamp light, case files, cinematic, photorealistic, film grain, no text, no logos, 16:9"
+  ]
+ },
+ {
+  "n": 5,
+  "vo": "By the end of this file, you'll know how one family built it, how it stayed hidden, and what it means for what you pay.",
+  "vis": "a manila case file being opened on a desk, an old map of the American Midwest inside, red pins, a magnifying glass, dark investigative documentary still, warm desk-lamp light, case files, cinematic, photorealistic, film grain, no text, no logos, 16:9",
+  "vis_all": [
+   "a manila case file being opened on a desk, an old map of the American Midwest inside, red pins, a magnifying glass, dark investigative documentary still, warm desk-lamp light, case files, cinematic, photorealistic, film grain, no text, no logos, 16:9",
+   "a supermarket receipt under a magnifying glass on a dark desk, numbers blurred, dark investigative documentary still, warm desk-lamp light, case files, cinematic, photorealistic, film grain, no text, no logos, 16:9"
+  ]
+ },
+ {
+  "n": 6,
+  "vo": "This is the file on Cargill.",
+  "vis": "a dark investigative desk at night, a single thick case file with a blank label, a glass jar of wheat grains beside it, dark investigative documentary still, warm desk-lamp light, case files, cinematic, photorealistic, film grain, no text, no logos, 16:9",
+  "vis_all": [
+   "a dark investigative desk at night, a single thick case file with a blank label, a glass jar of wheat grains beside it, dark investigative documentary still, warm desk-lamp light, case files, cinematic, photorealistic, film grain, no text, no logos, 16:9"
+  ]
+ },
+ {
+  "n": 7,
+  "vo": "Eighteen sixty-five. Conover, Iowa. The Civil War has just ended, and the railroad is pushing west across the prairie.",
+  "vis": "a steam locomotive crossing an endless 1860s Iowa prairie at dawn, tall grass, smoke trail, sepia toned period photograph look, 19th century, cinematic, photorealistic, film grain, no text, no logos, 16:9",
+  "vis_all": [
+   "a steam locomotive crossing an endless 1860s Iowa prairie at dawn, tall grass, smoke trail, sepia toned period photograph look, 19th century, cinematic, photorealistic, film grain, no text, no logos, 16:9",
+   "fresh wooden railroad ties and iron rails disappearing into an empty prairie horizon, sepia toned period photograph look, 19th century, cinematic, photorealistic, film grain, no text, no logos, 16:9"
+  ]
+ },
+ {
+  "n": 8,
+  "vo": "A young man named William Wallace Cargill opens a grain storage business in this frontier town.",
+  "vis": "a small wooden grain warehouse next to a railroad track in an 1860s frontier town, a horse cart with grain sacks, sepia toned period photograph look, 19th century, cinematic, photorealistic, film grain, no text, no logos, 16:9",
+  "vis_all": [
+   "a small wooden grain warehouse next to a railroad track in an 1860s frontier town, a horse cart with grain sacks, sepia toned period photograph look, 19th century, cinematic, photorealistic, film grain, no text, no logos, 16:9",
+   "a young man seen from behind in a 19th century coat standing in the doorway of a wooden warehouse, sepia toned period photograph look, 19th century, cinematic, photorealistic, film grain, no text, no logos, 16:9, no faces visible"
+  ]
+ },
+ {
+  "n": 9,
+  "vo": "The idea is simple. Farmers grow wheat. Trains carry it east. Whoever owns the warehouse in between has the leverage.",
+  "vis": "a farmer's wagon loaded with wheat sacks at a rural railroad depot, 1860s, sepia toned period photograph look, 19th century, cinematic, photorealistic, film grain, no text, no logos, 16:9, no faces visible",
+  "vis_all": [
+   "a farmer's wagon loaded with wheat sacks at a rural railroad depot, 1860s, sepia toned period photograph look, 19th century, cinematic, photorealistic, film grain, no text, no logos, 16:9, no faces visible",
+   "grain pouring from a wooden chute into a freight car, dust in the light, sepia toned period photograph look, 19th century, cinematic, photorealistic, film grain, no text, no logos, 16:9",
+   "a wooden warehouse standing alone between wheat fields and a railroad track, dramatic sky, sepia toned period photograph look, 19th century, cinematic, photorealistic, film grain, no text, no logos, 16:9"
+  ]
+ },
+ {
+  "n": 10,
+  "vo": "Cargill follows the tracks west. In eighteen sixty-seven, his brothers join him, and a new warehouse rises in Lime Springs.",
+  "vis": "an old paper map of Iowa on a desk with a red string following a railroad line north, brass pins, dark investigative documentary still, warm desk-lamp light, case files, cinematic, photorealistic, film grain, no text, no logos, 16:9",
+  "vis_all": [
+   "an old paper map of Iowa on a desk with a red string following a railroad line north, brass pins, dark investigative documentary still, warm desk-lamp light, case files, cinematic, photorealistic, film grain, no text, no logos, 16:9",
+   "a new wooden flat house grain warehouse being built beside rails, workers in the distance, 1867, sepia toned period photograph look, 19th century, cinematic, photorealistic, film grain, no text, no logos, 16:9, no faces visible"
+  ]
+ },
+ {
+  "n": 11,
+  "vo": "The business keeps growing, town by town, across the upper Midwest.",
+  "vis": "a row of wooden country grain elevators along a railroad in a vast flat landscape, early 1900s, sepia toned period photograph look, 19th century, cinematic, photorealistic, film grain, no text, no logos, 16:9",
+  "vis_all": [
+   "a row of wooden country grain elevators along a railroad in a vast flat landscape, early 1900s, sepia toned period photograph look, 19th century, cinematic, photorealistic, film grain, no text, no logos, 16:9"
+  ]
+ },
+ {
+  "n": 12,
+  "vo": "Then, in October nineteen-oh-nine, Cargill falls ill on a trip to Montana. He dies of pneumonia.",
+  "vis": "a passenger train crossing snowy Montana mountains in 1909, grey sky, sepia toned period photograph look, 19th century, cinematic, photorealistic, film grain, no text, no logos, 16:9",
+  "vis_all": [
+   "a passenger train crossing snowy Montana mountains in 1909, grey sky, sepia toned period photograph look, 19th century, cinematic, photorealistic, film grain, no text, no logos, 16:9",
+   "an empty sickbed by a window in an early 1900s room, a doctor's bag on a chair, dim light, sepia toned period photograph look, 19th century, cinematic, photorealistic, film grain, no text, no logos, 16:9"
+  ]
+ },
+ {
+  "n": 13,
+  "vo": "He leaves no will. And his affairs are a tangle of debt.",
+  "vis": "a desk piled with unpaid promissory notes and ledgers in an early 1900s office, an empty chair, sepia toned period photograph look, 19th century, cinematic, photorealistic, film grain, no text, no logos, 16:9",
+  "vis_all": [
+   "a desk piled with unpaid promissory notes and ledgers in an early 1900s office, an empty chair, sepia toned period photograph look, 19th century, cinematic, photorealistic, film grain, no text, no logos, 16:9",
+   "an envelope labelled with a blank wax seal and no will inside, on a dark desk, dark investigative documentary still, warm desk-lamp light, case files, cinematic, photorealistic, film grain, no text, no logos, 16:9"
+  ]
+ },
+ {
+  "n": 14,
+  "vo": "The company his family depends on is about to be liquidated.",
+  "vis": "creditors' silhouettes waiting outside a frosted glass office door in 1909, hats and coats, sepia toned period photograph look, 19th century, cinematic, photorealistic, film grain, no text, no logos, 16:9, no faces visible",
+  "vis_all": [
+   "creditors' silhouettes waiting outside a frosted glass office door in 1909, hats and coats, sepia toned period photograph look, 19th century, cinematic, photorealistic, film grain, no text, no logos, 16:9, no faces visible"
+  ]
+ },
+ {
+  "n": 15,
+  "vo": "One man steps in. John MacMillan, who married Cargill's daughter Edna back in eighteen ninety-five.",
+  "vis": "a polaroid of an early 1900s wedding couple seen from behind walking out of a church, pinned to a cork board, red string, dark investigative documentary still, warm desk-lamp light, case files, cinematic, photorealistic, film grain, no text, no logos, 16:9, no faces visible",
+  "vis_all": [
+   "a polaroid of an early 1900s wedding couple seen from behind walking out of a church, pinned to a cork board, red string, dark investigative documentary still, warm desk-lamp light, case files, cinematic, photorealistic, film grain, no text, no logos, 16:9, no faces visible",
+   "a man in a 1909 suit seen from behind entering a grain company office, morning light, sepia toned period photograph look, 19th century, cinematic, photorealistic, film grain, no text, no logos, 16:9, no faces visible"
+  ]
+ },
+ {
+  "n": 16,
+  "vo": "He takes control, calms the creditors, and issues two point two five million dollars in gold notes. By nineteen fifteen, the debts are paid.",
+  "vis": "ornate early 1900s gold bond certificates stacked on a desk with a fountain pen, sepia toned period photograph look, 19th century, cinematic, photorealistic, film grain, no text, no logos, 16:9",
+  "vis_all": [
+   "ornate early 1900s gold bond certificates stacked on a desk with a fountain pen, sepia toned period photograph look, 19th century, cinematic, photorealistic, film grain, no text, no logos, 16:9",
+   "a ledger page with a final line drawn under the figures, a red PAID stamp beside it, blank numbers, dark investigative documentary still, warm desk-lamp light, case files, cinematic, photorealistic, film grain, no text, no logos, 16:9"
+  ]
+ },
+ {
+  "n": 17,
+  "vo": "From then on, Cargill belongs to two families, the Cargills and the MacMillans. And they would go to great lengths to keep it that way.",
+  "vis": "two old family portrait frames face down on a dark desk joined by a red string, dark investigative documentary still, warm desk-lamp light, case files, cinematic, photorealistic, film grain, no text, no logos, 16:9",
+  "vis_all": [
+   "two old family portrait frames face down on a dark desk joined by a red string, dark investigative documentary still, warm desk-lamp light, case files, cinematic, photorealistic, film grain, no text, no logos, 16:9",
+   "an iron lock on a heavy wooden door of an old company vault, lamp light, cinematic photorealistic documentary still, moody, film grain, no logos, no brand names, no readable text, 16:9"
+  ]
+ },
+ {
+  "n": 18,
+  "vo": "So what does Cargill actually do? In short, it stands between the farm and your fork.",
+  "vis": "a wheat field at golden hour with a modern combine harvester, dust in the air, cinematic photorealistic documentary still, moody, film grain, no logos, no brand names, no readable text, 16:9",
+  "vis_all": [
+   "a wheat field at golden hour with a modern combine harvester, dust in the air, cinematic photorealistic documentary still, moody, film grain, no logos, no brand names, no readable text, 16:9",
+   "a fork resting on an empty white plate at the end of a long dark table, cinematic photorealistic documentary still, moody, film grain, no logos, no brand names, no readable text, 16:9"
+  ]
+ },
+ {
+  "n": 19,
+  "vo": "It buys crops from farmers, stores them, ships them across oceans, and turns them into ingredients for other companies' products.",
+  "vis": "grain trucks lining up at a huge modern grain terminal at dawn, cinematic photorealistic documentary still, moody, film grain, no logos, no brand names, no readable text, 16:9",
+  "vis_all": [
+   "grain trucks lining up at a huge modern grain terminal at dawn, cinematic photorealistic documentary still, moody, film grain, no logos, no brand names, no readable text, 16:9",
+   "a giant bulk carrier ship being loaded with grain at a port at night, floodlights, cinematic photorealistic documentary still, moody, film grain, no logos, no brand names, no readable text, 16:9",
+   "a food processing plant interior with steel tanks and pipes, steam, cold light, cinematic photorealistic documentary still, moody, film grain, no logos, no brand names, no readable text, 16:9"
+  ]
+ },
+ {
+  "n": 20,
+  "vo": "Most of its name never reaches the label. But some of it does.",
+  "vis": "a shelf of generic grocery packages with blank labels, one package highlighted under a magnifying glass, dark investigative documentary still, warm desk-lamp light, case files, cinematic, photorealistic, film grain, no text, no logos, 16:9",
+  "vis_all": [
+   "a shelf of generic grocery packages with blank labels, one package highlighted under a magnifying glass, dark investigative documentary still, warm desk-lamp light, case files, cinematic, photorealistic, film grain, no text, no logos, 16:9"
+  ]
+ },
+ {
+  "n": 21,
+  "vo": "Truvia, the sweetener on caf\u00e9 tables, was developed by Cargill with Coca-Cola and launched in two thousand eight.",
+  "vis": "small paper sweetener packets in a ceramic holder on a cafe table, morning light, packets blank, cinematic photorealistic documentary still, moody, film grain, no logos, no brand names, no readable text, 16:9",
+  "vis_all": [
+   "small paper sweetener packets in a ceramic holder on a cafe table, morning light, packets blank, cinematic photorealistic documentary still, moody, film grain, no logos, no brand names, no readable text, 16:9",
+   "green stevia leaves drying on a wooden tray in a laboratory, white light, cinematic photorealistic documentary still, moody, film grain, no logos, no brand names, no readable text, 16:9"
+  ]
+ },
+ {
+  "n": 22,
+  "vo": "Diamond Crystal salt is a Cargill brand. And when winter comes, Cargill's deicing business sells salt for the roads.",
+  "vis": "a mountain of white salt inside a huge wooden dome storage barn, a front loader, cinematic photorealistic documentary still, moody, film grain, no logos, no brand names, no readable text, 16:9",
+  "vis_all": [
+   "a mountain of white salt inside a huge wooden dome storage barn, a front loader, cinematic photorealistic documentary still, moody, film grain, no logos, no brand names, no readable text, 16:9",
+   "a snowplow truck spreading road salt on a highway at night in a snowstorm, orange lights, cinematic photorealistic documentary still, moody, film grain, no logos, no brand names, no readable text, 16:9"
+  ]
+ },
+ {
+  "n": 23,
+  "vo": "Its Nutrena feed has been in barns since Cargill bought the brand in nineteen forty-five.",
+  "vis": "paper sacks of animal feed stacked in a rustic barn, horses in stalls in the background, warm light, sacks blank, cinematic photorealistic documentary still, moody, film grain, no logos, no brand names, no readable text, 16:9",
+  "vis_all": [
+   "paper sacks of animal feed stacked in a rustic barn, horses in stalls in the background, warm light, sacks blank, cinematic photorealistic documentary still, moody, film grain, no logos, no brand names, no readable text, 16:9"
+  ]
+ },
+ {
+  "n": 24,
+  "vo": "And Cargill is one of four meatpackers that together process about eighty-five percent of America's beef.",
+  "vis": "a massive cattle feedlot from above at dusk, thousands of cattle, dust, cinematic photorealistic documentary still, moody, film grain, no logos, no brand names, no readable text, 16:9",
+  "vis_all": [
+   "a massive cattle feedlot from above at dusk, thousands of cattle, dust, cinematic photorealistic documentary still, moody, film grain, no logos, no brand names, no readable text, 16:9",
+   "refrigerated meat processing plant corridor with hanging hooks, cold blue light, no people, cinematic photorealistic documentary still, moody, film grain, no logos, no brand names, no readable text, 16:9"
+  ]
+ },
+ {
+  "n": 25,
+  "vo": "Zoom out further, and it gets bigger. Cargill is one of four trading houses, nicknamed the A B C D, alongside A D M, Bunge, and Louis Dreyfus.",
+  "vis": "a world map on a dark wall with four red pins and red strings connecting continents, dark investigative documentary still, warm desk-lamp light, case files, cinematic, photorealistic, film grain, no text, no logos, 16:9",
+  "vis_all": [
+   "a world map on a dark wall with four red pins and red strings connecting continents, dark investigative documentary still, warm desk-lamp light, case files, cinematic, photorealistic, film grain, no text, no logos, 16:9",
+   "four blank index cards pinned in a row on a cork board under lamp light, dark investigative documentary still, warm desk-lamp light, case files, cinematic, photorealistic, film grain, no text, no logos, 16:9"
+  ]
+ },
+ {
+  "n": 26,
+  "vo": "Together, according to estimates cited by The Guardian, they handle somewhere between seventy-five and ninety percent of the world's grain trade.",
+  "vis": "a fleet of bulk grain ships anchored in a hazy port at sunset, cinematic photorealistic documentary still, moody, film grain, no logos, no brand names, no readable text, 16:9",
+  "vis_all": [
+   "a fleet of bulk grain ships anchored in a hazy port at sunset, cinematic photorealistic documentary still, moody, film grain, no logos, no brand names, no readable text, 16:9",
+   "a river of golden grain flowing on a conveyor belt into a ship's hold, cinematic photorealistic documentary still, moody, film grain, no logos, no brand names, no readable text, 16:9"
+  ]
+ },
+ {
+  "n": 27,
+  "vo": "Why such a wide range? Because two of the four are private. Nobody outside can see the full numbers.",
+  "vis": "a ledger book closed with a padlock on a dark desk, lamp light, dark investigative documentary still, warm desk-lamp light, case files, cinematic, photorealistic, film grain, no text, no logos, 16:9",
+  "vis_all": [
+   "a ledger book closed with a padlock on a dark desk, lamp light, dark investigative documentary still, warm desk-lamp light, case files, cinematic, photorealistic, film grain, no text, no logos, 16:9"
+  ]
+ },
+ {
+  "n": 28,
+  "vo": "Today, Cargill works in seventy countries with more than a hundred and fifty-five thousand employees.",
+  "vis": "a globe on a dark desk with dozens of small red pins stuck in it, lamp light, dark investigative documentary still, warm desk-lamp light, case files, cinematic, photorealistic, film grain, no text, no logos, 16:9",
+  "vis_all": [
+   "a globe on a dark desk with dozens of small red pins stuck in it, lamp light, dark investigative documentary still, warm desk-lamp light, case files, cinematic, photorealistic, film grain, no text, no logos, 16:9",
+   "workers in hard hats and hi-vis vests walking through a huge grain terminal at dawn, seen from behind, cinematic photorealistic documentary still, moody, film grain, no logos, no brand names, no readable text, 16:9, no faces visible"
+  ]
+ },
+ {
+  "n": 29,
+  "vo": "And here's a detail almost nobody knows. In World War Two, this grain company built ships for the U.S. Navy.",
+  "vis": "a 1940s shipyard on a river with a grey navy tanker hull under construction, cranes, black and white, sepia toned period photograph look, 19th century, cinematic, photorealistic, film grain, no text, no logos, 16:9",
+  "vis_all": [
+   "a 1940s shipyard on a river with a grey navy tanker hull under construction, cranes, black and white, sepia toned period photograph look, 19th century, cinematic, photorealistic, film grain, no text, no logos, 16:9",
+   "a riveted steel hull in a 1940s shipyard, welding sparks, black and white, sepia toned period photograph look, 19th century, cinematic, photorealistic, film grain, no text, no logos, 16:9"
+  ]
+ },
+ {
+  "n": 30,
+  "vo": "At a shipyard in Savage, Minnesota, Cargill built eighteen ships, mostly gasoline tankers, plus four towboats. At its peak, about three and a half thousand people worked there.",
+  "vis": "a grey 1940s navy tanker being launched sideways into a narrow river, crowds watching from afar, black and white, sepia toned period photograph look, 19th century, cinematic, photorealistic, film grain, no text, no logos, 16:9, no faces visible",
+  "vis_all": [
+   "a grey 1940s navy tanker being launched sideways into a narrow river, crowds watching from afar, black and white, sepia toned period photograph look, 19th century, cinematic, photorealistic, film grain, no text, no logos, 16:9, no faces visible",
+   "a crowd of 1940s shipyard workers including women in overalls walking to work, seen from behind, black and white, sepia toned period photograph look, 19th century, cinematic, photorealistic, film grain, no text, no logos, 16:9, no faces visible"
+  ]
+ },
+ {
+  "n": 31,
+  "vo": "A company that could do that could move almost anything. And in nineteen seventy-two, the whole world found out.",
+  "vis": "a 1970s grain ship silhouette at dusk with a red sky, cranes, cinematic photorealistic documentary still, moody, film grain, no logos, no brand names, no readable text, 16:9",
+  "vis_all": [
+   "a 1970s grain ship silhouette at dusk with a red sky, cranes, cinematic photorealistic documentary still, moody, film grain, no logos, no brand names, no readable text, 16:9"
+  ]
+ },
+ {
+  "n": 32,
+  "vo": "Summer, nineteen seventy-two. After a bad harvest, the Soviet Union quietly starts buying American grain.",
+  "vis": "parched failed wheat field in the Soviet Union in 1972, cracked soil, grey sky, cinematic photorealistic documentary still, moody, film grain, no logos, no brand names, no readable text, 16:9",
+  "vis_all": [
+   "parched failed wheat field in the Soviet Union in 1972, cracked soil, grey sky, cinematic photorealistic documentary still, moody, film grain, no logos, no brand names, no readable text, 16:9",
+   "a 1970s rotary telephone on a desk in a dim hotel room, a notepad, cigarette smoke, no people, cinematic photorealistic documentary still, moody, film grain, no logos, no brand names, no readable text, 16:9"
+  ]
+ },
+ {
+  "n": 33,
+  "vo": "Its buyers deal with several private traders at once. By the time anyone adds it up, they've bought about a quarter of America's wheat crop, maybe more.",
+  "vis": "several 1970s telephones on different desks in dim offices, each with a blank notepad, cinematic photorealistic documentary still, moody, film grain, no logos, no brand names, no readable text, 16:9",
+  "vis_all": [
+   "several 1970s telephones on different desks in dim offices, each with a blank notepad, cinematic photorealistic documentary still, moody, film grain, no logos, no brand names, no readable text, 16:9",
+   "a mountain of wheat piled at a 1970s grain terminal, workers small in the distance, cinematic photorealistic documentary still, moody, film grain, no logos, no brand names, no readable text, 16:9"
+  ]
+ },
+ {
+  "n": 34,
+  "vo": "Washington had even subsidized the exports. The bill for taxpayers: about three hundred million dollars.",
+  "vis": "a 1970s government office with stacks of federal paperwork and a rubber stamp, lamp light, cinematic photorealistic documentary still, moody, film grain, no logos, no brand names, no readable text, 16:9",
+  "vis_all": [
+   "a 1970s government office with stacks of federal paperwork and a rubber stamp, lamp light, cinematic photorealistic documentary still, moody, film grain, no logos, no brand names, no readable text, 16:9"
+  ]
+ },
+ {
+  "n": 35,
+  "vo": "Cargill sold around one million tons. According to the company's history, it actually lost money on that sale.",
+  "vis": "a 1970s ship loading grain at night at a river port, floodlights, mist, cinematic photorealistic documentary still, moody, film grain, no logos, no brand names, no readable text, 16:9",
+  "vis_all": [
+   "a 1970s ship loading grain at night at a river port, floodlights, mist, cinematic photorealistic documentary still, moody, film grain, no logos, no brand names, no readable text, 16:9",
+   "a 1970s commodity trading pit chalkboard with prices being rewritten higher, blurred numbers, no faces, cinematic photorealistic documentary still, moody, film grain, no logos, no brand names, no readable text, 16:9"
+  ]
+ },
+ {
+  "n": 36,
+  "vo": "Then American shoppers paid. In nineteen seventy-three, food prices rose sharply.",
+  "vis": "a 1970s supermarket checkout with a cash register and price stickers, shopper seen from behind, cinematic photorealistic documentary still, moody, film grain, no logos, no brand names, no readable text, 16:9, no faces visible",
+  "vis_all": [
+   "a 1970s supermarket checkout with a cash register and price stickers, shopper seen from behind, cinematic photorealistic documentary still, moody, film grain, no logos, no brand names, no readable text, 16:9, no faces visible"
+  ]
+ },
+ {
+  "n": 37,
+  "vo": "It became known as the Great Grain Robbery. And it left a question that still follows Cargill: what do a few private traders know that governments don't?",
+  "vis": "an old newspaper clipping pinned to a cork board with the headline blurred, red string, lamp light, dark investigative documentary still, warm desk-lamp light, case files, cinematic, photorealistic, film grain, no text, no logos, 16:9",
+  "vis_all": [
+   "an old newspaper clipping pinned to a cork board with the headline blurred, red string, lamp light, dark investigative documentary still, warm desk-lamp light, case files, cinematic, photorealistic, film grain, no text, no logos, 16:9",
+   "a dark room with a single telex machine printing paper, lamp light, cinematic photorealistic documentary still, moody, film grain, no logos, no brand names, no readable text, 16:9"
+  ]
+ },
+ {
+  "n": 38,
+  "vo": "To understand Cargill's power, you have to understand its silence.",
+  "vis": "a quiet lake at dusk in Minnesota, mist on the water, dark forest shore, cinematic photorealistic documentary still, moody, film grain, no logos, no brand names, no readable text, 16:9",
+  "vis_all": [
+   "a quiet lake at dusk in Minnesota, mist on the water, dark forest shore, cinematic photorealistic documentary still, moody, film grain, no logos, no brand names, no readable text, 16:9"
+  ]
+ },
+ {
+  "n": 39,
+  "vo": "Its headquarters sits near Lake Minnetonka in Minnesota. Executives work in a French-style mansion the company calls the Lake Office.",
+  "vis": "a large French provincial style mansion among trees in winter at dusk, warm windows, no signs, cinematic photorealistic documentary still, moody, film grain, no logos, no brand names, no readable text, 16:9",
+  "vis_all": [
+   "a large French provincial style mansion among trees in winter at dusk, warm windows, no signs, cinematic photorealistic documentary still, moody, film grain, no logos, no brand names, no readable text, 16:9",
+   "a long wood-panelled corridor in an old mansion office, a closed door at the end, warm lamps, cinematic photorealistic documentary still, moody, film grain, no logos, no brand names, no readable text, 16:9"
+  ]
+ },
+ {
+  "n": 40,
+  "vo": "A public company must publish detailed results every quarter. Cargill doesn't have to. It shares what it chooses.",
+  "vis": "a stack of thick quarterly report binders on one side of a desk and a single thin closed folder on the other, dark investigative documentary still, warm desk-lamp light, case files, cinematic, photorealistic, film grain, no text, no logos, 16:9",
+  "vis_all": [
+   "a stack of thick quarterly report binders on one side of a desk and a single thin closed folder on the other, dark investigative documentary still, warm desk-lamp light, case files, cinematic, photorealistic, film grain, no text, no logos, 16:9",
+   "a closed curtain in a mansion window with a sliver of light, cinematic photorealistic documentary still, moody, film grain, no logos, no brand names, no readable text, 16:9"
+  ]
+ },
+ {
+  "n": 41,
+  "vo": "According to Forbes, the family owns about eighty-eight percent. And the family keeps growing: at least a hundred members, worth an estimated sixty-seven point nine billion dollars.",
+  "vis": "a hand-drawn family tree on old paper spreading across a desk, branches multiplying, lamp light, dark investigative documentary still, warm desk-lamp light, case files, cinematic, photorealistic, film grain, no text, no logos, 16:9",
+  "vis_all": [
+   "a hand-drawn family tree on old paper spreading across a desk, branches multiplying, lamp light, dark investigative documentary still, warm desk-lamp light, case files, cinematic, photorealistic, film grain, no text, no logos, 16:9",
+   "a grand family estate dining hall with dozens of empty chairs and silver candlesticks, cinematic photorealistic documentary still, moody, film grain, no logos, no brand names, no readable text, 16:9"
+  ]
+ },
+ {
+  "n": 42,
+  "vo": "Twenty-one of them are billionaires.",
+  "vis": "twenty-one blank brass name plates lined up on a dark velvet cloth, dark investigative documentary still, warm desk-lamp light, case files, cinematic, photorealistic, film grain, no text, no logos, 16:9",
+  "vis_all": [
+   "twenty-one blank brass name plates lined up on a dark velvet cloth, dark investigative documentary still, warm desk-lamp light, case files, cinematic, photorealistic, film grain, no text, no logos, 16:9"
+  ]
+ },
+ {
+  "n": 43,
+  "vo": "But none of them runs the company. The last family C.E.O., Whitney MacMillan, stepped down in nineteen ninety-five. Today, the C.E.O. is Brian Sikes, a career Cargill executive from outside the family.",
+  "vis": "an empty executive leather chair at the head of a boardroom table, late light, cinematic photorealistic documentary still, moody, film grain, no logos, no brand names, no readable text, 16:9",
+  "vis_all": [
+   "an empty executive leather chair at the head of a boardroom table, late light, cinematic photorealistic documentary still, moody, film grain, no logos, no brand names, no readable text, 16:9",
+   "a boardroom door with light under it, a figure's shadow on frosted glass, cinematic photorealistic documentary still, moody, film grain, no logos, no brand names, no readable text, 16:9, no faces visible"
+  ]
+ },
+ {
+  "n": 44,
+  "vo": "Staying private has a price. In twenty eleven, it nearly cracked the whole arrangement.",
+  "vis": "a crack running through a marble floor of an old mansion hall, dramatic side light, cinematic photorealistic documentary still, moody, film grain, no logos, no brand names, no readable text, 16:9",
+  "vis_all": [
+   "a crack running through a marble floor of an old mansion hall, dramatic side light, cinematic photorealistic documentary still, moody, film grain, no logos, no brand names, no readable text, 16:9"
+  ]
+ },
+ {
+  "n": 45,
+  "vo": "Charitable trusts set up by heiress Margaret A. Cargill held mostly Cargill stock. They needed cash.",
+  "vis": "old trust deed documents tied with ribbon on a desk next to a share certificate, lamp light, dark investigative documentary still, warm desk-lamp light, case files, cinematic, photorealistic, film grain, no text, no logos, 16:9",
+  "vis_all": [
+   "old trust deed documents tied with ribbon on a desk next to a share certificate, lamp light, dark investigative documentary still, warm desk-lamp light, case files, cinematic, photorealistic, film grain, no text, no logos, 16:9"
+  ]
+ },
+ {
+  "n": 46,
+  "vo": "A stock market listing would have opened the books. So instead of an I.P.O., Cargill gave up its sixty-four percent stake in the fertilizer giant Mosaic. A deal worth twenty-four point three billion dollars.",
+  "vis": "a stock exchange trading floor at night, empty, screens off, cinematic photorealistic documentary still, moody, film grain, no logos, no brand names, no readable text, 16:9",
+  "vis_all": [
+   "a stock exchange trading floor at night, empty, screens off, cinematic photorealistic documentary still, moody, film grain, no logos, no brand names, no readable text, 16:9",
+   "giant piles of fertilizer granules inside a warehouse, conveyor belts, dramatic light, cinematic photorealistic documentary still, moody, film grain, no logos, no brand names, no readable text, 16:9"
+  ]
+ },
+ {
+  "n": 47,
+  "vo": "Twenty-four billion dollars, and the doors stayed closed. So what happens behind them?",
+  "vis": "heavy double doors of a mansion closing, a thin line of light between them, cinematic photorealistic documentary still, moody, film grain, no logos, no brand names, no readable text, 16:9",
+  "vis_all": [
+   "heavy double doors of a mansion closing, a thin line of light between them, cinematic photorealistic documentary still, moody, film grain, no logos, no brand names, no readable text, 16:9"
+  ]
+ },
+ {
+  "n": 48,
+  "vo": "Ivory Coast. The world's biggest source of cocoa, and the start of the chocolate in your hand.",
+  "vis": "cocoa pods hanging on a tree in a West African plantation, humid green light, cinematic photorealistic documentary still, moody, film grain, no logos, no brand names, no readable text, 16:9",
+  "vis_all": [
+   "cocoa pods hanging on a tree in a West African plantation, humid green light, cinematic photorealistic documentary still, moody, film grain, no logos, no brand names, no readable text, 16:9",
+   "cocoa beans drying on wooden racks in the sun in West Africa, no people, cinematic photorealistic documentary still, moody, film grain, no logos, no brand names, no readable text, 16:9"
+  ]
+ },
+ {
+  "n": 49,
+  "vo": "In two thousand five, men from Mali who said they had been trafficked as children to work on cocoa farms sued Nestl\u00e9 U.S.A., Cargill and others in a federal court in Los Angeles.",
+  "vis": "a federal courthouse in California at dusk, stone columns, empty steps, cinematic photorealistic documentary still, moody, film grain, no logos, no brand names, no readable text, 16:9",
+  "vis_all": [
+   "a federal courthouse in California at dusk, stone columns, empty steps, cinematic photorealistic documentary still, moody, film grain, no logos, no brand names, no readable text, 16:9",
+   "a legal complaint document on a desk with a blank caption, a fountain pen, lamp light, dark investigative documentary still, warm desk-lamp light, case files, cinematic, photorealistic, film grain, no text, no logos, 16:9"
+  ]
+ },
+ {
+  "n": 50,
+  "vo": "They alleged the companies aided and abetted the abuse by buying the cocoa and supporting the farms with money and training.",
+  "vis": "sacks of cocoa beans stacked in a West African warehouse, a truck at the door, no people, cinematic photorealistic documentary still, moody, film grain, no logos, no brand names, no readable text, 16:9",
+  "vis_all": [
+   "sacks of cocoa beans stacked in a West African warehouse, a truck at the door, no people, cinematic photorealistic documentary still, moody, film grain, no logos, no brand names, no readable text, 16:9"
+  ]
+ },
+ {
+  "n": 51,
+  "vo": "The companies fought the case for sixteen years. It went all the way to the Supreme Court.",
+  "vis": "a tall stack of legal case files with tabs on a desk, dust in the lamp light, dark investigative documentary still, warm desk-lamp light, case files, cinematic, photorealistic, film grain, no text, no logos, 16:9",
+  "vis_all": [
+   "a tall stack of legal case files with tabs on a desk, dust in the lamp light, dark investigative documentary still, warm desk-lamp light, case files, cinematic, photorealistic, film grain, no text, no logos, 16:9",
+   "the white marble facade of the US Supreme Court building at dusk, no people, cinematic photorealistic documentary still, moody, film grain, no logos, no brand names, no readable text, 16:9"
+  ]
+ },
+ {
+  "n": 52,
+  "vo": "June seventeenth, twenty twenty-one. The Court rules eight to one against the plaintiffs, and throws out the ruling that let their case go forward.",
+  "vis": "a wooden judge's gavel resting on a block in a grand courtroom, warm light, no people, cinematic photorealistic documentary still, moody, film grain, no logos, no brand names, no readable text, 16:9",
+  "vis_all": [
+   "a wooden judge's gavel resting on a block in a grand courtroom, warm light, no people, cinematic photorealistic documentary still, moody, film grain, no logos, no brand names, no readable text, 16:9"
+  ]
+ },
+ {
+  "n": 53,
+  "vo": "The justices never decided whether the companies were responsible. They ruled that nearly everything described had happened outside the United States.",
+  "vis": "a printed court opinion with a highlighted paragraph under a desk lamp, text blurred, dark investigative documentary still, warm desk-lamp light, case files, cinematic, photorealistic, film grain, no text, no logos, 16:9",
+  "vis_all": [
+   "a printed court opinion with a highlighted paragraph under a desk lamp, text blurred, dark investigative documentary still, warm desk-lamp light, case files, cinematic, photorealistic, film grain, no text, no logos, 16:9"
+  ]
+ },
+ {
+  "n": 54,
+  "vo": "Then there's the forest. In twenty nineteen, the campaign group Mighty Earth published a report with a brutal title.",
+  "vis": "aerial view of a rainforest edge cut sharply by a vast soy field in Brazil, smoke haze, cinematic photorealistic documentary still, moody, film grain, no logos, no brand names, no readable text, 16:9",
+  "vis_all": [
+   "aerial view of a rainforest edge cut sharply by a vast soy field in Brazil, smoke haze, cinematic photorealistic documentary still, moody, film grain, no logos, no brand names, no readable text, 16:9",
+   "a printed report face down on a dark desk with a red paperclip, dark investigative documentary still, warm desk-lamp light, case files, cinematic, photorealistic, film grain, no text, no logos, 16:9"
+  ]
+ },
+ {
+  "n": 55,
+  "vo": "Cargill: the worst company in the world. According to Mighty Earth, Cargill showed a pattern of deception and destruction, from soy fields to cocoa farms.",
+  "vis": "burnt tree stumps in a cleared forest beside a green soy field, grey sky, cinematic photorealistic documentary still, moody, film grain, no logos, no brand names, no readable text, 16:9",
+  "vis_all": [
+   "burnt tree stumps in a cleared forest beside a green soy field, grey sky, cinematic photorealistic documentary still, moody, film grain, no logos, no brand names, no readable text, 16:9",
+   "a bulldozer silhouette at the edge of a tropical forest at dusk, cinematic photorealistic documentary still, moody, film grain, no logos, no brand names, no readable text, 16:9"
+  ]
+ },
+ {
+  "n": 56,
+  "vo": "Cargill says it is committed to ending deforestation in its supply chains.",
+  "vis": "a young tree sapling planted in red soil next to a soy field, soft morning light, cinematic photorealistic documentary still, moody, film grain, no logos, no brand names, no readable text, 16:9",
+  "vis_all": [
+   "a young tree sapling planted in red soil next to a soy field, soft morning light, cinematic photorealistic documentary still, moody, film grain, no logos, no brand names, no readable text, 16:9"
+  ]
+ },
+ {
+  "n": 57,
+  "vo": "The pressure didn't stop. In May twenty twenty-three, the legal group ClientEarth filed a complaint with the U.S. government over Cargill's soy in Brazil. Two years later, the U.S. office declined to examine it further.",
+  "vis": "a river port grain terminal on the Amazon at dusk, barges, humid haze, cinematic photorealistic documentary still, moody, film grain, no logos, no brand names, no readable text, 16:9",
+  "vis_all": [
+   "a river port grain terminal on the Amazon at dusk, barges, humid haze, cinematic photorealistic documentary still, moody, film grain, no logos, no brand names, no readable text, 16:9",
+   "a formal complaint dossier with a red ribbon on a government desk, dark investigative documentary still, warm desk-lamp light, case files, cinematic, photorealistic, film grain, no text, no logos, 16:9"
+  ]
+ },
+ {
+  "n": 58,
+  "vo": "And this spring, Brazilian labour prosecutors sued Cargill, seeking a hundred and nine million reais over alleged grave human rights violations in its soy supply chain. The case is ongoing.",
+  "vis": "a soy field in Rondonia Brazil with a lone farm road and trucks, dramatic clouds, cinematic photorealistic documentary still, moody, film grain, no logos, no brand names, no readable text, 16:9",
+  "vis_all": [
+   "a soy field in Rondonia Brazil with a lone farm road and trucks, dramatic clouds, cinematic photorealistic documentary still, moody, film grain, no logos, no brand names, no readable text, 16:9",
+   "Brazilian real banknotes in a stack on a court file, lamp light, dark investigative documentary still, warm desk-lamp light, case files, cinematic, photorealistic, film grain, no text, no logos, 16:9"
+  ]
+ },
+ {
+  "n": 59,
+  "vo": "Back in America, the questions are about price. Cargill has paid to settle several antitrust lawsuits over meat, without admitting wrongdoing.",
+  "vis": "a supermarket meat counter with steaks under glass and blank price tags, cold light, cinematic photorealistic documentary still, moody, film grain, no logos, no brand names, no readable text, 16:9",
+  "vis_all": [
+   "a supermarket meat counter with steaks under glass and blank price tags, cold light, cinematic photorealistic documentary still, moody, film grain, no logos, no brand names, no readable text, 16:9",
+   "settlement agreement papers with a pen and a paper clip on a desk, dark investigative documentary still, warm desk-lamp light, case files, cinematic, photorealistic, film grain, no text, no logos, 16:9"
+  ]
+ },
+ {
+  "n": 60,
+  "vo": "In one, a consumer beef case approved this May, Cargill agreed to pay thirty-two and a half million dollars.",
+  "vis": "a cheque-like settlement document next to a gavel and a pack of ground beef on a desk, lamp light, dark investigative documentary still, warm desk-lamp light, case files, cinematic, photorealistic, film grain, no text, no logos, 16:9",
+  "vis_all": [
+   "a cheque-like settlement document next to a gavel and a pack of ground beef on a desk, lamp light, dark investigative documentary still, warm desk-lamp light, case files, cinematic, photorealistic, film grain, no text, no logos, 16:9"
+  ]
+ },
+ {
+  "n": 61,
+  "vo": "And in November twenty twenty-five, President Trump ordered the Justice Department to investigate meatpackers over beef prices.",
+  "vis": "the Justice Department building in Washington at night, stone facade lit, no people, cinematic photorealistic documentary still, moody, film grain, no logos, no brand names, no readable text, 16:9",
+  "vis_all": [
+   "the Justice Department building in Washington at night, stone facade lit, no people, cinematic photorealistic documentary still, moody, film grain, no logos, no brand names, no readable text, 16:9"
+  ]
+ },
+ {
+  "n": 62,
+  "vo": "Then, this April, Bloomberg reported that the Justice Department had opened a criminal investigation into beef companies, Cargill among them. No one has been charged.",
+  "vis": "a sealed cardboard evidence box with a blank label on a government desk, a flashlight beam, dark investigative documentary still, warm desk-lamp light, case files, cinematic, photorealistic, film grain, no text, no logos, 16:9",
+  "vis_all": [
+   "a sealed cardboard evidence box with a blank label on a government desk, a flashlight beam, dark investigative documentary still, warm desk-lamp light, case files, cinematic, photorealistic, film grain, no text, no logos, 16:9",
+   "a refrigerated beef truck driving on a highway at night, red tail lights, cinematic photorealistic documentary still, moody, film grain, no logos, no brand names, no readable text, 16:9"
+  ]
+ },
+ {
+  "n": 63,
+  "vo": "Even giants wobble. In December twenty twenty-four, Cargill announced it would cut about five percent of its workforce. Around eight thousand jobs.",
+  "vis": "an empty open-plan corporate office with chairs pushed in and a cardboard box on a desk, grey winter light, cinematic photorealistic documentary still, moody, film grain, no logos, no brand names, no readable text, 16:9",
+  "vis_all": [
+   "an empty open-plan corporate office with chairs pushed in and a cardboard box on a desk, grey winter light, cinematic photorealistic documentary still, moody, film grain, no logos, no brand names, no readable text, 16:9",
+   "rows of empty desks with switched-off monitors in a large office, dusk, cinematic photorealistic documentary still, moody, film grain, no logos, no brand names, no readable text, 16:9"
+  ]
+ },
+ {
+  "n": 64,
+  "vo": "It closed a turkey plant in Arkansas, sold its Virginia turkey operations, and has been shrinking its turkey business.",
+  "vis": "an industrial food plant with a closed gate and an empty parking lot at dawn, cinematic photorealistic documentary still, moody, film grain, no logos, no brand names, no readable text, 16:9",
+  "vis_all": [
+   "an industrial food plant with a closed gate and an empty parking lot at dawn, cinematic photorealistic documentary still, moody, film grain, no logos, no brand names, no readable text, 16:9",
+   "turkeys in a large barn seen from a distance, soft light, cinematic photorealistic documentary still, moody, film grain, no logos, no brand names, no readable text, 16:9"
+  ]
+ },
+ {
+  "n": 65,
+  "vo": "In August, Cargill reported a hundred and sixty-four billion dollars in revenue. But it cut its dividend to eight hundred and sixty-five million, down from a record of about one and a half billion the year before.",
+  "vis": "an annual report binder on a mahogany desk next to a fountain pen, lamp light, dark investigative documentary still, warm desk-lamp light, case files, cinematic, photorealistic, film grain, no text, no logos, 16:9",
+  "vis_all": [
+   "an annual report binder on a mahogany desk next to a fountain pen, lamp light, dark investigative documentary still, warm desk-lamp light, case files, cinematic, photorealistic, film grain, no text, no logos, 16:9",
+   "a smaller stack of gold coins next to a taller one on a dark table, cinematic photorealistic documentary still, moody, film grain, no logos, no brand names, no readable text, 16:9"
+  ]
+ },
+ {
+  "n": 66,
+  "vo": "And in the first quarter of its new fiscal year, profit fell by more than half. Part of that was a one-time tax gain a year earlier. But high cattle prices and cocoa losses hurt, too.",
+  "vis": "cattle at an auction ring with a price board, blurred numbers, cinematic photorealistic documentary still, moody, film grain, no logos, no brand names, no readable text, 16:9",
+  "vis_all": [
+   "cattle at an auction ring with a price board, blurred numbers, cinematic photorealistic documentary still, moody, film grain, no logos, no brand names, no readable text, 16:9",
+   "cocoa beans spilling from a torn sack onto a dark floor, cinematic photorealistic documentary still, moody, film grain, no logos, no brand names, no readable text, 16:9"
+  ]
+ },
+ {
+  "n": 67,
+  "vo": "Now, to be fair. Cargill would say its scale is exactly what keeps food moving when harvests fail or ports close.",
+  "vis": "a balanced brass scale on a desk with a heap of wheat on one side and a legal document on the other, dark investigative documentary still, warm desk-lamp light, case files, cinematic, photorealistic, film grain, no text, no logos, 16:9",
+  "vis_all": [
+   "a balanced brass scale on a desk with a heap of wheat on one side and a legal document on the other, dark investigative documentary still, warm desk-lamp light, case files, cinematic, photorealistic, film grain, no text, no logos, 16:9",
+   "a grain ship sailing out of a port at sunrise, calm sea, cinematic photorealistic documentary still, moody, film grain, no logos, no brand names, no readable text, 16:9"
+  ]
+ },
+ {
+  "n": 68,
+  "vo": "None of the cases in this file has ended in a conviction, and no one has been charged in the federal beef investigation. The settlements came without any admission of wrongdoing.",
+  "vis": "three closed case files on a desk with blank labels and no stamps, lamp light, dark investigative documentary still, warm desk-lamp light, case files, cinematic, photorealistic, film grain, no text, no logos, 16:9",
+  "vis_all": [
+   "three closed case files on a desk with blank labels and no stamps, lamp light, dark investigative documentary still, warm desk-lamp light, case files, cinematic, photorealistic, film grain, no text, no logos, 16:9"
+  ]
+ },
+ {
+  "n": 69,
+  "vo": "And being private isn't a crime. It's a choice the family has made for over a century.",
+  "vis": "a closed mahogany door with a polished brass handle in warm light, cinematic photorealistic documentary still, moody, film grain, no logos, no brand names, no readable text, 16:9",
+  "vis_all": [
+   "a closed mahogany door with a polished brass handle in warm light, cinematic photorealistic documentary still, moody, film grain, no logos, no brand names, no readable text, 16:9"
+  ]
+ },
+ {
+  "n": 70,
+  "vo": "In our view, the question isn't whether Cargill is a villain. It's whether anyone should have this much quiet influence over what the world eats.",
+  "vis": "a vast wheat field under storm clouds with a single grain elevator on the horizon, cinematic photorealistic documentary still, moody, film grain, no logos, no brand names, no readable text, 16:9",
+  "vis_all": [
+   "a vast wheat field under storm clouds with a single grain elevator on the horizon, cinematic photorealistic documentary still, moody, film grain, no logos, no brand names, no readable text, 16:9"
+  ]
+ },
+ {
+  "n": 71,
+  "vo": "Remember the burger, the chocolate bar, the salt? Follow the string behind each one, and you keep ending up at the same mansion in Minnesota.",
+  "vis": "a pull-back view of a whole cork board covered with polaroids, a map of the American Midwest and red strings converging on one card, lamp light, dark investigative documentary still, warm desk-lamp light, case files, cinematic, photorealistic, film grain, no text, no logos, 16:9",
+  "vis_all": [
+   "a pull-back view of a whole cork board covered with polaroids, a map of the American Midwest and red strings converging on one card, lamp light, dark investigative documentary still, warm desk-lamp light, case files, cinematic, photorealistic, film grain, no text, no logos, 16:9",
+   "a mansion window glowing in the dark through trees, snow falling, cinematic photorealistic documentary still, moody, film grain, no logos, no brand names, no readable text, 16:9"
+  ]
+ },
+ {
+  "n": 72,
+  "vo": "So where does this go? Scenario one: Washington cracks down on the meatpackers, and Cargill has to change how it does business.",
+  "vis": "a judge's gavel striking on a wooden block in a dark courtroom, cinematic photorealistic documentary still, moody, film grain, no logos, no brand names, no readable text, 16:9",
+  "vis_all": [
+   "a judge's gavel striking on a wooden block in a dark courtroom, cinematic photorealistic documentary still, moody, film grain, no logos, no brand names, no readable text, 16:9"
+  ]
+ },
+ {
+  "n": 73,
+  "vo": "Scenario two: nothing changes. The family stays private, and the quiet machine keeps running.",
+  "vis": "grain conveyor belts running at night in an empty terminal, steady lights, cinematic photorealistic documentary still, moody, film grain, no logos, no brand names, no readable text, 16:9",
+  "vis_all": [
+   "grain conveyor belts running at night in an empty terminal, steady lights, cinematic photorealistic documentary still, moody, film grain, no logos, no brand names, no readable text, 16:9"
+  ]
+ },
+ {
+  "n": 74,
+  "vo": "Scenario three: one day the heirs want out, and Cargill finally lists on the stock market. For the first time, the world sees inside.",
+  "vis": "a stock exchange floor lighting up at opening bell, screens glowing, no faces, cinematic photorealistic documentary still, moody, film grain, no logos, no brand names, no readable text, 16:9",
+  "vis_all": [
+   "a stock exchange floor lighting up at opening bell, screens glowing, no faces, cinematic photorealistic documentary still, moody, film grain, no logos, no brand names, no readable text, 16:9"
+  ]
+ },
+ {
+  "n": 75,
+  "vo": "Which scenario do you think is coming? Tell us in the comments. And subscribe and hit the bell so you don't miss the next investigation.",
+  "vis": "a dark investigative desk with a closed case file and a lamp, cinematic, dark investigative documentary still, warm desk-lamp light, case files, cinematic, photorealistic, film grain, no text, no logos, 16:9",
+  "vis_all": [
+   "a dark investigative desk with a closed case file and a lamp, cinematic, dark investigative documentary still, warm desk-lamp light, case files, cinematic, photorealistic, film grain, no text, no logos, 16:9"
+  ]
+ }
+]

@@ -1,0 +1,2441 @@
+[
+ {
+  "satz": "The burger on your plate.",
+  "zeigt": "Im Bild erscheint Roter Faden mit Inhalt [[\"THE BURGER.\", \"The burger\"], [\"THE CHOCOLATE.\", \"The chocolate bar\"], [\"THE SALT.\", \"The salt\"]]",
+  "animation": "Roter Faden",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "frage:who",
+  "kapitel": 0,
+  "szene": 1
+ },
+ {
+  "satz": "The chocolate bar.",
+  "zeigt": "2,5D-Bild mit Tiefe: extreme close up of salt crystals falling onto golden french fries",
+  "animation": "Foto erwacht",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 0,
+  "szene": 1
+ },
+ {
+  "satz": "The salt on your fries.",
+  "zeigt": "2,5D-Bild mit Tiefe: a single blank index card pinned at the centre of a cork board with many red strings converging on it",
+  "animation": "Lampe schwenkt",
+  "inhalt": [
+   "gefuehl"
+  ],
+  "genauigkeit": "stimmung",
+  "neugier": "",
+  "kapitel": 0,
+  "szene": 1
+ },
+ {
+  "satz": "One company may have touched all three.",
+  "zeigt": "Im Bild erscheint Polaroid anpinnen mit Inhalt \"ONE COMPANY?\"",
+  "animation": "Polaroid anpinnen",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 0,
+  "szene": 1
+ },
+ {
+  "satz": "Last year, it brought in 164 billion dollars.",
+  "zeigt": "Im Bild erscheint Große Zahl (`motion` counter) mit Inhalt {\"comp\": \"counter\", \"props\": {\"label\": \"CARGILL REVENUE · FISCAL 2026\", \"value\": 164, \"prefix\": \"$\", \"suffix\": \" BN\", \"c",
+  "animation": "Große Zahl (`motion` counter)",
+  "inhalt": [
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 0,
+  "szene": 2
+ },
+ {
+  "satz": "More than three times Coca-Cola.",
+  "zeigt": "2,5D-Bild mit Tiefe: a bottle-shaped silhouette dwarfed by a towering stack of gold coins on a dark table",
+  "animation": "Polaroid anpinnen",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 0,
+  "szene": 2
+ },
+ {
+  "satz": "It has no stock ticker.",
+  "zeigt": "Im Bild erscheint Polaroid anpinnen mit Inhalt \"NO STOCK TICKER.\"",
+  "animation": "Polaroid anpinnen",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "frage:family",
+  "kapitel": 0,
+  "szene": 3
+ },
+ {
+  "satz": "It belongs almost entirely to one family, with 21 billionaires.",
+  "zeigt": "Im Bild erscheint Polaroid anpinnen mit Inhalt \"21 BILLIONAIRES.\"",
+  "animation": "Polaroid anpinnen",
+  "inhalt": [
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 0,
+  "szene": 3
+ },
+ {
+  "satz": "You'd think the brands you know decide what's in your food.",
+  "zeigt": "2,5D-Bild mit Tiefe: supermarket aisle at night with shelves of colorful generic unbranded packages",
+  "animation": "Foto erwacht",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 0,
+  "szene": 4
+ },
+ {
+  "satz": "Often, they don't.",
+  "zeigt": "Im Bild erscheint Polaroid anpinnen mit Inhalt \"OFTEN, THEY DON'T.\"",
+  "animation": "Polaroid anpinnen",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 0,
+  "szene": 4
+ },
+ {
+  "satz": "Behind many of them sits a company you rarely hear about.",
+  "zeigt": "Im Bild erscheint Akte dreht sich um (`motion` flip) mit Inhalt {\"comp\": \"flip\", \"props\": {\"teaser\": \"Behind the brands ...\", \"front\": {\"title\": \"THE BRANDS YOU KNOW\", \"icon\": \"store\"}",
+  "animation": "Akte dreht sich um (`motion` flip)",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 0,
+  "szene": 4
+ },
+ {
+  "satz": "Its name is Cargill.",
+  "zeigt": "2,5D-Bild mit Tiefe: a case file on a dark desk with a blank label",
+  "animation": "Wand wächst",
+  "inhalt": [
+   "gefuehl"
+  ],
+  "genauigkeit": "stimmung",
+  "neugier": "antwort:who",
+  "kapitel": 0,
+  "szene": 4
+ },
+ {
+  "satz": "By the end of this file,",
+  "zeigt": "2,5D-Bild mit Tiefe: a manila case file being opened on a desk",
+  "animation": "Foto erwacht",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 0,
+  "szene": 5
+ },
+ {
+  "satz": "you'll know how one family built it, how it stayed hidden,",
+  "zeigt": "Im Bild erscheint Roter Faden mit Inhalt [[\"HOW IT WAS BUILT.\", \"how one family\"], [\"HOW IT STAYED HIDDEN.\", \"how it stayed hidden\"], [\"WHAT YOU PAY.\", \"what it ",
+  "animation": "Roter Faden",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 0,
+  "szene": 5
+ },
+ {
+  "satz": "and what it means for what you pay.",
+  "zeigt": "2,5D-Bild mit Tiefe: a supermarket receipt under a magnifying glass on a dark desk",
+  "animation": "Lampe schwenkt",
+  "inhalt": [
+   "gefuehl"
+  ],
+  "genauigkeit": "stimmung",
+  "neugier": "",
+  "kapitel": 0,
+  "szene": 5
+ },
+ {
+  "satz": "",
+  "sek": 4.4,
+  "zeigt": "Akte rutscht über den Tisch, Deckblatt zeigt THE CARGILL FILE",
+  "animation": "Akte wird zugeschoben",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 1
+ },
+ {
+  "satz": "This is the file on Cargill.",
+  "zeigt": "2,5D-Bild mit Tiefe: a dark investigative desk at night",
+  "animation": "Polaroid anpinnen",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 1,
+  "szene": 6
+ },
+ {
+  "satz": "1865.",
+  "zeigt": "Im Bild erscheint Earth Zoom mit Inhalt {\"map\": \"midwest_map.png\", \"pin\": [0.58, 0.36], \"label\": [\"CONOVER, IOWA\", \"1865\"], \"aerial\": \"dio/aerial\", \"room\": \"dio",
+  "animation": "Earth Zoom",
+  "inhalt": [
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 1,
+  "szene": 7
+ },
+ {
+  "satz": "Conover, Iowa.",
+  "zeigt": "2,5D-Bild mit Tiefe: fresh wooden railroad ties and iron rails disappearing into an empty prairie horizon",
+  "animation": "Foto erwacht",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 1,
+  "szene": 7
+ },
+ {
+  "satz": "The Civil War has just ended,",
+  "zeigt": "2,5D-Bild mit Tiefe: fresh wooden railroad ties and iron rails disappearing into an empty prairie horizon",
+  "animation": "Wand wächst",
+  "inhalt": [
+   "gefuehl"
+  ],
+  "genauigkeit": "stimmung",
+  "neugier": "",
+  "kapitel": 1,
+  "szene": 7
+ },
+ {
+  "satz": "and the railroad is pushing west across the prairie.",
+  "zeigt": "2,5D-Bild mit Tiefe: fresh wooden railroad ties and iron rails disappearing into an empty prairie horizon",
+  "animation": "Foto erwacht",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 1,
+  "szene": 7
+ },
+ {
+  "satz": "A young man named William Wallace Cargill opens a grain storage",
+  "zeigt": "Im Bild erscheint Ort und Datum tippen mit Inhalt [\"W. W. CARGILL\", \"GRAIN STORAGE · CONOVER\"]",
+  "animation": "Ort und Datum tippen",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 1,
+  "szene": 8
+ },
+ {
+  "satz": "business in this frontier town.",
+  "zeigt": "2,5D-Bild mit Tiefe: a young man seen from behind in a 19th century coat standing in the doorway of a wooden warehouse",
+  "animation": "Lampe schwenkt",
+  "inhalt": [
+   "gefuehl"
+  ],
+  "genauigkeit": "stimmung",
+  "neugier": "",
+  "kapitel": 1,
+  "szene": 8
+ },
+ {
+  "satz": "The idea is simple.",
+  "zeigt": "2,5D-Bild mit Tiefe: a farmer's wagon loaded with wheat sacks at a rural railroad depot",
+  "animation": "Polaroid anpinnen",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 1,
+  "szene": 9
+ },
+ {
+  "satz": "Farmers grow wheat.",
+  "zeigt": "Im Bild erscheint Roter Faden mit Inhalt [[\"FARMERS\", \"Farmers grow\"], [\"TRAINS\", \"Trains carry\"], [\"THE WAREHOUSE\", \"Whoever owns\"]]",
+  "animation": "Roter Faden",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 1,
+  "szene": 9
+ },
+ {
+  "satz": "Trains carry it east.",
+  "zeigt": "2,5D-Bild mit Tiefe: a wooden warehouse standing alone between wheat fields and a railroad track",
+  "animation": "Foto erwacht",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 1,
+  "szene": 9
+ },
+ {
+  "satz": "Whoever owns the warehouse in between has the leverage.",
+  "zeigt": "2,5D-Bild mit Tiefe: a wooden warehouse standing alone between wheat fields and a railroad track",
+  "animation": "Wand wächst",
+  "inhalt": [
+   "gefuehl"
+  ],
+  "genauigkeit": "stimmung",
+  "neugier": "",
+  "kapitel": 1,
+  "szene": 9
+ },
+ {
+  "satz": "Cargill follows the tracks west.",
+  "zeigt": "2,5D-Bild mit Tiefe: an old paper map of Iowa on a desk with a red string following a railroad line north",
+  "animation": "Foto erwacht",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 1,
+  "szene": 10
+ },
+ {
+  "satz": "In 1867, his brothers join him,",
+  "zeigt": "Im Bild erscheint Ort und Datum tippen mit Inhalt [\"1867\", \"LIME SPRINGS, IOWA\"]",
+  "animation": "Ort und Datum tippen",
+  "inhalt": [
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 1,
+  "szene": 10
+ },
+ {
+  "satz": "and a new warehouse rises in Lime Springs.",
+  "zeigt": "2,5D-Bild mit Tiefe: a new wooden flat house grain warehouse being built beside rails",
+  "animation": "Lampe schwenkt",
+  "inhalt": [
+   "gefuehl"
+  ],
+  "genauigkeit": "stimmung",
+  "neugier": "",
+  "kapitel": 1,
+  "szene": 10
+ },
+ {
+  "satz": "The business keeps growing, town by town, across the upper Midwest.",
+  "zeigt": "Im Bild erscheint Polaroid anpinnen mit Inhalt \"TOWN BY TOWN.\"",
+  "animation": "Polaroid anpinnen",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 1,
+  "szene": 11
+ },
+ {
+  "satz": "Then, in October 1909, Cargill falls ill on a trip to Montana.",
+  "zeigt": "Im Bild erscheint Ort und Datum tippen mit Inhalt [\"OCTOBER 1909\", \"A TRIP TO MONTANA\"]",
+  "animation": "Ort und Datum tippen",
+  "inhalt": [
+   "zeit",
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "frage:survive",
+  "kapitel": 1,
+  "szene": 12
+ },
+ {
+  "satz": "He dies of pneumonia.",
+  "zeigt": "Im Bild erscheint Polaroid anpinnen mit Inhalt \"PNEUMONIA.\"",
+  "animation": "Polaroid anpinnen",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 1,
+  "szene": 12
+ },
+ {
+  "satz": "He leaves no will.",
+  "zeigt": "Im Bild erscheint Schattenriss mit Inhalt \"NO WILL.\"",
+  "animation": "Schattenriss",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 1,
+  "szene": 13
+ },
+ {
+  "satz": "And his affairs are a tangle of debt.",
+  "zeigt": "Im Bild erscheint Schattenriss mit Inhalt \"A TANGLE OF DEBT.\"",
+  "animation": "Schattenriss",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 1,
+  "szene": 13
+ },
+ {
+  "satz": "The company his family depends on is about to be liquidated.",
+  "zeigt": "Im Bild erscheint Stempel mit Inhalt \"LIQUIDATION?\"",
+  "animation": "Stempel",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "frage:private",
+  "kapitel": 1,
+  "szene": 14
+ },
+ {
+  "satz": "One man steps in.",
+  "zeigt": "Im Bild erscheint Rekonstruktion im Polaroid mit Inhalt {\"clip\": \"dio/office\", \"caption\": \"1909 · RECONSTRUCTION\", \"stamp\": \"TAKEOVER\", \"dur\": \"scene\", \"post\": {\"blur\": 0}}",
+  "animation": "Rekonstruktion im Polaroid",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 1,
+  "szene": 15
+ },
+ {
+  "satz": "John MacMillan, who married Cargill's daughter Edna back in 1895.",
+  "zeigt": "2,5D-Bild mit Tiefe: a man in a 1909 suit seen from behind entering a grain company office",
+  "animation": "Polaroid anpinnen",
+  "inhalt": [
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "antwort:family",
+  "kapitel": 1,
+  "szene": 15
+ },
+ {
+  "satz": "He takes control, calms the creditors,",
+  "zeigt": "2,5D-Bild mit Tiefe: ornate early 1900s gold bond certificates stacked on a desk with a fountain pen",
+  "animation": "Foto erwacht",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 1,
+  "szene": 16
+ },
+ {
+  "satz": "and issues 2,250,000 dollars in gold notes.",
+  "zeigt": "Im Bild erscheint Zahl auf Papier mit Inhalt [\"$\", 2.25, \"M\", \"GOLD NOTES (CARGILL HISTORY)\"]",
+  "animation": "Zahl auf Papier",
+  "inhalt": [
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 1,
+  "szene": 16
+ },
+ {
+  "satz": "By 1915, the debts are paid.",
+  "zeigt": "Im Bild erscheint Ort und Datum tippen mit Inhalt [\"1915\", \"DEBTS PAID\"]",
+  "animation": "Ort und Datum tippen",
+  "inhalt": [
+   "zeit",
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "antwort:survive",
+  "kapitel": 1,
+  "szene": 16
+ },
+ {
+  "satz": "From then on, Cargill belongs to two families, the Cargills and the MacMillans.",
+  "zeigt": "Im Bild erscheint Roter Faden mit Inhalt [[\"THE CARGILLS\", \"the Cargills\"], [\"THE MACMILLANS\", \"the MacMillans\"]]",
+  "animation": "Roter Faden",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 1,
+  "szene": 17
+ },
+ {
+  "satz": "And they would go to great lengths to keep it that way.",
+  "zeigt": "Im Bild erscheint Polaroid anpinnen mit Inhalt \"KEEP IT PRIVATE.\"",
+  "animation": "Polaroid anpinnen",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 1,
+  "szene": 17
+ },
+ {
+  "satz": "",
+  "sek": 4.4,
+  "zeigt": "Akte rutscht über den Tisch, Deckblatt zeigt THE MACHINE",
+  "animation": "Akte wird zugeschoben",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 2
+ },
+ {
+  "satz": "So what does Cargill actually do?",
+  "zeigt": "2,5D-Bild mit Tiefe: a wheat field at golden hour with a modern combine harvester",
+  "animation": "Wand wächst",
+  "inhalt": [
+   "gefuehl"
+  ],
+  "genauigkeit": "stimmung",
+  "neugier": "frage:what",
+  "kapitel": 2,
+  "szene": 18
+ },
+ {
+  "satz": "In short, it stands between the farm and your fork.",
+  "zeigt": "Im Bild erscheint Polaroid anpinnen mit Inhalt \"FROM FARM TO FORK.\"",
+  "animation": "Polaroid anpinnen",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 2,
+  "szene": 18
+ },
+ {
+  "satz": "It buys crops from farmers, stores them, ships them across oceans,",
+  "zeigt": "Im Bild erscheint Ablauf mit Fortschrittsbalken (`motion` flow) mit Inhalt {\"comp\": \"flow\", \"props\": {\"label\": \"THE CARGILL MACHINE\", \"steps\": [\"Buy\", \"Store\", \"Ship\", \"Process\"], \"packet\": \"doc\"",
+  "animation": "Ablauf mit Fortschrittsbalken (`motion` flow)",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 2,
+  "szene": 19
+ },
+ {
+  "satz": "and turns them into ingredients for other companies' products.",
+  "zeigt": "2,5D-Bild mit Tiefe: a giant bulk carrier ship being loaded with grain at a port at night",
+  "animation": "Foto erwacht",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 2,
+  "szene": 19
+ },
+ {
+  "satz": "Most of its name never reaches the label.",
+  "zeigt": "2,5D-Bild mit Tiefe: a shelf of generic grocery packages with blank labels",
+  "animation": "Lampe schwenkt",
+  "inhalt": [
+   "gefuehl"
+  ],
+  "genauigkeit": "stimmung",
+  "neugier": "",
+  "kapitel": 2,
+  "szene": 20
+ },
+ {
+  "satz": "But some of it does.",
+  "zeigt": "Im Bild erscheint Polaroid anpinnen mit Inhalt \"SOME OF IT DOES.\"",
+  "animation": "Polaroid anpinnen",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 2,
+  "szene": 20
+ },
+ {
+  "satz": "Truvia, the sweetener on café tables,",
+  "zeigt": "Im Bild erscheint Ort und Datum tippen mit Inhalt [\"TRUVIA · 2008\", \"WITH COCA-COLA\"]",
+  "animation": "Ort und Datum tippen",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 2,
+  "szene": 21
+ },
+ {
+  "satz": "was developed by Cargill with Coca-Cola and launched in 2008.",
+  "zeigt": "2,5D-Bild mit Tiefe: green stevia leaves drying on a wooden tray in a laboratory",
+  "animation": "Polaroid anpinnen",
+  "inhalt": [
+   "zeit",
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 2,
+  "szene": 21
+ },
+ {
+  "satz": "Diamond Crystal salt is a Cargill brand.",
+  "zeigt": "Im Bild erscheint Polaroid anpinnen mit Inhalt \"DIAMOND CRYSTAL SALT.\"",
+  "animation": "Polaroid anpinnen",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 2,
+  "szene": 22
+ },
+ {
+  "satz": "And when winter comes, Cargill's deicing business sells salt for the roads.",
+  "zeigt": "Im Bild erscheint Polaroid anpinnen mit Inhalt \"ROAD SALT, TOO.\"",
+  "animation": "Polaroid anpinnen",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 2,
+  "szene": 22
+ },
+ {
+  "satz": "Its Nutrena feed has been in barns since Cargill bought the",
+  "zeigt": "Im Bild erscheint Ort und Datum tippen mit Inhalt [\"NUTRENA FEED\", \"CARGILL BRAND SINCE 1945\"]",
+  "animation": "Ort und Datum tippen",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 2,
+  "szene": 23
+ },
+ {
+  "satz": "brand in 1945.",
+  "zeigt": "2,5D-Bild mit Tiefe: paper sacks of animal feed stacked in a rustic barn",
+  "animation": "Foto erwacht",
+  "inhalt": [
+   "zeit",
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 2,
+  "szene": 23
+ },
+ {
+  "satz": "And Cargill is one of four meatpackers that together process about",
+  "zeigt": "Im Bild erscheint Polaroid anpinnen mit Inhalt {\"total\": 100, \"parts\": [[\"THE BIG FOUR\", 85, \"~85%\"], [\"EVERYONE ELSE\", 15, \"~15%\"]], \"pre\": \"\", \"suf\": \"%\", \"hl\": 0, \"",
+  "animation": "Polaroid anpinnen",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 2,
+  "szene": 24
+ },
+ {
+  "satz": "85 percent of America's beef.",
+  "zeigt": "2,5D-Bild mit Tiefe: refrigerated meat processing plant corridor with hanging hooks",
+  "animation": "Wand wächst",
+  "inhalt": [
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "antwort:what",
+  "kapitel": 2,
+  "szene": 24
+ },
+ {
+  "satz": "Zoom out further, and it gets bigger.",
+  "zeigt": "2,5D-Bild mit Tiefe: a world map on a dark wall with four red pins and red strings connecting continents",
+  "animation": "Foto erwacht",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 2,
+  "szene": 25
+ },
+ {
+  "satz": "Cargill is one of four trading houses,",
+  "zeigt": "2,5D-Bild mit Tiefe: four blank index cards pinned in a row on a cork board under lamp light",
+  "animation": "Lampe schwenkt",
+  "inhalt": [
+   "gefuehl"
+  ],
+  "genauigkeit": "stimmung",
+  "neugier": "",
+  "kapitel": 2,
+  "szene": 25
+ },
+ {
+  "satz": "nicknamed the A B C D, alongside A D M, Bunge,",
+  "zeigt": "Im Bild erscheint Aktenstapel (`motion` stack) mit Inhalt {\"comp\": \"stack\", \"props\": {\"label\": \"THE GRAIN TRADERS\", \"cards\": [[\"A\", \"ADM\"], [\"B\", \"BUNGE\"], [\"C\", \"CARGILL\"], [\"D\"",
+  "animation": "Aktenstapel (`motion` stack)",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 2,
+  "szene": 25
+ },
+ {
+  "satz": "and Louis Dreyfus.",
+  "zeigt": "2,5D-Bild mit Tiefe: four blank index cards pinned in a row on a cork board under lamp light",
+  "animation": "Polaroid anpinnen",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 2,
+  "szene": 25
+ },
+ {
+  "satz": "Together, according to estimates cited by The Guardian,",
+  "zeigt": "Im Bild erscheint Ort und Datum tippen mit Inhalt [\"75-90%\", \"OF GLOBAL GRAIN TRADE (EST., THE GUARDIAN)\"]",
+  "animation": "Ort und Datum tippen",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 2,
+  "szene": 26
+ },
+ {
+  "satz": "they handle somewhere between 75 and 90 percent of the world's grain trade.",
+  "zeigt": "2,5D-Bild mit Tiefe: a river of golden grain flowing on a conveyor belt into a ship's hold",
+  "animation": "Foto erwacht",
+  "inhalt": [
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 2,
+  "szene": 26
+ },
+ {
+  "satz": "Why such a wide range?",
+  "zeigt": "2,5D-Bild mit Tiefe: a ledger book closed with a padlock on a dark desk",
+  "animation": "Verdeckte Karte",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 2,
+  "szene": 27
+ },
+ {
+  "satz": "Because two of the four are private.",
+  "zeigt": "Im Bild erscheint Verdeckte Karte mit Inhalt \"2 OF 4: PRIVATE.\"",
+  "animation": "Verdeckte Karte",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 2,
+  "szene": 27
+ },
+ {
+  "satz": "Nobody outside can see the full numbers.",
+  "zeigt": "2,5D-Bild mit Tiefe: a ledger book closed with a padlock on a dark desk",
+  "animation": "Verdeckte Karte",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 2,
+  "szene": 27
+ },
+ {
+  "satz": "Today,",
+  "zeigt": "Im Bild erscheint Karte mit Fäden (`motion` map) mit Inhalt {\"comp\": \"map\", \"props\": {\"label\": \"CARGILL TODAY\", \"title\": \"70 COUNTRIES\", \"view\": \"world\", \"pins\": [{\"lonlat\": [-93.4",
+  "animation": "Karte mit Fäden (`motion` map)",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 2,
+  "szene": 28
+ },
+ {
+  "satz": "Cargill works in 70 countries with more than 155,000 employees.",
+  "zeigt": "2,5D-Bild mit Tiefe: workers in hard hats and hi-vis vests walking through a huge grain terminal at dawn",
+  "animation": "Lampe schwenkt",
+  "inhalt": [
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 2,
+  "szene": 28
+ },
+ {
+  "satz": "And here's a detail almost nobody knows.",
+  "zeigt": "Im Bild erscheint Polaroid anpinnen mit Inhalt \"FUN FACT.\"",
+  "animation": "Polaroid anpinnen",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 2,
+  "szene": 29
+ },
+ {
+  "satz": "In World War Two, this grain company built ships for the U.S.",
+  "zeigt": "Im Bild erscheint Polaroid anpinnen mit Inhalt \"SHIPS FOR THE NAVY.\"",
+  "animation": "Polaroid anpinnen",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 2,
+  "szene": 29
+ },
+ {
+  "satz": "Navy.",
+  "zeigt": "2,5D-Bild mit Tiefe: a riveted steel hull in a 1940s shipyard",
+  "animation": "Polaroid anpinnen",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 2,
+  "szene": 29
+ },
+ {
+  "satz": "At a shipyard in Savage, Minnesota, Cargill built 18 ships,",
+  "zeigt": "Im Bild erscheint Ort und Datum tippen mit Inhalt [\"SAVAGE, MINNESOTA\", \"WORLD WAR II\"]",
+  "animation": "Ort und Datum tippen",
+  "inhalt": [
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 2,
+  "szene": 30
+ },
+ {
+  "satz": "mostly gasoline tankers, plus 4 towboats.",
+  "zeigt": "2,5D-Bild mit Tiefe: a crowd of 1940s shipyard workers including women in overalls walking to work",
+  "animation": "Foto erwacht",
+  "inhalt": [
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 2,
+  "szene": 30
+ },
+ {
+  "satz": "At its peak, about 3,500 people worked there.",
+  "zeigt": "2,5D-Bild mit Tiefe: a crowd of 1940s shipyard workers including women in overalls walking to work",
+  "animation": "Wand wächst",
+  "inhalt": [
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 2,
+  "szene": 30
+ },
+ {
+  "satz": "A company that could do that could move almost anything.",
+  "zeigt": "Im Bild erscheint Polaroid anpinnen mit Inhalt \"IT COULD MOVE ANYTHING.\"",
+  "animation": "Polaroid anpinnen",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "frage:1972",
+  "kapitel": 2,
+  "szene": 31
+ },
+ {
+  "satz": "And in 1972, the whole world found out.",
+  "zeigt": "2,5D-Bild mit Tiefe: a 1970s grain ship silhouette at dusk with a red sky",
+  "animation": "Foto erwacht",
+  "inhalt": [
+   "zeit",
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 2,
+  "szene": 31
+ },
+ {
+  "satz": "",
+  "sek": 4.4,
+  "zeigt": "Akte rutscht über den Tisch, Deckblatt zeigt THE GRAIN ROBBERY",
+  "animation": "Akte wird zugeschoben",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 3
+ },
+ {
+  "satz": "Summer, 1972.",
+  "zeigt": "Im Bild erscheint Ort und Datum tippen mit Inhalt [\"SUMMER 1972\", \"SOVIET UNION\"]",
+  "animation": "Ort und Datum tippen",
+  "inhalt": [
+   "zeit",
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 3,
+  "szene": 32
+ },
+ {
+  "satz": "After a bad harvest, the Soviet Union quietly starts buying American grain.",
+  "zeigt": "2,5D-Bild mit Tiefe: a 1970s rotary telephone on a desk in a dim hotel room",
+  "animation": "Lampe schwenkt",
+  "inhalt": [
+   "gefuehl"
+  ],
+  "genauigkeit": "stimmung",
+  "neugier": "",
+  "kapitel": 3,
+  "szene": 32
+ },
+ {
+  "satz": "Its buyers deal with several private traders at once.",
+  "zeigt": "Im Bild erscheint Karte mit Fäden (`motion` map) mit Inhalt {\"comp\": \"map\", \"props\": {\"label\": \"THE GREAT GRAIN ROBBERY\", \"title\": \"U.S. WHEAT TO THE USSR\", \"view\": \"world\", \"pins\"",
+  "animation": "Karte mit Fäden (`motion` map)",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 3,
+  "szene": 33
+ },
+ {
+  "satz": "By the time anyone adds it up,",
+  "zeigt": "2,5D-Bild mit Tiefe: a mountain of wheat piled at a 1970s grain terminal",
+  "animation": "Polaroid anpinnen",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 3,
+  "szene": 33
+ },
+ {
+  "satz": "they've bought about a quarter of America's wheat crop, maybe more.",
+  "zeigt": "Im Bild erscheint Polaroid anpinnen mit Inhalt \"~1/4 OF THE U.S. WHEAT CROP.\"",
+  "animation": "Polaroid anpinnen",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 3,
+  "szene": 33
+ },
+ {
+  "satz": "Washington had even subsidized the exports.",
+  "zeigt": "2,5D-Bild mit Tiefe: a 1970s government office with stacks of federal paperwork and a rubber stamp",
+  "animation": "Foto erwacht",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 3,
+  "szene": 34
+ },
+ {
+  "satz": "The bill for taxpayers: about 300 million dollars.",
+  "zeigt": "Im Bild erscheint Zahl auf Papier mit Inhalt [\"$\", 300, \"M\", \"U.S. EXPORT SUBSIDIES\"]",
+  "animation": "Zahl auf Papier",
+  "inhalt": [
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 3,
+  "szene": 34
+ },
+ {
+  "satz": "Cargill sold around 1 million tons.",
+  "zeigt": "Im Bild erscheint Rekonstruktion im Polaroid mit Inhalt {\"clip\": \"dio/port\", \"caption\": \"1972 · RECONSTRUCTION\", \"stamp\": \"~1M TONS\", \"dur\": \"scene\", \"post\": {\"blur\": 0}}",
+  "animation": "Rekonstruktion im Polaroid",
+  "inhalt": [
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 3,
+  "szene": 35
+ },
+ {
+  "satz": "According to the company's history, it actually lost money on that sale.",
+  "zeigt": "2,5D-Bild mit Tiefe: a 1970s commodity trading pit chalkboard with prices being rewritten higher",
+  "animation": "Wand wächst",
+  "inhalt": [
+   "gefuehl"
+  ],
+  "genauigkeit": "stimmung",
+  "neugier": "antwort:1972",
+  "kapitel": 3,
+  "szene": 35
+ },
+ {
+  "satz": "Then American shoppers paid.",
+  "zeigt": "2,5D-Bild mit Tiefe: a 1970s supermarket checkout with a cash register and price stickers",
+  "animation": "Foto erwacht",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 3,
+  "szene": 36
+ },
+ {
+  "satz": "In 1973, food prices rose sharply.",
+  "zeigt": "Im Bild erscheint Ort und Datum tippen mit Inhalt [\"1973\", \"FOOD PRICES SURGE\"]",
+  "animation": "Ort und Datum tippen",
+  "inhalt": [
+   "zeit",
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 3,
+  "szene": 36
+ },
+ {
+  "satz": "It became known as the Great Grain Robbery.",
+  "zeigt": "Im Bild erscheint Beweis-Ausdruck mit Inhalt [\"“The Great\", \"Grain Robbery”\", \"HOW IT BECAME KNOWN\"]",
+  "animation": "Beweis-Ausdruck",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "frage:know",
+  "kapitel": 3,
+  "szene": 37
+ },
+ {
+  "satz": "And it left a question that still follows Cargill: what do",
+  "zeigt": "2,5D-Bild mit Tiefe: a dark room with a single telex machine printing paper",
+  "animation": "Lampe schwenkt",
+  "inhalt": [
+   "gefuehl"
+  ],
+  "genauigkeit": "stimmung",
+  "neugier": "",
+  "kapitel": 3,
+  "szene": 37
+ },
+ {
+  "satz": "a few private traders know that governments don't?",
+  "zeigt": "2,5D-Bild mit Tiefe: a dark room with a single telex machine printing paper",
+  "animation": "Polaroid anpinnen",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 3,
+  "szene": 37
+ },
+ {
+  "satz": "",
+  "sek": 4.4,
+  "zeigt": "Akte rutscht über den Tisch, Deckblatt zeigt THE SILENCE",
+  "animation": "Akte wird zugeschoben",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 4
+ },
+ {
+  "satz": "To understand Cargill's power, you have to understand its silence.",
+  "zeigt": "Im Bild erscheint Lampe schwenkt mit Inhalt \"ITS SILENCE.\"",
+  "animation": "Lampe schwenkt",
+  "inhalt": [
+   "gefuehl"
+  ],
+  "genauigkeit": "stimmung",
+  "neugier": "",
+  "kapitel": 4,
+  "szene": 38
+ },
+ {
+  "satz": "Its headquarters sits near Lake Minnetonka in Minnesota.",
+  "zeigt": "Im Bild erscheint Ort und Datum tippen mit Inhalt [\"LAKE MINNETONKA, MN\", \"\\\"THE LAKE OFFICE\\\"\"]",
+  "animation": "Ort und Datum tippen",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 4,
+  "szene": 39
+ },
+ {
+  "satz": "Executives work in a French-style mansion the company calls the Lake Office.",
+  "zeigt": "2,5D-Bild mit Tiefe: a long wood-panelled corridor in an old mansion office",
+  "animation": "Foto erwacht",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 4,
+  "szene": 39
+ },
+ {
+  "satz": "A public company must publish detailed results every quarter.",
+  "zeigt": "Im Bild erscheint Vorher/Nachher mit Inhalt {\"left_img\": \"40\", \"right_img\": \"40_b\", \"left\": \"PUBLIC COMPANY\", \"right\": \"CARGILL\", \"left_sub\": \"REPORTS EVERY QUARTER",
+  "animation": "Vorher/Nachher",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 4,
+  "szene": 40
+ },
+ {
+  "satz": "Cargill doesn't have to.",
+  "zeigt": "2,5D-Bild mit Tiefe: a closed curtain in a mansion window with a sliver of light",
+  "animation": "Wand wächst",
+  "inhalt": [
+   "gefuehl"
+  ],
+  "genauigkeit": "stimmung",
+  "neugier": "",
+  "kapitel": 4,
+  "szene": 40
+ },
+ {
+  "satz": "It shares what it chooses.",
+  "zeigt": "2,5D-Bild mit Tiefe: a closed curtain in a mansion window with a sliver of light",
+  "animation": "Foto erwacht",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "antwort:know",
+  "kapitel": 4,
+  "szene": 40
+ },
+ {
+  "satz": "According to Forbes, the family owns about 88 percent.",
+  "zeigt": "Im Bild erscheint Große Zahl (`motion` counter) mit Inhalt {\"comp\": \"counter\", \"props\": {\"label\": \"CARGILL-MACMILLAN FAMILY · FORBES 2026\", \"value\": 67.9, \"dec\": 1, \"prefix\": \"$\",",
+  "animation": "Große Zahl (`motion` counter)",
+  "inhalt": [
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 4,
+  "szene": 41
+ },
+ {
+  "satz": "And the family keeps growing: at least 100 members,",
+  "zeigt": "2,5D-Bild mit Tiefe: a grand family estate dining hall with dozens of empty chairs and silver candlesticks",
+  "animation": "Lampe schwenkt",
+  "inhalt": [
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 4,
+  "szene": 41
+ },
+ {
+  "satz": "worth an estimated 67.9 billion dollars.",
+  "zeigt": "2,5D-Bild mit Tiefe: a grand family estate dining hall with dozens of empty chairs and silver candlesticks",
+  "animation": "Polaroid anpinnen",
+  "inhalt": [
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 4,
+  "szene": 41
+ },
+ {
+  "satz": "21 of them are billionaires.",
+  "zeigt": "Im Bild erscheint Raster (`motion` grid) mit Inhalt {\"comp\": \"grid\", \"props\": {\"label\": \"ONE FAMILY\", \"icon\": \"person\", \"value\": 21, \"suffix\": \"\", \"caption\": \"BILLIONAIRES ",
+  "animation": "Raster (`motion` grid)",
+  "inhalt": [
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 4,
+  "szene": 42
+ },
+ {
+  "satz": "But none of them runs the company.",
+  "zeigt": "2,5D-Bild mit Tiefe: an empty executive leather chair at the head of a boardroom table",
+  "animation": "Foto erwacht",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 4,
+  "szene": 43
+ },
+ {
+  "satz": "The last family C.E.O., Whitney MacMillan, stepped down in 1995.",
+  "zeigt": "Im Bild erscheint Ort und Datum tippen mit Inhalt [\"1995\", \"LAST FAMILY CEO STEPS DOWN\"]",
+  "animation": "Ort und Datum tippen",
+  "inhalt": [
+   "zeit",
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 4,
+  "szene": 43
+ },
+ {
+  "satz": "Today, the C.E.O.",
+  "zeigt": "2,5D-Bild mit Tiefe: a boardroom door with light under it",
+  "animation": "Wand wächst",
+  "inhalt": [
+   "gefuehl"
+  ],
+  "genauigkeit": "stimmung",
+  "neugier": "",
+  "kapitel": 4,
+  "szene": 43
+ },
+ {
+  "satz": "is Brian Sikes, a career Cargill executive from outside the family.",
+  "zeigt": "Im Bild erscheint Polaroid anpinnen mit Inhalt \"CEO: BRIAN SIKES (NOT FAMILY).\"",
+  "animation": "Polaroid anpinnen",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 4,
+  "szene": 43
+ },
+ {
+  "satz": "Staying private has a price.",
+  "zeigt": "2,5D-Bild mit Tiefe: a crack running through a marble floor of an old mansion hall",
+  "animation": "Foto erwacht",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 4,
+  "szene": 44
+ },
+ {
+  "satz": "In 2011, it nearly cracked the whole arrangement.",
+  "zeigt": "Im Bild erscheint Ort und Datum tippen mit Inhalt [\"2011\", \"A CRACK IN THE FAMILY FORTRESS\"]",
+  "animation": "Ort und Datum tippen",
+  "inhalt": [
+   "zeit",
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 4,
+  "szene": 44
+ },
+ {
+  "satz": "Charitable trusts set up by heiress Margaret A.",
+  "zeigt": "2,5D-Bild mit Tiefe: old trust deed documents tied with ribbon on a desk next to a share certificate",
+  "animation": "Lampe schwenkt",
+  "inhalt": [
+   "gefuehl"
+  ],
+  "genauigkeit": "stimmung",
+  "neugier": "",
+  "kapitel": 4,
+  "szene": 45
+ },
+ {
+  "satz": "Cargill held mostly Cargill stock.",
+  "zeigt": "2,5D-Bild mit Tiefe: old trust deed documents tied with ribbon on a desk next to a share certificate",
+  "animation": "Polaroid anpinnen",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 4,
+  "szene": 45
+ },
+ {
+  "satz": "They needed cash.",
+  "zeigt": "Im Bild erscheint Polaroid anpinnen mit Inhalt \"THEY NEEDED CASH.\"",
+  "animation": "Polaroid anpinnen",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 4,
+  "szene": 45
+ },
+ {
+  "satz": "A stock market listing would have opened the books.",
+  "zeigt": "2,5D-Bild mit Tiefe: a stock exchange trading floor at night",
+  "animation": "Foto erwacht",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "frage:behind",
+  "kapitel": 4,
+  "szene": 46
+ },
+ {
+  "satz": "So instead of an I.P.O.,",
+  "zeigt": "Im Bild erscheint Akte dreht sich um (`motion` flip) mit Inhalt {\"comp\": \"flip\", \"props\": {\"teaser\": \"Instead of an IPO ...\", \"front\": {\"title\": \"OPEN THE BOOKS?\", \"icon\": \"lock\"}, \"ba",
+  "animation": "Akte dreht sich um (`motion` flip)",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 4,
+  "szene": 46
+ },
+ {
+  "satz": "Cargill gave up its 64 percent stake in the fertilizer giant Mosaic.",
+  "zeigt": "2,5D-Bild mit Tiefe: giant piles of fertilizer granules inside a warehouse",
+  "animation": "Wand wächst",
+  "inhalt": [
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 4,
+  "szene": 46
+ },
+ {
+  "satz": "A deal worth 24.3 billion dollars.",
+  "zeigt": "2,5D-Bild mit Tiefe: giant piles of fertilizer granules inside a warehouse",
+  "animation": "Foto erwacht",
+  "inhalt": [
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 4,
+  "szene": 46
+ },
+ {
+  "satz": "24 billion dollars, and the doors stayed closed.",
+  "zeigt": "Im Bild erscheint Lampe schwenkt mit Inhalt \"THE DOORS STAYED CLOSED.\"",
+  "animation": "Lampe schwenkt",
+  "inhalt": [
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 4,
+  "szene": 47
+ },
+ {
+  "satz": "So what happens behind them?",
+  "zeigt": "2,5D-Bild mit Tiefe: heavy double doors of a mansion closing",
+  "animation": "Lampe schwenkt",
+  "inhalt": [
+   "gefuehl"
+  ],
+  "genauigkeit": "stimmung",
+  "neugier": "antwort:private",
+  "kapitel": 4,
+  "szene": 47
+ },
+ {
+  "satz": "",
+  "sek": 4.4,
+  "zeigt": "Akte rutscht über den Tisch, Deckblatt zeigt THE ACCUSATIONS",
+  "animation": "Akte wird zugeschoben",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 5
+ },
+ {
+  "satz": "Ivory Coast.",
+  "zeigt": "Im Bild erscheint Ort und Datum tippen mit Inhalt [\"IVORY COAST\", \"THE WORLD'S TOP COCOA SOURCE\"]",
+  "animation": "Ort und Datum tippen",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 5,
+  "szene": 48
+ },
+ {
+  "satz": "The world's biggest source of cocoa,",
+  "zeigt": "2,5D-Bild mit Tiefe: cocoa beans drying on wooden racks in the sun in West Africa",
+  "animation": "Polaroid anpinnen",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 5,
+  "szene": 48
+ },
+ {
+  "satz": "and the start of the chocolate in your hand.",
+  "zeigt": "2,5D-Bild mit Tiefe: cocoa beans drying on wooden racks in the sun in West Africa",
+  "animation": "Foto erwacht",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 5,
+  "szene": 48
+ },
+ {
+  "satz": "In 2005,",
+  "zeigt": "Im Bild erscheint Polaroid anpinnen mit Inhalt {\"files\": [\"DOE_v_NESTLE_2005\", \"COCOA_SUPPLY\", \"SOY_BRAZIL\"], \"open\": 0, \"title\": \"DOE v. NESTLE USA\", \"lines\": [\"FILED",
+  "animation": "Polaroid anpinnen",
+  "inhalt": [
+   "zeit",
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "frage:court",
+  "kapitel": 5,
+  "szene": 49
+ },
+ {
+  "satz": "men from Mali who said they had been trafficked as children",
+  "zeigt": "2,5D-Bild mit Tiefe: a legal complaint document on a desk with a blank caption",
+  "animation": "Wand wächst",
+  "inhalt": [
+   "gefuehl"
+  ],
+  "genauigkeit": "stimmung",
+  "neugier": "",
+  "kapitel": 5,
+  "szene": 49
+ },
+ {
+  "satz": "to work on cocoa farms sued Nestlé U.S.A.,",
+  "zeigt": "2,5D-Bild mit Tiefe: a legal complaint document on a desk with a blank caption",
+  "animation": "Foto erwacht",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 5,
+  "szene": 49
+ },
+ {
+  "satz": "Cargill and others in a federal court in Los Angeles.",
+  "zeigt": "2,5D-Bild mit Tiefe: a legal complaint document on a desk with a blank caption",
+  "animation": "Lampe schwenkt",
+  "inhalt": [
+   "gefuehl"
+  ],
+  "genauigkeit": "stimmung",
+  "neugier": "",
+  "kapitel": 5,
+  "szene": 49
+ },
+ {
+  "satz": "They alleged the companies aided and abetted the abuse by buying",
+  "zeigt": "Im Bild erscheint Polaroid anpinnen mit Inhalt \"ALLEGED: AIDING AND ABETTING.\"",
+  "animation": "Polaroid anpinnen",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 5,
+  "szene": 50
+ },
+ {
+  "satz": "the cocoa and supporting the farms with money and training.",
+  "zeigt": "2,5D-Bild mit Tiefe: sacks of cocoa beans stacked in a West African warehouse",
+  "animation": "Polaroid anpinnen",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 5,
+  "szene": 50
+ },
+ {
+  "satz": "The companies fought the case for 16 years.",
+  "zeigt": "Im Bild erscheint Zahl auf Papier mit Inhalt [\"\", 16, \" YEARS\", \"IN COURT (2005-2021)\"]",
+  "animation": "Zahl auf Papier",
+  "inhalt": [
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 5,
+  "szene": 51
+ },
+ {
+  "satz": "It went all the way to the Supreme Court.",
+  "zeigt": "2,5D-Bild mit Tiefe: the white marble facade of the US Supreme Court building at dusk",
+  "animation": "Foto erwacht",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 5,
+  "szene": 51
+ },
+ {
+  "satz": "June 17, 2021.",
+  "zeigt": "Im Bild erscheint Ort und Datum tippen mit Inhalt [\"JUNE 17, 2021\", \"U.S. SUPREME COURT\"]",
+  "animation": "Ort und Datum tippen",
+  "inhalt": [
+   "zeit",
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 5,
+  "szene": 52
+ },
+ {
+  "satz": "The Court rules 8 to 1 against the plaintiffs,",
+  "zeigt": "Im Bild erscheint Stempel mit Inhalt \"8-1\"",
+  "animation": "Stempel",
+  "inhalt": [
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 5,
+  "szene": 52
+ },
+ {
+  "satz": "and throws out the ruling that let their case go forward.",
+  "zeigt": "2,5D-Bild mit Tiefe: a wooden judge's gavel resting on a block in a grand courtroom",
+  "animation": "Wand wächst",
+  "inhalt": [
+   "gefuehl"
+  ],
+  "genauigkeit": "stimmung",
+  "neugier": "",
+  "kapitel": 5,
+  "szene": 52
+ },
+ {
+  "satz": "The justices never decided whether the companies were responsible.",
+  "zeigt": "Im Bild erscheint Textmarker mit Inhalt {\"title\": \"NESTLE USA, INC. v. DOE  —  U.S. SUPREME COURT, 2021\", \"lines\": [\"\\\"Nearly all the conduct that\", \"they say a",
+  "animation": "Textmarker",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 5,
+  "szene": 53
+ },
+ {
+  "satz": "They ruled that nearly everything described had happened outside the United States.",
+  "zeigt": "2,5D-Bild mit Tiefe: a printed court opinion with a highlighted paragraph under a desk lamp",
+  "animation": "Lupe",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "antwort:court",
+  "kapitel": 5,
+  "szene": 53
+ },
+ {
+  "satz": "Then there's the forest.",
+  "zeigt": "2,5D-Bild mit Tiefe: aerial view of a rainforest edge cut sharply by a vast soy field in Brazil",
+  "animation": "Lampe schwenkt",
+  "inhalt": [
+   "gefuehl"
+  ],
+  "genauigkeit": "stimmung",
+  "neugier": "frage:forest",
+  "kapitel": 5,
+  "szene": 54
+ },
+ {
+  "satz": "In 2019,",
+  "zeigt": "Im Bild erscheint Ort und Datum tippen mit Inhalt [\"JULY 2019\", \"MIGHTY EARTH REPORT\"]",
+  "animation": "Ort und Datum tippen",
+  "inhalt": [
+   "zeit",
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 5,
+  "szene": 54
+ },
+ {
+  "satz": "the campaign group Mighty Earth published a report with a brutal title.",
+  "zeigt": "2,5D-Bild mit Tiefe: a printed report face down on a dark desk with a red paperclip",
+  "animation": "Polaroid anpinnen",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 5,
+  "szene": 54
+ },
+ {
+  "satz": "Cargill: the worst company in the world.",
+  "zeigt": "Im Bild erscheint Schwärzung mit Inhalt {\"top\": \"REPORT TITLE  ·  MIGHTY EARTH, JULY 2019\", \"name\": \"THE WORST COMPANY IN THE WORLD\", \"bottom\": \"A CAMPAIGN GROU",
+  "animation": "Schwärzung",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 5,
+  "szene": 55
+ },
+ {
+  "satz": "According to Mighty Earth, Cargill showed a pattern of deception and destruction,",
+  "zeigt": "2,5D-Bild mit Tiefe: a bulldozer silhouette at the edge of a tropical forest at dusk",
+  "animation": "Foto erwacht",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 5,
+  "szene": 55
+ },
+ {
+  "satz": "from soy fields to cocoa farms.",
+  "zeigt": "2,5D-Bild mit Tiefe: a bulldozer silhouette at the edge of a tropical forest at dusk",
+  "animation": "Wand wächst",
+  "inhalt": [
+   "gefuehl"
+  ],
+  "genauigkeit": "stimmung",
+  "neugier": "antwort:behind",
+  "kapitel": 5,
+  "szene": 55
+ },
+ {
+  "satz": "Cargill says it is committed to ending deforestation in its supply chains.",
+  "zeigt": "Im Bild erscheint Polaroid anpinnen mit Inhalt \"CARGILL: COMMITTED TO ENDING DEFORESTATION.\"",
+  "animation": "Polaroid anpinnen",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 5,
+  "szene": 56
+ },
+ {
+  "satz": "The pressure didn't stop.",
+  "zeigt": "2,5D-Bild mit Tiefe: a river port grain terminal on the Amazon at dusk",
+  "animation": "Foto erwacht",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "frage:price",
+  "kapitel": 5,
+  "szene": 57
+ },
+ {
+  "satz": "In May 2023,",
+  "zeigt": "Im Bild erscheint Ort und Datum tippen mit Inhalt [\"MAY 2023\", \"CLIENTEARTH COMPLAINT\"]",
+  "animation": "Ort und Datum tippen",
+  "inhalt": [
+   "zeit",
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 5,
+  "szene": 57
+ },
+ {
+  "satz": "the legal group ClientEarth filed a complaint with the U.S.",
+  "zeigt": "2,5D-Bild mit Tiefe: a formal complaint dossier with a red ribbon on a government desk",
+  "animation": "Lampe schwenkt",
+  "inhalt": [
+   "gefuehl"
+  ],
+  "genauigkeit": "stimmung",
+  "neugier": "",
+  "kapitel": 5,
+  "szene": 57
+ },
+ {
+  "satz": "government over Cargill's soy in Brazil.",
+  "zeigt": "2,5D-Bild mit Tiefe: a formal complaint dossier with a red ribbon on a government desk",
+  "animation": "Polaroid anpinnen",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 5,
+  "szene": 57
+ },
+ {
+  "satz": "Two years later, the U.S.",
+  "zeigt": "2,5D-Bild mit Tiefe: a formal complaint dossier with a red ribbon on a government desk",
+  "animation": "Foto erwacht",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 5,
+  "szene": 57
+ },
+ {
+  "satz": "office declined to examine it further.",
+  "zeigt": "Im Bild erscheint Polaroid anpinnen mit Inhalt \"2025: NOT EXAMINED FURTHER.\"",
+  "animation": "Polaroid anpinnen",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 5,
+  "szene": 57
+ },
+ {
+  "satz": "And this spring, Brazilian labour prosecutors sued Cargill,",
+  "zeigt": "Im Bild erscheint Karte mit Fäden (`motion` map) mit Inhalt {\"comp\": \"map\", \"props\": {\"label\": \"BRAZIL · SOY SUPPLY CHAIN\", \"title\": \"R$109M LAWSUIT\", \"view\": [-58, -10, 500], \"pin",
+  "animation": "Karte mit Fäden (`motion` map)",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 5,
+  "szene": 58
+ },
+ {
+  "satz": "seeking 109 million reais over alleged grave human",
+  "zeigt": "2,5D-Bild mit Tiefe: Brazilian real banknotes in a stack on a court file",
+  "animation": "Wand wächst",
+  "inhalt": [
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 5,
+  "szene": 58
+ },
+ {
+  "satz": "rights violations in its soy supply chain.",
+  "zeigt": "2,5D-Bild mit Tiefe: Brazilian real banknotes in a stack on a court file",
+  "animation": "Foto erwacht",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 5,
+  "szene": 58
+ },
+ {
+  "satz": "The case is ongoing.",
+  "zeigt": "Im Bild erscheint Polaroid anpinnen mit Inhalt \"CASE ONGOING.\"",
+  "animation": "Polaroid anpinnen",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "antwort:forest",
+  "kapitel": 5,
+  "szene": 58
+ },
+ {
+  "satz": "Back in America, the questions are about price.",
+  "zeigt": "2,5D-Bild mit Tiefe: a supermarket meat counter with steaks under glass and blank price tags",
+  "animation": "Lampe schwenkt",
+  "inhalt": [
+   "gefuehl"
+  ],
+  "genauigkeit": "stimmung",
+  "neugier": "",
+  "kapitel": 5,
+  "szene": 59
+ },
+ {
+  "satz": "Cargill has paid to settle several antitrust lawsuits over meat, without admitting wrongdoing.",
+  "zeigt": "Im Bild erscheint Polaroid anpinnen mit Inhalt \"NO ADMISSION OF WRONGDOING.\"",
+  "animation": "Polaroid anpinnen",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 5,
+  "szene": 59
+ },
+ {
+  "satz": "In one, a consumer beef case approved this May,",
+  "zeigt": "2,5D-Bild mit Tiefe: a cheque-like settlement document next to a gavel and a pack of ground beef on a desk",
+  "animation": "Polaroid anpinnen",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 5,
+  "szene": 60
+ },
+ {
+  "satz": "Cargill agreed to pay 32.5 million dollars.",
+  "zeigt": "Im Bild erscheint Zahl auf Papier mit Inhalt [\"$\", 32.5, \"M\", \"BEEF SETTLEMENT · APPROVED MAY 2026\"]",
+  "animation": "Zahl auf Papier",
+  "inhalt": [
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 5,
+  "szene": 60
+ },
+ {
+  "satz": "And in November 2025,",
+  "zeigt": "Im Bild erscheint Ort und Datum tippen mit Inhalt [\"NOVEMBER 2025\", \"PRESIDENT ORDERS DOJ PROBE\"]",
+  "animation": "Ort und Datum tippen",
+  "inhalt": [
+   "zeit",
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "frage:cracks",
+  "kapitel": 5,
+  "szene": 61
+ },
+ {
+  "satz": "President Trump ordered the Justice Department to investigate meatpackers over beef prices.",
+  "zeigt": "2,5D-Bild mit Tiefe: the Justice Department building in Washington at night",
+  "animation": "Foto erwacht",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 5,
+  "szene": 61
+ },
+ {
+  "satz": "Then, this April,",
+  "zeigt": "Im Bild erscheint Aktenstapel (`motion` stack) mit Inhalt {\"comp\": \"stack\", \"props\": {\"label\": \"BEEF PRICES · FEDERAL PROBE\", \"cards\": [[\"NOV 2025\", \"Probe ordered\"], [\"APR 2026\"",
+  "animation": "Aktenstapel (`motion` stack)",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 5,
+  "szene": 62
+ },
+ {
+  "satz": "Bloomberg reported that the Justice Department had opened a criminal investigation into beef companies,",
+  "zeigt": "2,5D-Bild mit Tiefe: a refrigerated beef truck driving on a highway at night",
+  "animation": "Wand wächst",
+  "inhalt": [
+   "gefuehl"
+  ],
+  "genauigkeit": "stimmung",
+  "neugier": "",
+  "kapitel": 5,
+  "szene": 62
+ },
+ {
+  "satz": "Cargill among them.",
+  "zeigt": "2,5D-Bild mit Tiefe: a refrigerated beef truck driving on a highway at night",
+  "animation": "Foto erwacht",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 5,
+  "szene": 62
+ },
+ {
+  "satz": "No one has been charged.",
+  "zeigt": "2,5D-Bild mit Tiefe: a refrigerated beef truck driving on a highway at night",
+  "animation": "Lampe schwenkt",
+  "inhalt": [
+   "gefuehl"
+  ],
+  "genauigkeit": "stimmung",
+  "neugier": "antwort:price",
+  "kapitel": 5,
+  "szene": 62
+ },
+ {
+  "satz": "",
+  "sek": 4.4,
+  "zeigt": "Akte rutscht über den Tisch, Deckblatt zeigt THE CRACKS",
+  "animation": "Akte wird zugeschoben",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 6
+ },
+ {
+  "satz": "Even giants wobble.",
+  "zeigt": "2,5D-Bild mit Tiefe: an empty open-plan corporate office with chairs pushed in and a cardboard box on a desk",
+  "animation": "Polaroid anpinnen",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 6,
+  "szene": 63
+ },
+ {
+  "satz": "In December 2024,",
+  "zeigt": "Im Bild erscheint Ort und Datum tippen mit Inhalt [\"DECEMBER 2024\", \"~8,000 JOBS CUT\"]",
+  "animation": "Ort und Datum tippen",
+  "inhalt": [
+   "zeit",
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 6,
+  "szene": 63
+ },
+ {
+  "satz": "Cargill announced it would cut about 5 percent of its workforce.",
+  "zeigt": "2,5D-Bild mit Tiefe: rows of empty desks with switched-off monitors in a large office",
+  "animation": "Foto erwacht",
+  "inhalt": [
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 6,
+  "szene": 63
+ },
+ {
+  "satz": "Around 8,000 jobs.",
+  "zeigt": "2,5D-Bild mit Tiefe: rows of empty desks with switched-off monitors in a large office",
+  "animation": "Wand wächst",
+  "inhalt": [
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 6,
+  "szene": 63
+ },
+ {
+  "satz": "It closed a turkey plant in Arkansas, sold its Virginia turkey operations,",
+  "zeigt": "Im Bild erscheint Polaroid anpinnen mit Inhalt \"ARKANSAS PLANT: CLOSED.\"",
+  "animation": "Polaroid anpinnen",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 6,
+  "szene": 64
+ },
+ {
+  "satz": "and has been shrinking its turkey business.",
+  "zeigt": "Im Bild erscheint Polaroid anpinnen mit Inhalt \"TURKEY: SHRINKING.\"",
+  "animation": "Polaroid anpinnen",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 6,
+  "szene": 64
+ },
+ {
+  "satz": "In August, Cargill reported 164 billion dollars in revenue.",
+  "zeigt": "Im Bild erscheint Ort und Datum tippen mit Inhalt [\"AUGUST 2026\", \"REVENUE: $164 BILLION\"]",
+  "animation": "Ort und Datum tippen",
+  "inhalt": [
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "frage:villain",
+  "kapitel": 6,
+  "szene": 65
+ },
+ {
+  "satz": "But it cut its dividend to 865 million,",
+  "zeigt": "Im Bild erscheint Diagramm baut sich auf mit Inhalt {\"title\": \"DIVIDEND TO THE OWNERS\", \"items\": [[\"FY 2025\", 1.5, \"~$1.5B\"], [\"FY 2026\", 0.865, \"$865M\"]], \"hl\": 1, \"source",
+  "animation": "Diagramm baut sich auf",
+  "inhalt": [
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 6,
+  "szene": 65
+ },
+ {
+  "satz": "down from a record of about 1.5 billion the year before.",
+  "zeigt": "2,5D-Bild mit Tiefe: a smaller stack of gold coins next to a taller one on a dark table",
+  "animation": "Foto erwacht",
+  "inhalt": [
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 6,
+  "szene": 65
+ },
+ {
+  "satz": "And in the first quarter of its new fiscal year,",
+  "zeigt": "2,5D-Bild mit Tiefe: cattle at an auction ring with a price board",
+  "animation": "Lampe schwenkt",
+  "inhalt": [
+   "gefuehl"
+  ],
+  "genauigkeit": "stimmung",
+  "neugier": "",
+  "kapitel": 6,
+  "szene": 66
+ },
+ {
+  "satz": "profit fell by more than half.",
+  "zeigt": "Im Bild erscheint Polaroid anpinnen mit Inhalt \"Q1 PROFIT: -52%.\"",
+  "animation": "Polaroid anpinnen",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 6,
+  "szene": 66
+ },
+ {
+  "satz": "Part of that was a one-time tax gain a year earlier.",
+  "zeigt": "Im Bild erscheint Polaroid anpinnen mit Inhalt \"(A ONE-TIME TAX GAIN IN 2025)\"",
+  "animation": "Polaroid anpinnen",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 6,
+  "szene": 66
+ },
+ {
+  "satz": "But high cattle prices and cocoa losses hurt, too.",
+  "zeigt": "2,5D-Bild mit Tiefe: cocoa beans spilling from a torn sack onto a dark floor",
+  "animation": "Polaroid anpinnen",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "antwort:cracks",
+  "kapitel": 6,
+  "szene": 66
+ },
+ {
+  "satz": "",
+  "sek": 4.4,
+  "zeigt": "Akte rutscht über den Tisch, Deckblatt zeigt THE CATCH",
+  "animation": "Akte wird zugeschoben",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 7
+ },
+ {
+  "satz": "Now, to be fair.",
+  "zeigt": "Im Bild erscheint Polaroid anpinnen mit Inhalt \"TO BE FAIR ...\"",
+  "animation": "Polaroid anpinnen",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 7,
+  "szene": 67
+ },
+ {
+  "satz": "Cargill would say its scale is exactly what keeps food moving",
+  "zeigt": "2,5D-Bild mit Tiefe: a grain ship sailing out of a port at sunrise",
+  "animation": "Foto erwacht",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 7,
+  "szene": 67
+ },
+ {
+  "satz": "when harvests fail or ports close.",
+  "zeigt": "2,5D-Bild mit Tiefe: a grain ship sailing out of a port at sunrise",
+  "animation": "Wand wächst",
+  "inhalt": [
+   "gefuehl"
+  ],
+  "genauigkeit": "stimmung",
+  "neugier": "",
+  "kapitel": 7,
+  "szene": 67
+ },
+ {
+  "satz": "None of the cases in this file has ended in a conviction,",
+  "zeigt": "Im Bild erscheint Aktenstapel (`motion` stack) mit Inhalt {\"comp\": \"stack\", \"props\": {\"label\": \"STATUS · NOV 2026\", \"cards\": [[\"CONVICTIONS\", \"None\"], [\"BEEF PROBE\", \"No charges\"",
+  "animation": "Aktenstapel (`motion` stack)",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 7,
+  "szene": 68
+ },
+ {
+  "satz": "and no one has been charged in the federal beef investigation.",
+  "zeigt": "2,5D-Bild mit Tiefe: three closed case files on a desk with blank labels and no stamps",
+  "animation": "Foto erwacht",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 7,
+  "szene": 68
+ },
+ {
+  "satz": "The settlements came without any admission of wrongdoing.",
+  "zeigt": "2,5D-Bild mit Tiefe: three closed case files on a desk with blank labels and no stamps",
+  "animation": "Lampe schwenkt",
+  "inhalt": [
+   "gefuehl"
+  ],
+  "genauigkeit": "stimmung",
+  "neugier": "",
+  "kapitel": 7,
+  "szene": 68
+ },
+ {
+  "satz": "And being private isn't a crime.",
+  "zeigt": "Im Bild erscheint Polaroid anpinnen mit Inhalt \"PRIVATE IS NOT A CRIME.\"",
+  "animation": "Polaroid anpinnen",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "frage:end",
+  "kapitel": 7,
+  "szene": 69
+ },
+ {
+  "satz": "It's a choice the family has made for over a century.",
+  "zeigt": "2,5D-Bild mit Tiefe: a closed mahogany door with a polished brass handle in warm light",
+  "animation": "Polaroid anpinnen",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 7,
+  "szene": 69
+ },
+ {
+  "satz": "In our view, the question isn't whether Cargill is a villain.",
+  "zeigt": "Im Bild erscheint Polaroid anpinnen mit Inhalt \"OUR VIEW:\"",
+  "animation": "Polaroid anpinnen",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 7,
+  "szene": 70
+ },
+ {
+  "satz": "It's whether anyone should have this much quiet influence over what the world eats.",
+  "zeigt": "Im Bild erscheint Polaroid anpinnen mit Inhalt \"HOW MUCH INFLUENCE IS TOO MUCH?\"",
+  "animation": "Polaroid anpinnen",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "antwort:villain",
+  "kapitel": 7,
+  "szene": 70
+ },
+ {
+  "satz": "",
+  "sek": 4.4,
+  "zeigt": "Akte rutscht über den Tisch, Deckblatt zeigt THE VERDICT",
+  "animation": "Akte wird zugeschoben",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 8
+ },
+ {
+  "satz": "Remember the burger, the chocolate bar, the salt?",
+  "zeigt": "2,5D-Bild mit Tiefe: a pull-back view of a whole cork board covered with polaroids",
+  "animation": "Wand wächst",
+  "inhalt": [
+   "gefuehl"
+  ],
+  "genauigkeit": "stimmung",
+  "neugier": "",
+  "kapitel": 8,
+  "szene": 71
+ },
+ {
+  "satz": "Follow the string behind each one,",
+  "zeigt": "Im Bild erscheint Wand wächst mit Inhalt \"FOLLOW THE STRING.\"",
+  "animation": "Wand wächst",
+  "inhalt": [
+   "gefuehl"
+  ],
+  "genauigkeit": "stimmung",
+  "neugier": "",
+  "kapitel": 8,
+  "szene": 71
+ },
+ {
+  "satz": "and you keep ending up at the same mansion in Minnesota.",
+  "zeigt": "2,5D-Bild mit Tiefe: a mansion window glowing in the dark through trees",
+  "animation": "Wand wächst",
+  "inhalt": [
+   "gefuehl"
+  ],
+  "genauigkeit": "stimmung",
+  "neugier": "",
+  "kapitel": 8,
+  "szene": 71
+ },
+ {
+  "satz": "So where does this go?",
+  "zeigt": "2,5D-Bild mit Tiefe: a judge's gavel striking on a wooden block in a dark courtroom",
+  "animation": "Foto erwacht",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 8,
+  "szene": 72
+ },
+ {
+  "satz": "Scenario one: Washington cracks down on the meatpackers,",
+  "zeigt": "Im Bild erscheint Polaroid anpinnen mit Inhalt \"SCENARIO 1: CRACKDOWN.\"",
+  "animation": "Polaroid anpinnen",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 8,
+  "szene": 72
+ },
+ {
+  "satz": "and Cargill has to change how it does business.",
+  "zeigt": "2,5D-Bild mit Tiefe: a judge's gavel striking on a wooden block in a dark courtroom",
+  "animation": "Lampe schwenkt",
+  "inhalt": [
+   "gefuehl"
+  ],
+  "genauigkeit": "stimmung",
+  "neugier": "",
+  "kapitel": 8,
+  "szene": 72
+ },
+ {
+  "satz": "Scenario two: nothing changes.",
+  "zeigt": "Im Bild erscheint Polaroid anpinnen mit Inhalt \"SCENARIO 2: NOTHING CHANGES.\"",
+  "animation": "Polaroid anpinnen",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 8,
+  "szene": 73
+ },
+ {
+  "satz": "The family stays private, and the quiet machine keeps running.",
+  "zeigt": "2,5D-Bild mit Tiefe: grain conveyor belts running at night in an empty terminal",
+  "animation": "Polaroid anpinnen",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 8,
+  "szene": 73
+ },
+ {
+  "satz": "Scenario three: one day the heirs want out,",
+  "zeigt": "Im Bild erscheint Polaroid anpinnen mit Inhalt \"SCENARIO 3: CARGILL GOES PUBLIC.\"",
+  "animation": "Polaroid anpinnen",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 8,
+  "szene": 74
+ },
+ {
+  "satz": "and Cargill finally lists on the stock market.",
+  "zeigt": "2,5D-Bild mit Tiefe: a stock exchange floor lighting up at opening bell",
+  "animation": "Foto erwacht",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 8,
+  "szene": 74
+ },
+ {
+  "satz": "For the first time, the world sees inside.",
+  "zeigt": "Im Bild erscheint Stempel mit Inhalt \"CASE OPEN\"",
+  "animation": "Stempel",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "antwort:end",
+  "kapitel": 8,
+  "szene": 74
+ },
+ {
+  "satz": "Which scenario do you think is coming?",
+  "zeigt": "Im Bild erscheint Aktenstapel (`motion` stack) mit Inhalt {\"question\": \"Which scenario is coming?\", \"dur\": \"scene\"}",
+  "animation": "Aktenstapel (`motion` stack)",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 8,
+  "szene": 75
+ },
+ {
+  "satz": "Tell us in the comments.",
+  "zeigt": "2,5D-Bild mit Tiefe: a dark investigative desk with a closed case file and a lamp",
+  "animation": "Wand wächst",
+  "inhalt": [
+   "gefuehl"
+  ],
+  "genauigkeit": "stimmung",
+  "neugier": "",
+  "kapitel": 8,
+  "szene": 75
+ },
+ {
+  "satz": "And subscribe and hit the bell so you don't miss the next investigation.",
+  "zeigt": "2,5D-Bild mit Tiefe: a dark investigative desk with a closed case file and a lamp",
+  "animation": "Foto erwacht",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 8,
+  "szene": 75
+ }
+]

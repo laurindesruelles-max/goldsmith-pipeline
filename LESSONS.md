@@ -63,6 +63,7 @@ Bei jedem Lauf: Statistiken der letzten 1–2 veröffentlichten Videos holen (vi
 ## Video-Log
 | # | Video | Datum | Thumbnail | Ergebnis | Erkenntnis |
 |---|---|---|---|---|---|
+| 006 | Cargill: The Secret Family Company That Feeds the World | Entwurf 29.11.2026, geplant 01.12. 17:00 (noch nicht freigegeben) | Hero „CARGILL / WHO FEEDS YOU?“ (Puppenspieler-Hand mit Burger, Schokolade, Salz), Varianten „THE $164B SECRET“ (Einkaufswagen) und „21 BILLIONAIRES“ | (noch offen) | Erstes Firma-hinter-Video nach dem Wissenswert-Muster mit Hook ≤ 40 s. 75 Szenen, 11:16. 4 neue 3D-Szenen (Prärie 1865 + Lager, Kontor 1909, Getreidehafen 1972), 11 Pixabay-Clips, 12 Motion-Clips. earshot 0 major nach Titel-Boost, Gemini 2× PREMIUM. |
 | 005 | Megaspeed: The Company Behind Nvidia's Spy Scandal | eingeplant 27.11.2026 17:00 (eVUzDzq2mWk) | Hero „NVIDIA CHIPS / WHERE DID THEY GO?“ (Karton voller Chips, Etikett „$7.5B TO ???“), Variante B „MEGASPEED / THE CHIP PIPELINE“ | (noch offen) | Erstes News-als-Doku-Video mit Wissenswert-Bausteinen (Kaltstart Datum+Ort, Eskalationstreppe, 3 Szenarien). 71 Szenen, 12:30. 14 Pixabay-Clips im Polaroid (engine/clip_polaroid.py), 4 neue 3D-Szenen (Johor-Campus, Rechenzentrum, Fracht-Rampe, Taipeh-Bar), 11 motion-Clips. |
 | 004 | How GTA 5 Became a 13-Year Money Machine | Entwurf 22.11.2026, geplant 23.11. 17:00 | Hero „GTA 5 / 13 YEARS. / STILL PRINTING.“ (Druckerpresse mit Spielhülle), Variante B „STILL PAYING?“ | (noch offen) | Erstes Video mit ElevenLabs v4 (Alistair) statt seed_audio. 72 Szenen, 10:44. 3 neue 3D-Szenen (Edinburgh 2013, Kartentisch-Studio, Programmierer-Zimmer), Polaroids ohne Tilt-Shift. earshot launch-grade 0 major. |
 | 002 | Why Luxury Brands Burn Their Own Clothes | 17.11.2026 (S3GMEPAgqas) | Hero „THEY BURNED £28.6 MILLION“ | (noch offen) | Erstes Video mit allen Effekten, Kapitelmusik und Pausen. Länge ~8 Min (kürzer als 001). Thumbnail-Heroes mit Handtaschen ähneln echten Designermodellen (Birkin/Chanel) → solche Motive meiden. Neu hochgeladen mit ruhigerem Sound (1 Kapitel-Hit, kaum Whoosh). |
@@ -178,3 +179,14 @@ Referenz: Wissenswert „Wie eine Spionin den größten CEO der Welt ruinierte�
 - Echte Clips: engine/clip_polaroid.py setzt jeden Pixabay-Clip als angepinntes Polaroid auf die Pinnwand (Laurin-Regel „immer in der Akten-Welt“).
 - Freesound-Suche nach Server-Brummen lieferte nur Rausch-Teppiche → abgenommene Sounds behalten.
 - Gemini-Casting: text_click in schneller Folge (Szene 7, words) und Stempel „RE-ENTRY BARRED“ wurden als etwas laut/stock empfunden → Laurin fragen, ob die Lautstärke angepasst werden soll (abgenommene Sounds nicht eigenmächtig geändert).
+
+## Video 006 – Cargill (29.11.2026)
+- Auswertung (vidIQ 29.11.): Megaspeed 10 Aufrufe nach 2 Tagen, GTA 5 16, Luxottica 36 → Impressionen weiter minimal; Thema mit großem Ausreißer-Beleg gewählt (Konkurrenz 238 Tsd. Aufrufe bei 2,1 Tsd. Abos), Suchbegriff „Cargill“ im Titel vorn und im Thumbnail.
+- Themenwahl-Fallback: Laurin hat nicht geantwortet → nach 2 h Thema 1. Das vorgemerkte Thema (Megaspeed) war schon produziert; die geplante Aufgabe darf in einem automatischen Lauf nicht selbst geändert werden → Laurin um Entfernen des Absatzes gebeten.
+- Faktencheck VOR dem Einsprechen fand 2 echte Fehler (Sikes „outsider“, Brasilien-Klage „this May“) und eine fehlende große Wendung (DOJ-Strafermittlung April 2026) → neue Szene 62. Immer nach „Was fehlt?“ fragen, nicht nur „Stimmt das?“.
+- Bilddrehbuch-Prüfer liest Beträge wie „2.25“ als Uhrzeit → im Drehbuch „2,250,000“ schreiben. Spannungslöcher entstehen, wenn eine Antwort fällt, bevor die nächste Frage offen ist → Fragen überlappend setzen (nächste Frage 1–2 Szenen vor der Antwort).
+- Wikimedia Commons war in dieser Sitzung gesperrt (Proxy 403) → keine Archivfotos; vorher Domain-Freigabe prüfen.
+- Bild-/Ton-Jobs: Prompt-Listen gzip+base64 in die Higgsfield-Sandbox legen und per `{"ref":"sandbox:~/…#/b0"}` einreichen (spart Tokens). 16 Bildjobs parallel liefen ohne 429.
+- 2 part2-Renderer mit 7 GB RAM: mehrere OOM-Kills, Runner-Schleife nach 4 Versuchen beendet → bei Bedarf Runner neu starten; Remotion/Blender vorher beenden.
+- earshot: lautestes 3-s-Fenster nur 2,8 LU trotz TITLE_BOOST → zusätzlich +4 dB auf die Titelkarte; Lautheit per Gain + alimiter 0.70 (AAC-Überschwinger) → −14,1 LUFS, −1,2 dBTP, 0 major.
+- vidiq_video_upload mit localFile geht aus der Sandbox nicht → Higgsfield media_upload (PUT braucht Header `If-None-Match: *`) → cloudfront-URL an vidIQ.
