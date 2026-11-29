@@ -14,6 +14,7 @@ Ziel: Jedes Video ist besser als das letzte – Schnitt, Spannung, Sound, Thumbn
 - Musik muss spannend sein (ElevenLabs-Tracks, nie selbst synthetisiert). Pro Kapitel passender Track (spec "music").
 - Spannung braucht Pausen: nach jeder großen Enthüllung 0,8–1,5 s Stille (spec "beats"), Musik taucht ab, dann Hit.
 - Thumbnail: Hero-Stil, EIN großes Motiv, 2 Zeilen, Zahl oder Frage zum Geld des Zuschauers. Text auf Preisschild mittig (tag xy "auto").
+- **Thumbnail-Standard (Laurin 29.11.2026, „super“ zu Cargill-Variante B):** Zeile 1 = Firmen-/Themenname (weiß), Zeile 2 gelb „THE $… SECRET“ mit der größten belegten Zahl aus dem Video (z. B. „THE $164B SECRET“). Motiv rechts: Alltagsprodukte, die an roten Fäden hängen (z. B. Einkaufswagen mit Burger/Schokolade/Salz), links dunkler Leerraum. Schrift darf das Motiv nicht berühren (maxw verkleinern). Vorlage: videos/006-cargill/thumb.json.
 - Sound sparsam (15.11.): Kapitel bekommt genau EINEN Hit auf der Karte – kein Riser davor, kein Pausen-Hit in den 4 s davor. Kein Whoosh bei Text-Pops oder normalen Schnitten; Whoosh nur noch bei großen Vollbild-Effekten (leise). Text-Pops nur leiser Slap.
 
 ## Echte Quellen (Laurin 16.11.2026: „echte Fakten, echte Artikel, echte Bilder – nur was erlaubt ist“)
