@@ -2,7 +2,7 @@
 Kinds (spec.json, Vollbild, Dauer default 5.5 s oder "dur"):
   ["bars", anchor, {"title": "...", "items": [["PS5", 703, "$703M"], ["XBOX", 239, "$239M"]], "hl": 0, "source": "..."}]
   ["breakdown", anchor, {"total": 80, "parts": [["PLATFORM", 24, "30%"], ["TAKE-TWO", 56, "70%"]], "hl": 0|1|None, "note": "..."}]
-  ["timeline", anchor, {"title": "...", "steps": [["2025", "PLANNED", "x"], ["MAY 2026", "DELAYED", "x"], ["NOV 19, 2026", "LAUNCH", "ok"]]}]
+  ["timeline", anchor, {"title": "...", "steps": [["2025", "PLANNED", "x"], ["MAY 2026", "DELAYED", "x"], ["NOV 19, 2026", "LAUNCH", "ok"]]}]   # kind: "ok" | "x" (durchgestrichen) | "open"; "final": Label unter dem letzten ok-Termin (Standard LAUNCH, "" = keins)
   ["flow", anchor, {"nodes": ["YOU", "CONSOLE STORE", "SONY / MICROSOFT", "TAKE-TWO"], "labels": ["$80", "30%", "70%"]}]
 Hintergrund = abgedunkeltes, unscharfes Szenenbild, das langsam driftet (nie Standbild).
 """
@@ -89,10 +89,10 @@ def timeline(t, T, p, ctx):
         r = 22+10*(1-eout((t-t0)/0.3)); d.ellipse([xs[i]-r, y-r, xs[i]+r, y+r], fill=col+(a,))
         d.text((xs[i], y-90), date, font=f(ANTON, 76 if ok else 64), fill=col+(a,), anchor="mm")
         d.text((xs[i], y+80), lab, font=f(TYPE, 40), fill=IVORY+(a,), anchor="mm")
-        if not ok:
+        if kind == "x":   # "open" = offen (weder durchgestrichen noch Abschluss-Label)
             pr = eout((t-t0-0.45)/0.3); w = f(ANTON, 64).getlength(date)/2+16
             if pr > 0: d.line([(xs[i]-w, y-90), (xs[i]-w+2*w*pr, y-90)], fill=RED+(255,), width=10)
-        else:
+        elif ok and p.get("final", "LAUNCH") and i == max(j for j, x in enumerate(st) if x[2] == "ok"):   # Label nur am letzten ok-Termin
             s = 1+0.25*(1-eout((t-t0-0.3)/0.3))
             if t > t0+0.3: d.text((xs[i], y+160), p.get("final", "LAUNCH"), font=f(ANTON, int(64*s)), fill=RED+(255,), anchor="mm")
     return _fin(fr, layer, p, t)

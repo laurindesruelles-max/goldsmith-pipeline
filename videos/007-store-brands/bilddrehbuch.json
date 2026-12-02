@@ -1,0 +1,2655 @@
+[
+ {
+  "satz": "The frozen waffles in your freezer.",
+  "zeigt": "Im Bild erscheint Roter Faden mit Inhalt [[\"GREAT VALUE.\", \"Great Value\"], [\"GOOD & GATHER.\", \"Good and Gather\"], [\"BREAKFAST BEST.\", \"Breakfast Best\"]]",
+  "animation": "Roter Faden",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "frage:who",
+  "kapitel": 0,
+  "szene": 1
+ },
+ {
+  "satz": "One box says Great Value.",
+  "zeigt": "2,5D-Bild mit Tiefe: golden frozen waffles stacked on a dark slate surface",
+  "animation": "Foto erwacht",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 0,
+  "szene": 1
+ },
+ {
+  "satz": "Another says Good and Gather.",
+  "zeigt": "2,5D-Bild mit Tiefe: a freezer door opening in a dark kitchen at night",
+  "animation": "Lampe schwenkt",
+  "inhalt": [
+   "gefuehl"
+  ],
+  "genauigkeit": "stimmung",
+  "neugier": "",
+  "kapitel": 0,
+  "szene": 1
+ },
+ {
+  "satz": "A third says Breakfast Best, from Aldi.",
+  "zeigt": "2,5D-Bild mit Tiefe: a freezer door opening in a dark kitchen at night",
+  "animation": "Polaroid anpinnen",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 0,
+  "szene": 1
+ },
+ {
+  "satz": "You'd think three different companies made them.",
+  "zeigt": "2,5D-Bild mit Tiefe: a single index card face down at the centre of a cork board",
+  "animation": "Verdeckte Karte",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 0,
+  "szene": 2
+ },
+ {
+  "satz": "They didn't.",
+  "zeigt": "Im Bild erscheint Verdeckte Karte mit Inhalt \"THEY DIDN'T.\"",
+  "animation": "Verdeckte Karte",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 0,
+  "szene": 2
+ },
+ {
+  "satz": "October 18, 2024.",
+  "zeigt": "Im Bild erscheint Ort und Datum tippen mit Inhalt [\"OCTOBER 18, 2024\", \"WAFFLE RECALL · LISTERIA RISK\"]",
+  "animation": "Ort und Datum tippen",
+  "inhalt": [
+   "zeit",
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 0,
+  "szene": 3
+ },
+ {
+  "satz": "One manufacturer recalls its frozen waffles over possible listeria.",
+  "zeigt": "2,5D-Bild mit Tiefe: a laboratory technician's gloved hand holding a petri dish under cold light",
+  "animation": "Wand wächst",
+  "inhalt": [
+   "gefuehl"
+  ],
+  "genauigkeit": "stimmung",
+  "neugier": "",
+  "kapitel": 0,
+  "szene": 3
+ },
+ {
+  "satz": "The list runs to hundreds of products.",
+  "zeigt": "Im Bild erscheint Polaroid anpinnen mit Inhalt \"500+ PRODUCTS.\"",
+  "animation": "Polaroid anpinnen",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 0,
+  "szene": 3
+ },
+ {
+  "satz": "Walmart.",
+  "zeigt": "Im Bild erscheint Raster (`motion` grid) mit Inhalt {\"comp\": \"grid\", \"props\": {\"label\": \"ONE SUPPLIER\", \"icon\": \"store\", \"value\": 6, \"suffix\": \"\", \"caption\": \"OF THE CHAINS",
+  "animation": "Raster (`motion` grid)",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 0,
+  "szene": 4
+ },
+ {
+  "satz": "Target.",
+  "zeigt": "2,5D-Bild mit Tiefe: a cork board with six blank store cards pinned in a row",
+  "animation": "Foto erwacht",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 0,
+  "szene": 4
+ },
+ {
+  "satz": "Aldi.",
+  "zeigt": "2,5D-Bild mit Tiefe: a cork board with six blank store cards pinned in a row",
+  "animation": "Lampe schwenkt",
+  "inhalt": [
+   "gefuehl"
+  ],
+  "genauigkeit": "stimmung",
+  "neugier": "",
+  "kapitel": 0,
+  "szene": 4
+ },
+ {
+  "satz": "Dollar General.",
+  "zeigt": "2,5D-Bild mit Tiefe: a cork board with six blank store cards pinned in a row",
+  "animation": "Polaroid anpinnen",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 0,
+  "szene": 4
+ },
+ {
+  "satz": "Kroger.",
+  "zeigt": "2,5D-Bild mit Tiefe: a cork board with six blank store cards pinned in a row",
+  "animation": "Foto erwacht",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 0,
+  "szene": 4
+ },
+ {
+  "satz": "Publix.",
+  "zeigt": "2,5D-Bild mit Tiefe: a cork board with six blank store cards pinned in a row",
+  "animation": "Wand wächst",
+  "inhalt": [
+   "gefuehl"
+  ],
+  "genauigkeit": "stimmung",
+  "neugier": "",
+  "kapitel": 0,
+  "szene": 4
+ },
+ {
+  "satz": "All of them were selling waffles from the same supplier.",
+  "zeigt": "2,5D-Bild mit Tiefe: a cork board with six blank store cards pinned in a row",
+  "animation": "Foto erwacht",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 0,
+  "szene": 4
+ },
+ {
+  "satz": "Last year,",
+  "zeigt": "Im Bild erscheint Große Zahl (`motion` counter) mit Inhalt {\"comp\": \"counter\", \"props\": {\"label\": \"U.S. STORE-BRAND SALES · 2025\", \"value\": 282.8, \"dec\": 1, \"prefix\": \"$\", \"suffix",
+  "animation": "Große Zahl (`motion` counter)",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 0,
+  "szene": 5
+ },
+ {
+  "satz": "store brands were a nearly 283 billion dollar business in America.",
+  "zeigt": "2,5D-Bild mit Tiefe: a checkout conveyor belt with groceries in plain packaging",
+  "animation": "Lampe schwenkt",
+  "inhalt": [
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 0,
+  "szene": 5
+ },
+ {
+  "satz": "So who really makes them?",
+  "zeigt": "2,5D-Bild mit Tiefe: a manila case file being opened on a desk",
+  "animation": "Polaroid anpinnen",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "frage:help",
+  "kapitel": 0,
+  "szene": 6
+ },
+ {
+  "satz": "By the end of this file, you'll know who's behind the label,",
+  "zeigt": "Im Bild erscheint Roter Faden mit Inhalt [[\"WHO MAKES THEM.\", \"who's behind\"], [\"WHY THE BIG BRANDS HELP.\", \"why the big brands\"]]",
+  "animation": "Roter Faden",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 0,
+  "szene": 6
+ },
+ {
+  "satz": "and why the big brands secretly help.",
+  "zeigt": "2,5D-Bild mit Tiefe: a store brand cereal box turned around",
+  "animation": "Foto erwacht",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 0,
+  "szene": 6
+ },
+ {
+  "satz": "",
+  "sek": 4.4,
+  "zeigt": "Akte rutscht über den Tisch, Deckblatt zeigt THE STORE BRAND FILE",
+  "animation": "Akte wird zugeschoben",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 1
+ },
+ {
+  "satz": "This is the file on store brands.",
+  "zeigt": "2,5D-Bild mit Tiefe: a dark investigative desk at night",
+  "animation": "Wand wächst",
+  "inhalt": [
+   "gefuehl"
+  ],
+  "genauigkeit": "stimmung",
+  "neugier": "",
+  "kapitel": 1,
+  "szene": 7
+ },
+ {
+  "satz": "1995.",
+  "zeigt": "Im Bild erscheint Earth Zoom mit Inhalt {\"map\": \"wa_map.png\", \"pin\": [0.5, 0.5], \"label\": [\"KIRKLAND, WASHINGTON\", \"1995\"], \"aerial\": \"dio/aerial\", \"room\": \"dio",
+  "animation": "Earth Zoom",
+  "inhalt": [
+   "zeit",
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 1,
+  "szene": 8
+ },
+ {
+  "satz": "Kirkland, Washington, a quiet suburb of Seattle on Lake Washington,",
+  "zeigt": "2,5D-Bild mit Tiefe: a low 1990s corporate office building with a parking lot among pine trees",
+  "animation": "Foto erwacht",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 1,
+  "szene": 8
+ },
+ {
+  "satz": "home to Costco's headquarters at the time.",
+  "zeigt": "2,5D-Bild mit Tiefe: a low 1990s corporate office building with a parking lot among pine trees",
+  "animation": "Lampe schwenkt",
+  "inhalt": [
+   "gefuehl"
+  ],
+  "genauigkeit": "stimmung",
+  "neugier": "",
+  "kapitel": 1,
+  "szene": 8
+ },
+ {
+  "satz": "That year, Costco rolls out a new label.",
+  "zeigt": "2,5D-Bild mit Tiefe: a mid-1990s conference table with mock-up product boxes with blank labels",
+  "animation": "Polaroid anpinnen",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 1,
+  "szene": 9
+ },
+ {
+  "satz": "It names it after its hometown,",
+  "zeigt": "2,5D-Bild mit Tiefe: a fountain pen signing a blank paper label",
+  "animation": "Foto erwacht",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 1,
+  "szene": 9
+ },
+ {
+  "satz": "and adds one word for a touch of class.",
+  "zeigt": "2,5D-Bild mit Tiefe: a fountain pen signing a blank paper label",
+  "animation": "Wand wächst",
+  "inhalt": [
+   "gefuehl"
+  ],
+  "genauigkeit": "stimmung",
+  "neugier": "",
+  "kapitel": 1,
+  "szene": 9
+ },
+ {
+  "satz": "Signature.",
+  "zeigt": "Im Bild erscheint Polaroid anpinnen mit Inhalt \"SIGNATURE.\"",
+  "animation": "Polaroid anpinnen",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 1,
+  "szene": 9
+ },
+ {
+  "satz": "Kirkland Signature starts with about 24 products.",
+  "zeigt": "Im Bild erscheint Ort und Datum tippen mit Inhalt [\"1995\", \"~24 PRODUCTS\"]",
+  "animation": "Ort und Datum tippen",
+  "inhalt": [
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 1,
+  "szene": 10
+ },
+ {
+  "satz": "Today, almost 1 in 4 items Americans buy carries a store's own name.",
+  "zeigt": "Im Bild erscheint Diagramm baut sich auf mit Inhalt {\"total\": 100, \"parts\": [[\"STORE BRANDS\", 23.5, \"23.5%\"], [\"NAME BRANDS\", 76.5, \"76.5%\"]], \"pre\": \"\", \"suf\": \"%\", \"hl\": ",
+  "animation": "Diagramm baut sich auf",
+  "inhalt": [
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 1,
+  "szene": 10
+ },
+ {
+  "satz": "By fiscal 2025,",
+  "zeigt": "Im Bild erscheint Große Zahl (`motion` counter) mit Inhalt {\"comp\": \"counter\", \"props\": {\"label\": \"KIRKLAND SIGNATURE SALES · FY2025\", \"value\": 90, \"prefix\": \"~$\", \"suffix\": \" BN\"",
+  "animation": "Große Zahl (`motion` counter)",
+  "inhalt": [
+   "zeit",
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 1,
+  "szene": 11
+ },
+ {
+  "satz": "Costco says the brand sold about 90 billion dollars' worth.",
+  "zeigt": "2,5D-Bild mit Tiefe: a small soda bottle silhouette next to a towering stack of pallets of plain boxes",
+  "animation": "Foto erwacht",
+  "inhalt": [
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 1,
+  "szene": 11
+ },
+ {
+  "satz": "That's almost twice what Coca-Cola takes in a year.",
+  "zeigt": "2,5D-Bild mit Tiefe: a small soda bottle silhouette next to a towering stack of pallets of plain boxes",
+  "animation": "Lampe schwenkt",
+  "inhalt": [
+   "gefuehl"
+  ],
+  "genauigkeit": "stimmung",
+  "neugier": "",
+  "kapitel": 1,
+  "szene": 11
+ },
+ {
+  "satz": "Walmart had launched Great Value 2 years before Kirkland, in 1993.",
+  "zeigt": "Im Bild erscheint Ort und Datum tippen mit Inhalt [\"1993\", \"GREAT VALUE\"]",
+  "animation": "Ort und Datum tippen",
+  "inhalt": [
+   "zeit",
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 1,
+  "szene": 12
+ },
+ {
+  "satz": "And at Aldi,",
+  "zeigt": "2,5D-Bild mit Tiefe: a discount grocery store interior with products still in cardboard shipping boxes on shelves",
+  "animation": "Polaroid anpinnen",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 1,
+  "szene": 12
+ },
+ {
+  "satz": "more than 90 percent of what's on the shelves is its own label.",
+  "zeigt": "Im Bild erscheint Polaroid anpinnen mit Inhalt \"ALDI: 90%+ OWN LABEL.\"",
+  "animation": "Polaroid anpinnen",
+  "inhalt": [
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 1,
+  "szene": 12
+ },
+ {
+  "satz": "But here's the thing.",
+  "zeigt": "2,5D-Bild mit Tiefe: a locked steel factory gate at night with no sign",
+  "animation": "Lampe schwenkt",
+  "inhalt": [
+   "gefuehl"
+  ],
+  "genauigkeit": "stimmung",
+  "neugier": "",
+  "kapitel": 1,
+  "szene": 13
+ },
+ {
+  "satz": "None of these stores own most of the factories.",
+  "zeigt": "Im Bild erscheint Lampe schwenkt mit Inhalt \"WHO OWNS THE FACTORIES?\"",
+  "animation": "Lampe schwenkt",
+  "inhalt": [
+   "gefuehl"
+  ],
+  "genauigkeit": "stimmung",
+  "neugier": "",
+  "kapitel": 1,
+  "szene": 13
+ },
+ {
+  "satz": "Someone else makes the product.",
+  "zeigt": "2,5D-Bild mit Tiefe: a contract document on a desk with a large CONFIDENTIAL-shaped red stamp mark and blurred text",
+  "animation": "Lampe schwenkt",
+  "inhalt": [
+   "gefuehl"
+  ],
+  "genauigkeit": "stimmung",
+  "neugier": "",
+  "kapitel": 1,
+  "szene": 13
+ },
+ {
+  "satz": "And the store would rather you never found out who.",
+  "zeigt": "Im Bild erscheint Lampe schwenkt mit Inhalt \"NEVER FIND OUT.\"",
+  "animation": "Lampe schwenkt",
+  "inhalt": [
+   "gefuehl"
+  ],
+  "genauigkeit": "stimmung",
+  "neugier": "",
+  "kapitel": 1,
+  "szene": 13
+ },
+ {
+  "satz": "",
+  "sek": 4.4,
+  "zeigt": "Akte rutscht über den Tisch, Deckblatt zeigt THE DISGUISE",
+  "animation": "Akte wird zugeschoben",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 2
+ },
+ {
+  "satz": "Costco keeps its manufacturers confidential.",
+  "zeigt": "2,5D-Bild mit Tiefe: a cardboard shipping box with the supplier name covered by a strip of black tape",
+  "animation": "Foto erwacht",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "frage:names",
+  "kapitel": 2,
+  "szene": 14
+ },
+ {
+  "satz": "But every so often, a name slips out.",
+  "zeigt": "2,5D-Bild mit Tiefe: a cardboard shipping box with the supplier name covered by a strip of black tape",
+  "animation": "Lampe schwenkt",
+  "inhalt": [
+   "gefuehl"
+  ],
+  "genauigkeit": "stimmung",
+  "neugier": "",
+  "kapitel": 2,
+  "szene": 14
+ },
+ {
+  "satz": "Like last month.",
+  "zeigt": "2,5D-Bild mit Tiefe: cans of whipped cream with blank white labels on a refrigerated warehouse shelf",
+  "animation": "Polaroid anpinnen",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 2,
+  "szene": 15
+ },
+ {
+  "satz": "When Kirkland whipped cream was recalled in 12 states,",
+  "zeigt": "Im Bild erscheint Beweis-Ausdruck mit Inhalt {\"files\": [\"RECALL_NOV_2026\", \"KIRKLAND_SUPPLIERS\", \"WAFFLES_2024\"], \"open\": 0, \"title\": \"RECALL NOTICE · NOV 7, 2026\", ",
+  "animation": "Beweis-Ausdruck",
+  "inhalt": [
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 2,
+  "szene": 15
+ },
+ {
+  "satz": "the notice came from the company that actually makes it, Alamance Foods.",
+  "zeigt": "2,5D-Bild mit Tiefe: a recall notice letter on a desk with one company name line highlighted",
+  "animation": "Foto erwacht",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 2,
+  "szene": 15
+ },
+ {
+  "satz": "Costco executives have confirmed that Duracell makes Kirkland batteries,",
+  "zeigt": "Im Bild erscheint Roter Faden mit Inhalt [[\"DURACELL\", \"Duracell\"], [\"KIMBERLY-CLARK\", \"Kimberly-Clark\"]]",
+  "animation": "Roter Faden",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 2,
+  "szene": 16
+ },
+ {
+  "satz": "and Kimberly-Clark makes Kirkland diapers.",
+  "zeigt": "Im Bild erscheint Polaroid anpinnen mit Inhalt \"CONFIRMED BY COSTCO (CNN, 2022).\"",
+  "animation": "Polaroid anpinnen",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 2,
+  "szene": 16
+ },
+ {
+  "satz": "For years,",
+  "zeigt": "2,5D-Bild mit Tiefe: coffee beans tumbling out of a large roasting drum in a dark roastery",
+  "animation": "Wand wächst",
+  "inhalt": [
+   "gefuehl"
+  ],
+  "genauigkeit": "stimmung",
+  "neugier": "",
+  "kapitel": 2,
+  "szene": 17
+ },
+ {
+  "satz": "Kirkland's house blend coffee bags said it openly: custom roasted by Starbucks.",
+  "zeigt": "Im Bild erscheint Beweis-Ausdruck mit Inhalt [\"“Custom\", \"roasted by Starbucks”\", \"OLDER KIRKLAND HOUSE BLEND BAGS\"]",
+  "animation": "Beweis-Ausdruck",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 2,
+  "szene": 17
+ },
+ {
+  "satz": "On newer bags, that line is gone.",
+  "zeigt": "Im Bild erscheint Polaroid anpinnen mit Inhalt \"NOW: GONE.\"",
+  "animation": "Polaroid anpinnen",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 2,
+  "szene": 17
+ },
+ {
+  "satz": "Costco hasn't said why.",
+  "zeigt": "2,5D-Bild mit Tiefe: a plain foil coffee bag with a blank label on a desk next to a magnifying glass",
+  "animation": "Foto erwacht",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 2,
+  "szene": 17
+ },
+ {
+  "satz": "And some rumors are simply false.",
+  "zeigt": "2,5D-Bild mit Tiefe: two clear vodka bottles without labels side by side on a dark bar",
+  "animation": "Lampe schwenkt",
+  "inhalt": [
+   "gefuehl"
+  ],
+  "genauigkeit": "stimmung",
+  "neugier": "",
+  "kapitel": 2,
+  "szene": 18
+ },
+ {
+  "satz": "Grey Goose says flatly that it does not make Kirkland vodka.",
+  "zeigt": "Im Bild erscheint Stempel mit Inhalt \"FALSE\"",
+  "animation": "Stempel",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "antwort:names",
+  "kapitel": 2,
+  "szene": 18
+ },
+ {
+  "satz": "Why the secrecy?",
+  "zeigt": "2,5D-Bild mit Tiefe: a university lecture hall at night",
+  "animation": "Polaroid anpinnen",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 2,
+  "szene": 19
+ },
+ {
+  "satz": "Marketing professor Jan-Benedict Steenkamp put it plainly.",
+  "zeigt": "2,5D-Bild mit Tiefe: a university lecture hall at night",
+  "animation": "Foto erwacht",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 2,
+  "szene": 19
+ },
+ {
+  "satz": "Manufacturers don't want it to be known because it undermines the",
+  "zeigt": "Im Bild erscheint Textmarker mit Inhalt {\"title\": \"CNN BUSINESS  —  AUGUST 2022\", \"lines\": [\"Jan-Benedict Steenkamp, marketing professor:\", \"\", \"\\\"Manufacturers",
+  "animation": "Textmarker",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 2,
+  "szene": 20
+ },
+ {
+  "satz": "power of their own brands.",
+  "zeigt": "2,5D-Bild mit Tiefe: a printed interview page on a desk with one sentence highlighted in yellow marker",
+  "animation": "Wand wächst",
+  "inhalt": [
+   "gefuehl"
+  ],
+  "genauigkeit": "stimmung",
+  "neugier": "",
+  "kapitel": 2,
+  "szene": 20
+ },
+ {
+  "satz": "Think about it.",
+  "zeigt": "2,5D-Bild mit Tiefe: two cereal boxes side by side on a supermarket shelf",
+  "animation": "Foto erwacht",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 2,
+  "szene": 21
+ },
+ {
+  "satz": "If the cheap box comes from the same company as the expensive one,",
+  "zeigt": "Im Bild erscheint Vorher/Nachher mit Inhalt {\"left_img\": \"21\", \"right_img\": \"21_b\", \"left\": \"STORE BRAND\", \"right\": \"NAME BRAND\", \"left_sub\": \"SAME MAKER?\", \"right_",
+  "animation": "Vorher/Nachher",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 2,
+  "szene": 21
+ },
+ {
+  "satz": "why pay for the expensive one?",
+  "zeigt": "2,5D-Bild mit Tiefe: a shopper's hand hesitating between two similar jars on a shelf",
+  "animation": "Lampe schwenkt",
+  "inhalt": [
+   "gefuehl"
+  ],
+  "genauigkeit": "stimmung",
+  "neugier": "",
+  "kapitel": 2,
+  "szene": 21
+ },
+ {
+  "satz": "So the store-brand business runs in the dark.",
+  "zeigt": "2,5D-Bild mit Tiefe: a dark corridor of a food factory with a single light at the end",
+  "animation": "Lampe schwenkt",
+  "inhalt": [
+   "gefuehl"
+  ],
+  "genauigkeit": "stimmung",
+  "neugier": "",
+  "kapitel": 2,
+  "szene": 22
+ },
+ {
+  "satz": "And at its centre sits a company most shoppers have never heard of.",
+  "zeigt": "Im Bild erscheint Akte dreht sich um (`motion` flip) mit Inhalt {\"comp\": \"flip\", \"props\": {\"teaser\": \"Behind the store brands ...\", \"front\": {\"title\": \"THE STORE'S OWN LABEL\", \"icon\": ",
+  "animation": "Akte dreht sich um (`motion` flip)",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "antwort:who",
+  "kapitel": 2,
+  "szene": 22
+ },
+ {
+  "satz": "",
+  "sek": 4.4,
+  "zeigt": "Akte rutscht über den Tisch, Deckblatt zeigt THE INVISIBLE GIANT",
+  "animation": "Akte wird zugeschoben",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 3
+ },
+ {
+  "satz": "Its name is TreeHouse Foods, based near Chicago.",
+  "zeigt": "Im Bild erscheint Ort und Datum tippen mit Inhalt [\"TREEHOUSE FOODS\", \"OAK BROOK, ILLINOIS\"]",
+  "animation": "Ort und Datum tippen",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 3,
+  "szene": 23
+ },
+ {
+  "satz": "You won't find its name on many boxes.",
+  "zeigt": "2,5D-Bild mit Tiefe: a factory conveyor carrying crackers into packaging machines",
+  "animation": "Foto erwacht",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 3,
+  "szene": 24
+ },
+ {
+  "satz": "But it makes crackers, cookies, coffee, creamer, broth, pickles,",
+  "zeigt": "Im Bild erscheint Roter Faden mit Inhalt [[\"CRACKERS.\", \"crackers\"], [\"COFFEE.\", \"coffee\"], [\"BROTH.\", \"broth\"], [\"PICKLES.\", \"pickles\"], [\"WAFFLES.\", \"and waffl",
+  "animation": "Roter Faden",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 3,
+  "szene": 24
+ },
+ {
+  "satz": "and waffles for supermarket chains across North America.",
+  "zeigt": "2,5D-Bild mit Tiefe: creamer bottles being filled on a fast production line",
+  "animation": "Wand wächst",
+  "inhalt": [
+   "gefuehl"
+  ],
+  "genauigkeit": "stimmung",
+  "neugier": "",
+  "kapitel": 3,
+  "szene": 24
+ },
+ {
+  "satz": "It earns about 3.4 billion dollars a year,",
+  "zeigt": "Im Bild erscheint Zahl auf Papier mit Inhalt [\"~$\", 3.4, \"B\", \"NET SALES PER YEAR (2024-2025)\"]",
+  "animation": "Zahl auf Papier",
+  "inhalt": [
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 3,
+  "szene": 25
+ },
+ {
+  "satz": "almost all of it under other people's names.",
+  "zeigt": "2,5D-Bild mit Tiefe: a stack of blank white grocery labels on a desk with a pile of dollar bills beside it",
+  "animation": "Foto erwacht",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 3,
+  "szene": 25
+ },
+ {
+  "satz": "And how it got so big is a story of one very expensive mistake.",
+  "zeigt": "Im Bild erscheint Polaroid anpinnen mit Inhalt \"AN EXPENSIVE MISTAKE.\"",
+  "animation": "Polaroid anpinnen",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "frage:mistake",
+  "kapitel": 3,
+  "szene": 26
+ },
+ {
+  "satz": "In January 2013,",
+  "zeigt": "Im Bild erscheint Ort und Datum tippen mit Inhalt [\"JANUARY 2013\", \"CONAGRA BUYS RALCORP\"]",
+  "animation": "Ort und Datum tippen",
+  "inhalt": [
+   "zeit",
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 3,
+  "szene": 27
+ },
+ {
+  "satz": "the food giant ConAgra paid about 4,950 million dollars for Ralcorp,",
+  "zeigt": "Im Bild erscheint Zahl auf Papier mit Inhalt [\"$\", 4.95, \"B\", \"PURCHASE PRICE (EQUITY)\"]",
+  "animation": "Zahl auf Papier",
+  "inhalt": [
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 3,
+  "szene": 27
+ },
+ {
+  "satz": "a major maker of store-brand cereal, pasta and snacks.",
+  "zeigt": "2,5D-Bild mit Tiefe: a signed acquisition contract with a fountain pen on a mahogany table",
+  "animation": "Lampe schwenkt",
+  "inhalt": [
+   "gefuehl"
+  ],
+  "genauigkeit": "stimmung",
+  "neugier": "",
+  "kapitel": 3,
+  "szene": 27
+ },
+ {
+  "satz": "It didn't work.",
+  "zeigt": "Im Bild erscheint Polaroid anpinnen mit Inhalt \"IT DIDN'T WORK.\"",
+  "animation": "Polaroid anpinnen",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 3,
+  "szene": 28
+ },
+ {
+  "satz": "ConAgra took write-downs of more than eight hundred and fifty million",
+  "zeigt": "Im Bild erscheint Zahl auf Papier mit Inhalt [\"$\", 852, \"M\", \"WRITE-DOWNS, 2014 (FORTUNE)\"]",
+  "animation": "Zahl auf Papier",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 3,
+  "szene": 28
+ },
+ {
+  "satz": "dollars within 2 years.",
+  "zeigt": "2,5D-Bild mit Tiefe: a calculator and red pen on financial statements",
+  "animation": "Polaroid anpinnen",
+  "inhalt": [
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 3,
+  "szene": 28
+ },
+ {
+  "satz": "In February 2016,",
+  "zeigt": "Im Bild erscheint Ort und Datum tippen mit Inhalt [\"FEBRUARY 2016\", \"SOLD TO TREEHOUSE\"]",
+  "animation": "Ort und Datum tippen",
+  "inhalt": [
+   "zeit",
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 3,
+  "szene": 29
+ },
+ {
+  "satz": "it sold the business to TreeHouse for 2.7 billion dollars.",
+  "zeigt": "Im Bild erscheint Diagramm baut sich auf mit Inhalt {\"title\": \"RALCORP: BOUGHT VS. SOLD\", \"items\": [[\"2013: CONAGRA PAID\", 4.95, \"$4.95B\"], [\"2016: TREEHOUSE PAID\", 2.7, \"$",
+  "animation": "Diagramm baut sich auf",
+  "inhalt": [
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 3,
+  "szene": 29
+ },
+ {
+  "satz": "32 plants changed hands in one deal.",
+  "zeigt": "2,5D-Bild mit Tiefe: a paper map of North America on a desk with thirty-two red pins clustered in the Midwest",
+  "animation": "Foto erwacht",
+  "inhalt": [
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "antwort:mistake",
+  "kapitel": 3,
+  "szene": 29
+ },
+ {
+  "satz": "That's how a company with almost no famous brands became one",
+  "zeigt": "2,5D-Bild mit Tiefe: a cork board with a single company card in the centre and dozens of store cards around it",
+  "animation": "Wand wächst",
+  "inhalt": [
+   "gefuehl"
+  ],
+  "genauigkeit": "stimmung",
+  "neugier": "",
+  "kapitel": 3,
+  "szene": 30
+ },
+ {
+  "satz": "of the biggest store-brand makers in America.",
+  "zeigt": "2,5D-Bild mit Tiefe: a cork board with a single company card in the centre and dozens of store cards around it",
+  "animation": "Foto erwacht",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 3,
+  "szene": 30
+ },
+ {
+  "satz": "And that's why, in October 2024,",
+  "zeigt": "Im Bild erscheint Ort und Datum tippen mit Inhalt [\"OCTOBER 2024\", \"SO MANY FREEZERS\"]",
+  "animation": "Ort und Datum tippen",
+  "inhalt": [
+   "zeit",
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 3,
+  "szene": 31
+ },
+ {
+  "satz": "one waffle problem showed up in so many freezers at once.",
+  "zeigt": "2,5D-Bild mit Tiefe: frozen waffles moving on a cooling conveyor in a factory",
+  "animation": "Lampe schwenkt",
+  "inhalt": [
+   "gefuehl"
+  ],
+  "genauigkeit": "stimmung",
+  "neugier": "",
+  "kapitel": 3,
+  "szene": 31
+ },
+ {
+  "satz": "The recall named labels from Walmart, Target, Aldi, Dollar General, Kroger,",
+  "zeigt": "Im Bild erscheint Rekonstruktion im Polaroid mit Inhalt {\"clip\": \"dio/waffle\", \"caption\": \"ONE PLANT · RECONSTRUCTION\", \"stamp\": \"500+ LABELS\", \"dur\": \"scene\", \"post\": {\"blur\":",
+  "animation": "Rekonstruktion im Polaroid",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 3,
+  "szene": 32
+ },
+ {
+  "satz": "Wegmans and many more.",
+  "zeigt": "2,5D-Bild mit Tiefe: a single production line splitting into many chutes",
+  "animation": "Polaroid anpinnen",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 3,
+  "szene": 32
+ },
+ {
+  "satz": "Even a national brand, Kodiak Cakes, came out of the same plant.",
+  "zeigt": "2,5D-Bild mit Tiefe: a single production line splitting into many chutes",
+  "animation": "Foto erwacht",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 3,
+  "szene": 32
+ },
+ {
+  "satz": "No illnesses were confirmed.",
+  "zeigt": "2,5D-Bild mit Tiefe: a single production line splitting into many chutes",
+  "animation": "Wand wächst",
+  "inhalt": [
+   "gefuehl"
+  ],
+  "genauigkeit": "stimmung",
+  "neugier": "",
+  "kapitel": 3,
+  "szene": 32
+ },
+ {
+  "satz": "One factory.",
+  "zeigt": "2,5D-Bild mit Tiefe: a factory worker's gloved hand dropping waffles into a box with a blank label",
+  "animation": "Foto erwacht",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 3,
+  "szene": 33
+ },
+ {
+  "satz": "Many disguises.",
+  "zeigt": "Im Bild erscheint Stempel mit Inhalt \"MANY DISGUISES\"",
+  "animation": "Stempel",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 3,
+  "szene": 33
+ },
+ {
+  "satz": "TreeHouse is also fighting one of the strangest battles in the coffee aisle.",
+  "zeigt": "2,5D-Bild mit Tiefe: single-serve coffee pods spilling across a dark kitchen counter",
+  "animation": "Lampe schwenkt",
+  "inhalt": [
+   "gefuehl"
+  ],
+  "genauigkeit": "stimmung",
+  "neugier": "frage:keurig",
+  "kapitel": 3,
+  "szene": 34
+ },
+ {
+  "satz": "In February 2014, it sued Keurig,",
+  "zeigt": "Im Bild erscheint Ort und Datum tippen mit Inhalt [\"FEBRUARY 11, 2014\", \"TREEHOUSE v. KEURIG\"]",
+  "animation": "Ort und Datum tippen",
+  "inhalt": [
+   "zeit",
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 3,
+  "szene": 35
+ },
+ {
+  "satz": "claiming the pod giant illegally tried to monopolize the market and",
+  "zeigt": "Im Bild erscheint Polaroid anpinnen mit Inhalt \"ALLEGED: MONOPOLIZATION.\"",
+  "animation": "Polaroid anpinnen",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 3,
+  "szene": 35
+ },
+ {
+  "satz": "shut out rival pods.",
+  "zeigt": "2,5D-Bild mit Tiefe: a single-serve coffee machine with a pod being rejected",
+  "animation": "Polaroid anpinnen",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 3,
+  "szene": 35
+ },
+ {
+  "satz": "Keurig denies wrongdoing.",
+  "zeigt": "2,5D-Bild mit Tiefe: a thick stack of court filings tied with string on a judge's desk",
+  "animation": "Foto erwacht",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 3,
+  "szene": 36
+ },
+ {
+  "satz": "But 12 years later, the case is still alive.",
+  "zeigt": "Im Bild erscheint Zeitstrahl am Faden mit Inhalt {\"title\": \"TREEHOUSE v. KEURIG\", \"steps\": [[\"FEB 2014\", \"LAWSUIT FILED\", \"ok\"], [\"SEP 2026\", \"KEY CLAIMS PROCEED\", \"ok\"]",
+  "animation": "Zeitstrahl am Faden",
+  "inhalt": [
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 3,
+  "szene": 36
+ },
+ {
+  "satz": "In September, a judge allowed key antitrust claims to proceed,",
+  "zeigt": "2,5D-Bild mit Tiefe: a thick stack of court filings tied with string on a judge's desk",
+  "animation": "Wand wächst",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 3,
+  "szene": 36
+ },
+ {
+  "satz": "and threw out others.",
+  "zeigt": "2,5D-Bild mit Tiefe: a thick stack of court filings tied with string on a judge's desk",
+  "animation": "Foto erwacht",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 3,
+  "szene": 36
+ },
+ {
+  "satz": "A trial could come as early as 2027.",
+  "zeigt": "2,5D-Bild mit Tiefe: a thick stack of court filings tied with string on a judge's desk",
+  "animation": "Lampe schwenkt",
+  "inhalt": [
+   "zeit",
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "antwort:keurig",
+  "kapitel": 3,
+  "szene": 36
+ },
+ {
+  "satz": "Meanwhile, TreeHouse itself vanished from the stock market.",
+  "zeigt": "2,5D-Bild mit Tiefe: a stock exchange ticker board with one line going dark",
+  "animation": "Polaroid anpinnen",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 3,
+  "szene": 37
+ },
+ {
+  "satz": "In February 2026, the investment firm Investindustrial took it private,",
+  "zeigt": "Im Bild erscheint Ort und Datum tippen mit Inhalt [\"FEBRUARY 11, 2026\", \"TAKEN PRIVATE\"]",
+  "animation": "Ort und Datum tippen",
+  "inhalt": [
+   "zeit",
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 3,
+  "szene": 37
+ },
+ {
+  "satz": "in a deal valued at about 2.9 billion dollars.",
+  "zeigt": "Im Bild erscheint Zahl auf Papier mit Inhalt [\"~$\", 2.9, \"B\", \"DEAL VALUE (INVESTINDUSTRIAL)\"]",
+  "animation": "Zahl auf Papier",
+  "inhalt": [
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 3,
+  "szene": 37
+ },
+ {
+  "satz": "Old shareholders even kept a slice of any money won from Keurig.",
+  "zeigt": "2,5D-Bild mit Tiefe: a heavy door closing on a lit office",
+  "animation": "Foto erwacht",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 3,
+  "szene": 37
+ },
+ {
+  "satz": "The company that makes the products you can't trace became even harder to trace.",
+  "zeigt": "Im Bild erscheint Schattenriss mit Inhalt \"EVEN HARDER TO TRACE.\"",
+  "animation": "Schattenriss",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 3,
+  "szene": 38
+ },
+ {
+  "satz": "",
+  "sek": 4.4,
+  "zeigt": "Akte rutscht über den Tisch, Deckblatt zeigt THE DOUBLE LIFE",
+  "animation": "Akte wird zugeschoben",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 4
+ },
+ {
+  "satz": "But TreeHouse is only half the story.",
+  "zeigt": "2,5D-Bild mit Tiefe: two identical factory production lines side by side",
+  "animation": "Wand wächst",
+  "inhalt": [
+   "gefuehl"
+  ],
+  "genauigkeit": "stimmung",
+  "neugier": "",
+  "kapitel": 4,
+  "szene": 39
+ },
+ {
+  "satz": "The other half is stranger.",
+  "zeigt": "2,5D-Bild mit Tiefe: two identical factory production lines side by side",
+  "animation": "Foto erwacht",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 4,
+  "szene": 39
+ },
+ {
+  "satz": "Many store brands are made by the very companies they compete with.",
+  "zeigt": "Im Bild erscheint Polaroid anpinnen mit Inhalt \"THEIR OWN COMPETITORS.\"",
+  "animation": "Polaroid anpinnen",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 4,
+  "szene": 39
+ },
+ {
+  "satz": "A study from Dartmouth's Tuck School looked at grocery data from Spain.",
+  "zeigt": "Im Bild erscheint Ort und Datum tippen mit Inhalt [\"TUCK SCHOOL, DARTMOUTH\", \"GROCERY DATA · SPAIN\"]",
+  "animation": "Ort und Datum tippen",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 4,
+  "szene": 40
+ },
+ {
+  "satz": "More than 70 percent of store-brand suppliers also made their own national brands.",
+  "zeigt": "Im Bild erscheint Raster (`motion` grid) mit Inhalt {\"comp\": \"grid\", \"props\": {\"label\": \"STORE-BRAND SUPPLIERS · SPAIN\", \"icon\": \"factory\", \"value\": 70, \"prefix\": \"\", \"suff",
+  "animation": "Raster (`motion` grid)",
+  "inhalt": [
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 4,
+  "szene": 40
+ },
+ {
+  "satz": "Why would a brand help its own rival?",
+  "zeigt": "2,5D-Bild mit Tiefe: a large factory floor with half the machines stopped and dark",
+  "animation": "Lampe schwenkt",
+  "inhalt": [
+   "gefuehl"
+  ],
+  "genauigkeit": "stimmung",
+  "neugier": "",
+  "kapitel": 4,
+  "szene": 41
+ },
+ {
+  "satz": "Because a factory running at half speed loses money.",
+  "zeigt": "Im Bild erscheint Ablauf mit Fortschrittsbalken (`motion` flow) mit Inhalt {\"comp\": \"flow\", \"props\": {\"label\": \"WHY A BRAND HELPS ITS RIVAL\", \"steps\": [\"Idle machines\", \"Store order\", \"Lights on\"",
+  "animation": "Ablauf mit Fortschrittsbalken (`motion` flow)",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 4,
+  "szene": 41
+ },
+ {
+  "satz": "Filling the empty hours with a store's order keeps the lights on.",
+  "zeigt": "2,5D-Bild mit Tiefe: a time clock on a factory wall at night",
+  "animation": "Polaroid anpinnen",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 4,
+  "szene": 41
+ },
+ {
+  "satz": "Sometimes, though, the big brands fight back.",
+  "zeigt": "2,5D-Bild mit Tiefe: a single white golf ball on dark green felt under a spotlight",
+  "animation": "Foto erwacht",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "frage:golf",
+  "kapitel": 4,
+  "szene": 42
+ },
+ {
+  "satz": "And the most famous fight started with a golf ball.",
+  "zeigt": "Im Bild erscheint Polaroid anpinnen mit Inhalt \"A GOLF BALL.\"",
+  "animation": "Polaroid anpinnen",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 4,
+  "szene": 42
+ },
+ {
+  "satz": "Autumn 2016.",
+  "zeigt": "Im Bild erscheint Ort und Datum tippen mit Inhalt [\"AUTUMN 2016\", \"KIRKLAND GOLF BALL\"]",
+  "animation": "Ort und Datum tippen",
+  "inhalt": [
+   "zeit",
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 4,
+  "szene": 43
+ },
+ {
+  "satz": "Costco starts selling a Kirkland golf ball.",
+  "zeigt": "2,5D-Bild mit Tiefe: golfers' bags on a misty golf course at dawn",
+  "animation": "Wand wächst",
+  "inhalt": [
+   "gefuehl"
+  ],
+  "genauigkeit": "stimmung",
+  "neugier": "",
+  "kapitel": 4,
+  "szene": 43
+ },
+ {
+  "satz": "24 balls for 30 dollars.",
+  "zeigt": "Im Bild erscheint Zahl auf Papier mit Inhalt [\"$\", 29.99, \"\", \"FOR 24 BALLS\"]",
+  "animation": "Zahl auf Papier",
+  "inhalt": [
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "antwort:help",
+  "kapitel": 4,
+  "szene": 43
+ },
+ {
+  "satz": "Golf testers called it a match for premium balls costing more",
+  "zeigt": "2,5D-Bild mit Tiefe: a golf ball being struck by a club at the moment of impact",
+  "animation": "Foto erwacht",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 4,
+  "szene": 44
+ },
+ {
+  "satz": "than twice as much.",
+  "zeigt": "2,5D-Bild mit Tiefe: an empty warehouse store shelf with a few torn cardboard trays",
+  "animation": "Lampe schwenkt",
+  "inhalt": [
+   "gefuehl"
+  ],
+  "genauigkeit": "stimmung",
+  "neugier": "",
+  "kapitel": 4,
+  "szene": 44
+ },
+ {
+  "satz": "It sold out.",
+  "zeigt": "Im Bild erscheint Polaroid anpinnen mit Inhalt \"SOLD OUT.\"",
+  "animation": "Polaroid anpinnen",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 4,
+  "szene": 44
+ },
+ {
+  "satz": "It was reportedly made by a company called Nassau Golf, in South Korea.",
+  "zeigt": "Im Bild erscheint Schwärzung mit Inhalt {\"top\": \"WHO MADE THE KIRKLAND BALL?  ·  GOLF.COM, DEC 2016\", \"name\": \"NASSAU GOLF · SOUTH KOREA\", \"bottom\": \"REPORTED, ",
+  "animation": "Schwärzung",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 4,
+  "szene": 45
+ },
+ {
+  "satz": "Then the maker of Titleist, Acushnet, sent Costco a letter,",
+  "zeigt": "2,5D-Bild mit Tiefe: a formal legal letter on heavy paper with a wax seal",
+  "animation": "Polaroid anpinnen",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 4,
+  "szene": 46
+ },
+ {
+  "satz": "claiming the ball infringed 11 patents.",
+  "zeigt": "Im Bild erscheint Zahl auf Papier mit Inhalt [\"\", 11, \" PATENTS\", \"CLAIMED BY ACUSHNET (TITLEIST)\"]",
+  "animation": "Zahl auf Papier",
+  "inhalt": [
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 4,
+  "szene": 46
+ },
+ {
+  "satz": "Costco didn't wait.",
+  "zeigt": "Im Bild erscheint Aktenstapel (`motion` stack) mit Inhalt {\"comp\": \"stack\", \"props\": {\"label\": \"THE GOLF BALL WAR\", \"cards\": [[\"2016\", \"Acushnet letter\"], [\"MAR 2017\", \"Costco su",
+  "animation": "Aktenstapel (`motion` stack)",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "frage:supplier",
+  "kapitel": 4,
+  "szene": 47
+ },
+ {
+  "satz": "It sued Acushnet first,",
+  "zeigt": "2,5D-Bild mit Tiefe: two stacks of legal briefs facing each other on a courtroom table",
+  "animation": "Foto erwacht",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 4,
+  "szene": 47
+ },
+ {
+  "satz": "asking a court to declare it had done nothing wrong.",
+  "zeigt": "2,5D-Bild mit Tiefe: two stacks of legal briefs facing each other on a courtroom table",
+  "animation": "Wand wächst",
+  "inhalt": [
+   "gefuehl"
+  ],
+  "genauigkeit": "stimmung",
+  "neugier": "",
+  "kapitel": 4,
+  "szene": 47
+ },
+ {
+  "satz": "Acushnet countersued.",
+  "zeigt": "2,5D-Bild mit Tiefe: two stacks of legal briefs facing each other on a courtroom table",
+  "animation": "Foto erwacht",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 4,
+  "szene": 47
+ },
+ {
+  "satz": "In 2018, the two quietly settled.",
+  "zeigt": "Im Bild erscheint Ort und Datum tippen mit Inhalt [\"2018\", \"SETTLED · TERMS SECRET\"]",
+  "animation": "Ort und Datum tippen",
+  "inhalt": [
+   "zeit",
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 4,
+  "szene": 48
+ },
+ {
+  "satz": "The terms were never made public.",
+  "zeigt": "2,5D-Bild mit Tiefe: a golf ball rolling to a stop at the edge of a hole on an empty green at dusk",
+  "animation": "Lampe schwenkt",
+  "inhalt": [
+   "gefuehl"
+  ],
+  "genauigkeit": "stimmung",
+  "neugier": "",
+  "kapitel": 4,
+  "szene": 48
+ },
+ {
+  "satz": "And the original Kirkland ball was gone.",
+  "zeigt": "Im Bild erscheint Stempel mit Inhalt \"DISCONTINUED\"",
+  "animation": "Stempel",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "antwort:golf",
+  "kapitel": 4,
+  "szene": 48
+ },
+ {
+  "satz": "",
+  "sek": 4.4,
+  "zeigt": "Akte rutscht über den Tisch, Deckblatt zeigt THE STORE BECOMES THE FACTORY",
+  "animation": "Akte wird zugeschoben",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 5
+ },
+ {
+  "satz": "Fights like that taught the retailers a lesson.",
+  "zeigt": "2,5D-Bild mit Tiefe: a warehouse store at night with a factory smokestack visible behind it",
+  "animation": "Polaroid anpinnen",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 5,
+  "szene": 49
+ },
+ {
+  "satz": "If you can't control the supplier, become the supplier.",
+  "zeigt": "Im Bild erscheint Polaroid anpinnen mit Inhalt \"BECOME THE SUPPLIER.\"",
+  "animation": "Polaroid anpinnen",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 5,
+  "szene": 49
+ },
+ {
+  "satz": "June 2018.",
+  "zeigt": "2,5D-Bild mit Tiefe: a huge new white dairy processing plant in flat Indiana farmland",
+  "animation": "Foto erwacht",
+  "inhalt": [
+   "zeit",
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 5,
+  "szene": 50
+ },
+ {
+  "satz": "Fort Wayne, Indiana.",
+  "zeigt": "2,5D-Bild mit Tiefe: plastic milk jugs racing along a bottling line",
+  "animation": "Wand wächst",
+  "inhalt": [
+   "gefuehl"
+  ],
+  "genauigkeit": "stimmung",
+  "neugier": "",
+  "kapitel": 5,
+  "szene": 50
+ },
+ {
+  "satz": "Walmart opens its own milk processing plant,",
+  "zeigt": "Im Bild erscheint Rekonstruktion im Polaroid mit Inhalt {\"clip\": \"dio/milk\", \"caption\": \"FORT WAYNE, INDIANA · 2018 · RECONSTRUCTION\", \"stamp\": \"$165M\", \"dur\": \"scene\", \"post\":",
+  "animation": "Rekonstruktion im Polaroid",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 5,
+  "szene": 50
+ },
+ {
+  "satz": "a reported 165 million dollar investment.",
+  "zeigt": "2,5D-Bild mit Tiefe: plastic milk jugs racing along a bottling line",
+  "animation": "Foto erwacht",
+  "inhalt": [
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 5,
+  "szene": 50
+ },
+ {
+  "satz": "It bottles store-brand milk for hundreds of Walmart stores.",
+  "zeigt": "2,5D-Bild mit Tiefe: rows of plain gallon milk jugs on a supermarket cooler shelf",
+  "animation": "Lampe schwenkt",
+  "inhalt": [
+   "gefuehl"
+  ],
+  "genauigkeit": "stimmung",
+  "neugier": "",
+  "kapitel": 5,
+  "szene": 51
+ },
+ {
+  "satz": "And in December 2025, Walmart opened a second plant, in Valdosta,",
+  "zeigt": "Im Bild erscheint Ort und Datum tippen mit Inhalt [\"DECEMBER 2025\", \"VALDOSTA, GEORGIA · $350M\"]",
+  "animation": "Ort und Datum tippen",
+  "inhalt": [
+   "zeit",
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 5,
+  "szene": 51
+ },
+ {
+  "satz": "Georgia, for 350 million dollars.",
+  "zeigt": "2,5D-Bild mit Tiefe: rows of plain gallon milk jugs on a supermarket cooler shelf",
+  "animation": "Polaroid anpinnen",
+  "inhalt": [
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 5,
+  "szene": 51
+ },
+ {
+  "satz": "For Dean Foods, then America's largest milk company,",
+  "zeigt": "2,5D-Bild mit Tiefe: an empty dairy barn at dusk with a farmer silhouette standing at the door",
+  "animation": "Foto erwacht",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "frage:chicken",
+  "kapitel": 5,
+  "szene": 52
+ },
+ {
+  "satz": "that meant losing a big chunk of business.",
+  "zeigt": "2,5D-Bild mit Tiefe: a termination letter on a kitchen table in a farmhouse",
+  "animation": "Wand wächst",
+  "inhalt": [
+   "gefuehl"
+  ],
+  "genauigkeit": "stimmung",
+  "neugier": "",
+  "kapitel": 5,
+  "szene": 52
+ },
+ {
+  "satz": "It ended contracts with 100 dairy farmers in 8 states.",
+  "zeigt": "Im Bild erscheint Zahl auf Papier mit Inhalt [\"\", 100, \"+ FARMERS\", \"CONTRACTS ENDED · 8 STATES\"]",
+  "animation": "Zahl auf Papier",
+  "inhalt": [
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 5,
+  "szene": 52
+ },
+ {
+  "satz": "On November 12, 2019, Dean Foods filed for bankruptcy.",
+  "zeigt": "Im Bild erscheint Abreißkalender mit Inhalt {\"pages\": [\"JUNE 2018\", \"2019\", \"NOV 12, 2019\"], \"last\": \"CHAPTER 11\"}",
+  "animation": "Abreißkalender",
+  "inhalt": [
+   "zeit",
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 5,
+  "szene": 53
+ },
+ {
+  "satz": "It blamed falling milk consumption.",
+  "zeigt": "2,5D-Bild mit Tiefe: an abandoned dairy plant loading dock with faded paint",
+  "animation": "Foto erwacht",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 5,
+  "szene": 53
+ },
+ {
+  "satz": "Many in the industry pointed at the store brands, too.",
+  "zeigt": "2,5D-Bild mit Tiefe: an abandoned dairy plant loading dock with faded paint",
+  "animation": "Lampe schwenkt",
+  "inhalt": [
+   "gefuehl"
+  ],
+  "genauigkeit": "stimmung",
+  "neugier": "antwort:supplier",
+  "kapitel": 5,
+  "szene": 53
+ },
+ {
+  "satz": "Costco went even further.",
+  "zeigt": "2,5D-Bild mit Tiefe: golden rotisserie chickens turning on spits behind glass in a warehouse store",
+  "animation": "Polaroid anpinnen",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 5,
+  "szene": 54
+ },
+ {
+  "satz": "Its famous rotisserie chicken has cost 4.99 dollars since 2009.",
+  "zeigt": "Im Bild erscheint Zahl auf Papier mit Inhalt [\"$\", 4.99, \"\", \"ROTISSERIE CHICKEN · SINCE 2009\"]",
+  "animation": "Zahl auf Papier",
+  "inhalt": [
+   "zeit",
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 5,
+  "szene": 54
+ },
+ {
+  "satz": "To protect that price, Costco built its own chicken operation.",
+  "zeigt": "Im Bild erscheint Polaroid anpinnen mit Inhalt \"ITS OWN CHICKEN OPERATION.\"",
+  "animation": "Polaroid anpinnen",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 5,
+  "szene": 55
+ },
+ {
+  "satz": "October 2019.",
+  "zeigt": "Im Bild erscheint Ort und Datum tippen mit Inhalt [\"OCTOBER 2019\", \"$450M+ INVESTMENT\"]",
+  "animation": "Ort und Datum tippen",
+  "inhalt": [
+   "zeit",
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 5,
+  "szene": 56
+ },
+ {
+  "satz": "Fremont, Nebraska.",
+  "zeigt": "Im Bild erscheint Karte mit Fäden (`motion` map) mit Inhalt {\"comp\": \"map\", \"props\": {\"label\": \"LINCOLN PREMIUM POULTRY\", \"title\": \"FREMONT, NEBRASKA\", \"view\": [-96.5, 41.4, 1300],",
+  "animation": "Karte mit Fäden (`motion` map)",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 5,
+  "szene": 56
+ },
+ {
+  "satz": "A feed mill, a hatchery, and a processing plant,",
+  "zeigt": "2,5D-Bild mit Tiefe: a feed mill tower against a dramatic Nebraska sky",
+  "animation": "Foto erwacht",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 5,
+  "szene": 56
+ },
+ {
+  "satz": "a more than 450 million dollar investment,",
+  "zeigt": "2,5D-Bild mit Tiefe: a feed mill tower against a dramatic Nebraska sky",
+  "animation": "Wand wächst",
+  "inhalt": [
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 5,
+  "szene": 56
+ },
+ {
+  "satz": "built to process about 2 million birds a week.",
+  "zeigt": "2,5D-Bild mit Tiefe: a feed mill tower against a dramatic Nebraska sky",
+  "animation": "Foto erwacht",
+  "inhalt": [
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 5,
+  "szene": 56
+ },
+ {
+  "satz": "In fiscal 2025,",
+  "zeigt": "2,5D-Bild mit Tiefe: hundreds of plastic rotisserie chicken containers stacked on a warehouse table under heat lamps",
+  "animation": "Lampe schwenkt",
+  "inhalt": [
+   "zeit",
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "frage:aldi",
+  "kapitel": 5,
+  "szene": 57
+ },
+ {
+  "satz": "Costco sold more than 157 million rotisserie chickens.",
+  "zeigt": "Im Bild erscheint Große Zahl (`motion` counter) mit Inhalt {\"comp\": \"counter\", \"props\": {\"label\": \"ROTISSERIE CHICKENS SOLD · FY2025\", \"value\": 157.4, \"dec\": 1, \"prefix\": \"\", \"suf",
+  "animation": "Große Zahl (`motion` counter)",
+  "inhalt": [
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 5,
+  "szene": 57
+ },
+ {
+  "satz": "But the chicken has its own file.",
+  "zeigt": "Im Bild erscheint Aktenstapel (`motion` stack) mit Inhalt {\"comp\": \"stack\", \"props\": {\"label\": \"THE CHICKEN FILE\", \"cards\": [[\"2022\", \"Shareholder suit · dismissed\"], [\"JAN 2026\"",
+  "animation": "Aktenstapel (`motion` stack)",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 5,
+  "szene": 58
+ },
+ {
+  "satz": "In 2022,",
+  "zeigt": "2,5D-Bild mit Tiefe: a legal complaint document with one line highlighted next to a rotisserie chicken container",
+  "animation": "Polaroid anpinnen",
+  "inhalt": [
+   "zeit",
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 5,
+  "szene": 58
+ },
+ {
+  "satz": "shareholders backed by an animal rights group sued over how the birds were raised.",
+  "zeigt": "2,5D-Bild mit Tiefe: a legal complaint document with one line highlighted next to a rotisserie chicken container",
+  "animation": "Foto erwacht",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 5,
+  "szene": 58
+ },
+ {
+  "satz": "A judge dismissed that case.",
+  "zeigt": "2,5D-Bild mit Tiefe: a legal complaint document with one line highlighted next to a rotisserie chicken container",
+  "animation": "Wand wächst",
+  "inhalt": [
+   "gefuehl"
+  ],
+  "genauigkeit": "stimmung",
+  "neugier": "",
+  "kapitel": 5,
+  "szene": 58
+ },
+ {
+  "satz": "And in January 2026, shoppers sued,",
+  "zeigt": "2,5D-Bild mit Tiefe: a legal complaint document with one line highlighted next to a rotisserie chicken container",
+  "animation": "Foto erwacht",
+  "inhalt": [
+   "zeit",
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 5,
+  "szene": 58
+ },
+ {
+  "satz": "claiming the chicken's no preservatives label was false.",
+  "zeigt": "2,5D-Bild mit Tiefe: a legal complaint document with one line highlighted next to a rotisserie chicken container",
+  "animation": "Lampe schwenkt",
+  "inhalt": [
+   "gefuehl"
+  ],
+  "genauigkeit": "stimmung",
+  "neugier": "",
+  "kapitel": 5,
+  "szene": 58
+ },
+ {
+  "satz": "Costco denies it and has asked the court to throw the case out.",
+  "zeigt": "2,5D-Bild mit Tiefe: a legal complaint document with one line highlighted next to a rotisserie chicken container",
+  "animation": "Polaroid anpinnen",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "antwort:chicken",
+  "kapitel": 5,
+  "szene": 58
+ },
+ {
+  "satz": "",
+  "sek": 4.4,
+  "zeigt": "Akte rutscht über den Tisch, Deckblatt zeigt THE BROTHERS",
+  "animation": "Akte wird zugeschoben",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 6
+ },
+ {
+  "satz": "And then there's the most secretive grocer of all.",
+  "zeigt": "Im Bild erscheint Lampe schwenkt mit Inhalt \"THE MOST SECRETIVE GROCER.\"",
+  "animation": "Lampe schwenkt",
+  "inhalt": [
+   "gefuehl"
+  ],
+  "genauigkeit": "stimmung",
+  "neugier": "",
+  "kapitel": 6,
+  "szene": 59
+ },
+ {
+  "satz": "Aldi.",
+  "zeigt": "2,5D-Bild mit Tiefe: a discount supermarket at night on a wet suburban street",
+  "animation": "Lampe schwenkt",
+  "inhalt": [
+   "gefuehl"
+  ],
+  "genauigkeit": "stimmung",
+  "neugier": "",
+  "kapitel": 6,
+  "szene": 59
+ },
+ {
+  "satz": "Fun fact: there are actually two Aldis.",
+  "zeigt": "Im Bild erscheint Polaroid anpinnen mit Inhalt \"FUN FACT: TWO ALDIS.\"",
+  "animation": "Polaroid anpinnen",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 6,
+  "szene": 60
+ },
+ {
+  "satz": "Around 1960, the founding brothers, Karl and Theo Albrecht, split the company.",
+  "zeigt": "Im Bild erscheint Ort und Datum tippen mit Inhalt [\"~1960\", \"KARL & THEO ALBRECHT SPLIT\"]",
+  "animation": "Ort und Datum tippen",
+  "inhalt": [
+   "zeit",
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 6,
+  "szene": 60
+ },
+ {
+  "satz": "According to the most often told story,",
+  "zeigt": "2,5D-Bild mit Tiefe: a pack of cigarettes and an old shop ledger on a wooden counter",
+  "animation": "Wand wächst",
+  "inhalt": [
+   "gefuehl"
+  ],
+  "genauigkeit": "stimmung",
+  "neugier": "",
+  "kapitel": 6,
+  "szene": 60
+ },
+ {
+  "satz": "they fell out over whether to sell cigarettes.",
+  "zeigt": "Im Bild erscheint Polaroid anpinnen mit Inhalt \"OVER CIGARETTES?\"",
+  "animation": "Polaroid anpinnen",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 6,
+  "szene": 60
+ },
+ {
+  "satz": "Karl's half became Aldi Süd, the Aldi most Americans shop at.",
+  "zeigt": "Im Bild erscheint Karte mit Fäden (`motion` map) mit Inhalt {\"comp\": \"map\", \"props\": {\"label\": \"ONE FAMILY, TWO COMPANIES\", \"title\": \"ALDI SÜD  ·  ALDI NORD\", \"view\": \"europe\", \"pi",
+  "animation": "Karte mit Fäden (`motion` map)",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "frage:fair",
+  "kapitel": 6,
+  "szene": 61
+ },
+ {
+  "satz": "Theo's half became Aldi Nord.",
+  "zeigt": "2,5D-Bild mit Tiefe: an old paper map of Germany torn in two along a line",
+  "animation": "Foto erwacht",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 6,
+  "szene": 61
+ },
+ {
+  "satz": "And in 1979, Theo Albrecht quietly bought a small California chain.",
+  "zeigt": "Im Bild erscheint Ort und Datum tippen mit Inhalt [\"1979\", \"CALIFORNIA\"]",
+  "animation": "Ort und Datum tippen",
+  "inhalt": [
+   "zeit",
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 6,
+  "szene": 62
+ },
+ {
+  "satz": "Its name?",
+  "zeigt": "Im Bild erscheint Akte dreht sich um (`motion` flip) mit Inhalt {\"comp\": \"flip\", \"props\": {\"teaser\": \"Its name ...\", \"front\": {\"title\": \"A SMALL CALIFORNIA CHAIN\", \"icon\": \"store\"}, \"b",
+  "animation": "Akte dreht sich um (`motion` flip)",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 6,
+  "szene": 62
+ },
+ {
+  "satz": "Trader Joe's.",
+  "zeigt": "2,5D-Bild mit Tiefe: a 1979 purchase agreement on a desk with a fountain pen",
+  "animation": "Lampe schwenkt",
+  "inhalt": [
+   "gefuehl"
+  ],
+  "genauigkeit": "stimmung",
+  "neugier": "antwort:aldi",
+  "kapitel": 6,
+  "szene": 62
+ },
+ {
+  "satz": "So two of America's favorite store-brand shops trace back to the same German family.",
+  "zeigt": "Im Bild erscheint Roter Faden mit Inhalt [[\"ALDI\", \"two of America's\"], [\"TRADER JOE'S\", \"store-brand shops\"], [\"THE ALBRECHTS\", \"same German family\"]]",
+  "animation": "Roter Faden",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 6,
+  "szene": 63
+ },
+ {
+  "satz": "In 2025,",
+  "zeigt": "2,5D-Bild mit Tiefe: a wall of plain new products in uniform packaging in a discount store",
+  "animation": "Polaroid anpinnen",
+  "inhalt": [
+   "zeit",
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 6,
+  "szene": 64
+ },
+ {
+  "satz": "Aldi announced it would put its own name on most of its products,",
+  "zeigt": "2,5D-Bild mit Tiefe: a map of the United States covered in hundreds of small pins",
+  "animation": "Foto erwacht",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 6,
+  "szene": 64
+ },
+ {
+  "satz": "folding about 90 brands into 26.",
+  "zeigt": "Im Bild erscheint Zahl auf Papier mit Inhalt [\"\", 90, \" → 26\", \"ALDI US BRANDS (2025)\"]",
+  "animation": "Zahl auf Papier",
+  "inhalt": [
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 6,
+  "szene": 64
+ },
+ {
+  "satz": "Its American chain is racing toward 2,800 stores",
+  "zeigt": "Im Bild erscheint Raster (`motion` grid) mit Inhalt {\"comp\": \"grid\", \"props\": {\"label\": \"ALDI U.S.\", \"icon\": \"store\", \"value\": 2800, \"prefix\": \"~\", \"suffix\": \"\", \"caption\":",
+  "animation": "Raster (`motion` grid)",
+  "inhalt": [
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 6,
+  "szene": 64
+ },
+ {
+  "satz": "by the end of this year.",
+  "zeigt": "2,5D-Bild mit Tiefe: a map of the United States covered in hundreds of small pins",
+  "animation": "Wand wächst",
+  "inhalt": [
+   "gefuehl"
+  ],
+  "genauigkeit": "stimmung",
+  "neugier": "",
+  "kapitel": 6,
+  "szene": 64
+ },
+ {
+  "satz": "And it isn't afraid of a fight.",
+  "zeigt": "2,5D-Bild mit Tiefe: a chocolate caterpillar shaped cake with a smiling face on a party table",
+  "animation": "Foto erwacht",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 6,
+  "szene": 65
+ },
+ {
+  "satz": "In 2021,",
+  "zeigt": "Im Bild erscheint Ort und Datum tippen mit Inhalt [\"APRIL 2021\", \"LONDON HIGH COURT\"]",
+  "animation": "Ort und Datum tippen",
+  "inhalt": [
+   "zeit",
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 6,
+  "szene": 65
+ },
+ {
+  "satz": "Marks and Spencer sued Aldi in Britain over a chocolate caterpillar cake called Cuthbert,",
+  "zeigt": "Im Bild erscheint Roter Faden mit Inhalt [[\"CUTHBERT (ALDI)\", \"Cuthbert\"], [\"COLIN (M&S)\", \"its own Colin\"]]",
+  "animation": "Roter Faden",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 6,
+  "szene": 65
+ },
+ {
+  "satz": "a little too close to its own Colin.",
+  "zeigt": "2,5D-Bild mit Tiefe: a London High Court building at dusk",
+  "animation": "Lampe schwenkt",
+  "inhalt": [
+   "gefuehl"
+  ],
+  "genauigkeit": "stimmung",
+  "neugier": "",
+  "kapitel": 6,
+  "szene": 65
+ },
+ {
+  "satz": "They settled out of court,",
+  "zeigt": "Im Bild erscheint Polaroid anpinnen mit Inhalt \"SETTLED.\"",
+  "animation": "Polaroid anpinnen",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 6,
+  "szene": 65
+ },
+ {
+  "satz": "and the deal became public in early 2022.",
+  "zeigt": "2,5D-Bild mit Tiefe: a London High Court building at dusk",
+  "animation": "Polaroid anpinnen",
+  "inhalt": [
+   "zeit",
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 6,
+  "szene": 65
+ },
+ {
+  "satz": "",
+  "sek": 4.4,
+  "zeigt": "Akte rutscht über den Tisch, Deckblatt zeigt THE CATCH",
+  "animation": "Akte wird zugeschoben",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 7
+ },
+ {
+  "satz": "Now, to be fair.",
+  "zeigt": "2,5D-Bild mit Tiefe: a balanced brass scale on a desk with a plain grocery box on one side and a glossy one on the other",
+  "animation": "Foto erwacht",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 7,
+  "szene": 66
+ },
+ {
+  "satz": "Store brands are not a scam.",
+  "zeigt": "Im Bild erscheint Polaroid anpinnen mit Inhalt \"NOT A SCAM.\"",
+  "animation": "Polaroid anpinnen",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 7,
+  "szene": 66
+ },
+ {
+  "satz": "Consumer Reports says they're typically 25 to 30 percent cheaper.",
+  "zeigt": "Im Bild erscheint Polaroid anpinnen mit Inhalt \"25-30% CHEAPER.\"",
+  "animation": "Polaroid anpinnen",
+  "inhalt": [
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 7,
+  "szene": 67
+ },
+ {
+  "satz": "And the store-brand trade group estimates shoppers saved about twenty billion",
+  "zeigt": "Im Bild erscheint Zahl auf Papier mit Inhalt [\"~$\", 20, \"B\", \"SAVED · FIRST HALF 2026 (PLMA EST.)\"]",
+  "animation": "Zahl auf Papier",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 7,
+  "szene": 67
+ },
+ {
+  "satz": "dollars in just the first half of this year.",
+  "zeigt": "2,5D-Bild mit Tiefe: a family's grocery bags on a kitchen counter with plain packaging",
+  "animation": "Wand wächst",
+  "inhalt": [
+   "gefuehl"
+  ],
+  "genauigkeit": "stimmung",
+  "neugier": "",
+  "kapitel": 7,
+  "szene": 67
+ },
+ {
+  "satz": "Same factory doesn't always mean same recipe.",
+  "zeigt": "Im Bild erscheint Polaroid anpinnen mit Inhalt \"SAME FACTORY ≠ SAME RECIPE.\"",
+  "animation": "Polaroid anpinnen",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 7,
+  "szene": 68
+ },
+ {
+  "satz": "The store sets its own specifications,",
+  "zeigt": "2,5D-Bild mit Tiefe: two bowls of cereal side by side on a lab bench with measuring tools",
+  "animation": "Foto erwacht",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 7,
+  "szene": 68
+ },
+ {
+  "satz": "and the product can differ from the name brand made down the hall.",
+  "zeigt": "2,5D-Bild mit Tiefe: two bowls of cereal side by side on a lab bench with measuring tools",
+  "animation": "Lampe schwenkt",
+  "inhalt": [
+   "gefuehl"
+  ],
+  "genauigkeit": "stimmung",
+  "neugier": "",
+  "kapitel": 7,
+  "szene": 68
+ },
+ {
+  "satz": "And the boom may be cooling.",
+  "zeigt": "2,5D-Bild mit Tiefe: a sales chart drawn on graph paper with a line flattening out",
+  "animation": "Polaroid anpinnen",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "frage:end",
+  "kapitel": 7,
+  "szene": 69
+ },
+ {
+  "satz": "This year, store-brand dollar sales have barely grown, while name brands grew faster.",
+  "zeigt": "Im Bild erscheint Diagramm baut sich auf mit Inhalt {\"title\": \"2026 SALES GROWTH (THROUGH NOV 1)\", \"items\": [[\"STORE BRANDS\", 0.3, \"+0.3%\"], [\"NAME BRANDS\", 1.9, \"+1.9%\"]],",
+  "animation": "Diagramm baut sich auf",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 7,
+  "szene": 69
+ },
+ {
+  "satz": "Still, store brands sell a record share of items.",
+  "zeigt": "Im Bild erscheint Polaroid anpinnen mit Inhalt \"RECORD: 23.7% OF ITEMS.\"",
+  "animation": "Polaroid anpinnen",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 7,
+  "szene": 69
+ },
+ {
+  "satz": "In our view, the problem isn't the store brand.",
+  "zeigt": "Im Bild erscheint Lampe schwenkt mit Inhalt \"OUR VIEW:\"",
+  "animation": "Lampe schwenkt",
+  "inhalt": [
+   "gefuehl"
+  ],
+  "genauigkeit": "stimmung",
+  "neugier": "",
+  "kapitel": 7,
+  "szene": 70
+ },
+ {
+  "satz": "It's that the one thing on the box you can't read",
+  "zeigt": "2,5D-Bild mit Tiefe: a box held up to a window light",
+  "animation": "Lampe schwenkt",
+  "inhalt": [
+   "gefuehl"
+  ],
+  "genauigkeit": "stimmung",
+  "neugier": "",
+  "kapitel": 7,
+  "szene": 70
+ },
+ {
+  "satz": "is who made it.",
+  "zeigt": "Im Bild erscheint Lampe schwenkt mit Inhalt \"WHO MADE IT?\"",
+  "animation": "Lampe schwenkt",
+  "inhalt": [
+   "gefuehl"
+  ],
+  "genauigkeit": "stimmung",
+  "neugier": "antwort:fair",
+  "kapitel": 7,
+  "szene": 70
+ },
+ {
+  "satz": "",
+  "sek": 4.4,
+  "zeigt": "Akte rutscht über den Tisch, Deckblatt zeigt THE VERDICT",
+  "animation": "Akte wird zugeschoben",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 8
+ },
+ {
+  "satz": "Remember the three waffle boxes?",
+  "zeigt": "2,5D-Bild mit Tiefe: a pull-back view of a whole cork board covered with polaroids",
+  "animation": "Wand wächst",
+  "inhalt": [
+   "gefuehl"
+  ],
+  "genauigkeit": "stimmung",
+  "neugier": "",
+  "kapitel": 8,
+  "szene": 71
+ },
+ {
+  "satz": "Follow the string behind each one,",
+  "zeigt": "2,5D-Bild mit Tiefe: a closed industrial factory door at night with a single light above it",
+  "animation": "Wand wächst",
+  "inhalt": [
+   "gefuehl"
+  ],
+  "genauigkeit": "stimmung",
+  "neugier": "",
+  "kapitel": 8,
+  "szene": 71
+ },
+ {
+  "satz": "and you end up at the same factory door.",
+  "zeigt": "Im Bild erscheint Wand wächst mit Inhalt \"THE SAME FACTORY DOOR.\"",
+  "animation": "Wand wächst",
+  "inhalt": [
+   "gefuehl"
+  ],
+  "genauigkeit": "stimmung",
+  "neugier": "",
+  "kapitel": 8,
+  "szene": 71
+ },
+ {
+  "satz": "So where does this go?",
+  "zeigt": "2,5D-Bild mit Tiefe: a printed label with a highlighted blank line reading only lines",
+  "animation": "Lampe schwenkt",
+  "inhalt": [
+   "gefuehl"
+  ],
+  "genauigkeit": "stimmung",
+  "neugier": "",
+  "kapitel": 8,
+  "szene": 72
+ },
+ {
+  "satz": "Scenario one: lawmakers or recalls force stores to name the real",
+  "zeigt": "Im Bild erscheint Polaroid anpinnen mit Inhalt \"SCENARIO 1: NAME THE MAKER.\"",
+  "animation": "Polaroid anpinnen",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 8,
+  "szene": 72
+ },
+ {
+  "satz": "maker on every label.",
+  "zeigt": "2,5D-Bild mit Tiefe: a printed label with a highlighted blank line reading only lines",
+  "animation": "Polaroid anpinnen",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 8,
+  "szene": 72
+ },
+ {
+  "satz": "Scenario two: nothing changes.",
+  "zeigt": "Im Bild erscheint Polaroid anpinnen mit Inhalt \"SCENARIO 2: NOTHING CHANGES.\"",
+  "animation": "Polaroid anpinnen",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 8,
+  "szene": 73
+ },
+ {
+  "satz": "The stores keep the secret, and the disguises keep multiplying.",
+  "zeigt": "2,5D-Bild mit Tiefe: an endless supermarket aisle of plain packaging stretching into darkness",
+  "animation": "Foto erwacht",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 8,
+  "szene": 73
+ },
+ {
+  "satz": "Scenario three: the stores keep buying the factories,",
+  "zeigt": "Im Bild erscheint Polaroid anpinnen mit Inhalt \"SCENARIO 3: STORES OWN THE FACTORIES.\"",
+  "animation": "Polaroid anpinnen",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 8,
+  "szene": 74
+ },
+ {
+  "satz": "and the brands you know slowly disappear from the shelf.",
+  "zeigt": "Im Bild erscheint Stempel mit Inhalt \"CASE OPEN\"",
+  "animation": "Stempel",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "antwort:end",
+  "kapitel": 8,
+  "szene": 74
+ },
+ {
+  "satz": "Which store brand do you think is secretly made by a famous name?",
+  "zeigt": "Im Bild erscheint Aktenstapel (`motion` stack) mit Inhalt {\"question\": \"Which store brand is secretly a big name?\", \"dur\": \"scene\"}",
+  "animation": "Aktenstapel (`motion` stack)",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 8,
+  "szene": 75
+ },
+ {
+  "satz": "Tell us in the comments.",
+  "zeigt": "2,5D-Bild mit Tiefe: a dark investigative desk with a closed case file and a lamp",
+  "animation": "Wand wächst",
+  "inhalt": [
+   "gefuehl"
+  ],
+  "genauigkeit": "stimmung",
+  "neugier": "",
+  "kapitel": 8,
+  "szene": 75
+ },
+ {
+  "satz": "And subscribe and hit the bell so you don't miss the next investigation.",
+  "zeigt": "2,5D-Bild mit Tiefe: a dark investigative desk with a closed case file and a lamp",
+  "animation": "Foto erwacht",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 8,
+  "szene": 75
+ }
+]
