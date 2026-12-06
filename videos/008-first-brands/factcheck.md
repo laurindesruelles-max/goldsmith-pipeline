@@ -1,0 +1,78 @@
+# Fact-check: 008 First Brands (scenes.json "vo") — checked 2026-12-06
+
+Legend: yes = confirmed in a source; no = wrong or misleading; unverified = not confirmed in a primary or reputable source.
+
+| Scene | Claim | Source URL | Correct? | Correction / suggested wording |
+|---|---|---|---|---|
+| 1 | Oil filter, spark plugs and wipers (FRAM, Autolite, TRICO): one company behind them | https://www.truckpartsandservice.com/business/finance/article/15820708/first-brands-seeks-emergency-sale-of-filter-and-wiper-ip | yes (historically) | These brands now belong to Premium Guard. Optional: "Until this year, one company was behind them." |
+| 2 | Collapsed Sept 2025 with $12M cash and more than $9B | https://justice.gov/usao-sdny/pr/first-brands-executives-charged-multibillion-dollar-fraud | yes | DOJ says "liabilities", not "debt". Suggested: "more than nine billion dollars in liabilities". (Insurance Journal/Reuters say about $14M; use DOJ's $12M.) |
+| 3 | Invoice worth under $9K "was sold to lenders for $463K" | https://www.truckpartsandservice.com/business/finance/article/15820570/prosecutors-reveal-details-of-multibillion-dollar-fraud-at-first-brands | no (wording) | Prosecutors say the invoice was sold to a factor *claiming* it was $463,734.92. That is the face value claimed, not the price paid, and it was one lender. Suggested: "...was passed off to a lender as worth four hundred and sixty-three thousand." |
+| 4 | Founder faces federal fraud trial; denies everything | https://www.ttnews.com/articles/first-brands-cfo-pleads-guilty | yes | Spokesperson: "unequivocally denies all allegations and charges". |
+| 7 | Sept 15, 2025 was a Monday; Cleveland HQ | https://www.businesswire.com/news/home/20251007627790/en/Jefferies-Provides-Update-on-Point-Bonita-Capital-and-First-Brands-Group | yes | Sept 15, 2025 was a Monday. |
+| 8 | A payment that should go out, doesn't | Jefferies release (above) | yes (dramatized) | Jefferies: First Brands "stopped directing timely transfers of funds" to Point Bonita. |
+| 9–10 | Collected from retailers and passed it on to the funds; per Jefferies the money stopped that day | Jefferies release | yes | |
+| 11 | One fund owed about $715M; in bankruptcy within two weeks | Jefferies release; DOJ | yes | Point Bonita had about $715M invested in First Brands receivables. Filing was Sept 28–29, so 13–14 days later. |
+| 13 | Born Kuala Lumpur 1964; College of Wooster | https://en.wikipedia.org/wiki/Patrick_James_(businessman) | yes (secondary source) | |
+| 14 | Managed the campus bar; student investment club | same | yes (secondary source) | The bar was Ichabod's. |
+| 15 | Earlier Ohio companies; lawsuits with lenders and suppliers, which were settled | same | partly | Wikipedia says *several* cases were settled; not all are confirmed. Suggested: "...several of which were settled." |
+| 16 | Founded Crowne Group in 2013 | https://en.wikipedia.org/wiki/First_Brands_Group | yes | |
+| 17 | Bought Trico in 2014 with Jefferies financing | Wikipedia (Patrick James) | yes | |
+| 18 | Greensill funded invoices from 2015; Greensill collapsed 2021 | Wikipedia (First Brands) | yes | |
+| 19 | Bought FRAM and Autolite in 2019; examiner put the price at $306M | https://www.brakeandfrontend.com/first-brands-group-formerly-trico-group-makes-2-acquisitions/ ; https://www.truckpartsandservice.com/business/finance/article/15823535/court-examiner-alleges-first-brands-was-used-for-executive-gain | yes | Both brands were bought from Rank Group in March 2019. The examiner gives $306M as the stated price of the "FRAM" acquisition. |
+| 20 | Renamed First Brands Group on Aug 18, 2020; bought Raybestos (Brake Parts Inc) and Champion Labs | https://tyrepress.com/2020/08/trico-rebrands-as-first-brands-group-acquires-us-brakes-filtration-companies | yes | Aug 18 is the date the rename was announced. |
+| 21 | Horizon Global bought at $1.75 a share | https://www.rvnews.com/horizon-global-acquisition-completed/ | yes | Completed Feb 2023. |
+| 22 | More than $5B sales in 2024; about 26,000 employees | https://www.bankruptcydata.com/feeds/blog/first-brands-chapter-11 ; Wikipedia | yes | The 26,000 figure is the worldwide headcount at the petition date (Sept 2025). |
+| 26 | Factoring is legal | general | yes | |
+| 27 | Jefferies: invoices almost entirely owed by Walmart, AutoZone, NAPA, O'Reilly, Advance | Jefferies release | yes | |
+| 28–30 | $8,976.24 invoice sold to one lender as $17,826.26; three days later to a second lender as $463,734.92 | truckparts prosecutors article (above) | yes (as allegation) | Say "sold ... *as*" rather than "*for*" in scene 30, because the amounts are the values claimed, not the prices paid. |
+| 32 | Normally the lender collects; First Brands kept collecting the cash itself, so no one could see double sales | https://alternativecreditinvestor.com/2026/02/26/jefferies-sued-by-investors-over-first-brands-collapse/ | unverified / stated as fact | This is an allegation by Point Bonita investors in their suit against Jefferies. Suggested: "Investors in Jefferies' fund say they were told the fund controlled the cash. Instead, they allege, First Brands kept collecting it itself, which made it harder to spot an invoice sold twice." |
+| 33 | Prosecutors: lenders held $2.7B in fake receivables | truckparts prosecutors article; https://www.gtreview.com/news/americas/us-prosecutors-file-criminal-charges-against-first-brands-founder/ | yes | |
+| 34–35 | Supply-chain finance "round trips" back to First Brands for rent, leases and interest; 2021 executive said it was "getting out of control" | DOJ; gtreview (above) | yes | The warning came from the vice-president of finance in August 2021. |
+| 36 | July 2025: senior executive told a lender there was no off-balance-sheet financing while about $2B existed | gtreview; truckparts prosecutors article | yes (allegation) | Per gtreview, Patrick James allegedly told the executive to say this. |
+| 38 | Entities controlled by Patrick James, "with no real business of their own", bought inventory with loans | DOJ | partly | DOJ says the entities were "wholly owned by Patrick James" and bought inventory using loans from at least three inventory lenders. The phrase "no real business of their own" was not found in DOJ. Suggested: "entities owned by Patrick James". |
+| 39 | Leased or sold it back; goods already pledged to other lenders | DOJ | partly | DOJ: the inventory stayed on First Brands' books, was pledged as collateral and described as unencumbered, but was already subject to senior lenders' liens. "Leased or sold back" was not confirmed in DOJ. Suggested: "...while the goods stayed with First Brands and, prosecutors say, were already pledged to other lenders." |
+| 40 | FBI: executives allegedly inflated invoices and double and triple pledged collateral | https://irs.gov/compliance/criminal-investigation/first-brands-executives-charged-with-multibillion-dollar-fraud | yes | James C. Barnacle Jr., FBI. |
+| 41 | IRS-CI: "Ponzi" scheme, new loans paid back old lenders | same | yes | Kareem Carter. Suggested: "...called it, in their words, a 'Ponzi' scheme" (it is an allegation). |
+| 42 | "Bridge" files turned real numbers into the numbers Patrick James wanted | DOJ | yes (allegation) | DOJ: the files paired accurate financials with manipulated versions. |
+| 43 | CFO Stephen Graham pleaded guilty; quote | https://www.ttnews.com/articles/first-brands-cfo-pleads-guilty | yes | The quote is exact. He was the *former* CFO and pleaded on March 2, 2026. "Admitted it" overstates his plea. Suggested: "admitted his part in court." |
+| 44 | Examiner: about $720M in 36 transfers to James or his entities, 2021–2025 | truckparts examiner article | yes | |
+| 45 | Examiner called *First Brands* "a liquidity generating and value extracting enterprise"; budget ran out | same | partly | The phrase refers to the network of companies and entities James built, not to First Brands alone. Suggested: "The examiner described the web of companies James built as 'a liquidity generating and value extracting enterprise.'" The pause when the budget ran out is confirmed. |
+| 46 | Company suit: 17 exotic cars, $500K chef, $3M NYC townhouse rent | https://fortune.com/2025/11/05/first-brands-bankruptcy-founder-allegations-patrick-james/ | yes (allegations) | |
+| 47 | Hamptons home, 2021, $18.75M | Wikipedia (Patrick James) | yes (secondary source) | |
+| 48 | His side calls the suit baseless and the report one-sided | Fortune; truckparts examiner article | yes | "One-sided" is the press's paraphrase. James's filing said the report "does not evaluate all relevant facts and parties evenhandedly". |
+| 50 | Filed around Sept 28 in Houston; about $5B sales; $12M cash | DOJ | yes | |
+| 51 | Raistone told the court $2.3B had vanished | https://www.ttnews.com/articles/first-brands-vanished-cash | yes | The exact claim was that "up to" $2.3B had "simply vanished". Suggested: "as much as two point three billion". |
+| 52 | UBS funds more than $500M; Raistone about 80% of revenue from First Brands; shut down Jan 2026 | Wikipedia; https://www.gtreview.com/news/americas/exclusive-raistone-closes-doors-after-failing-to-sell-business/ | yes | Raistone told staff it was winding down on Jan 16, 2026. |
+| 53 | Resigned Oct 13; company sued founder weeks later | Wikipedia; Fortune | yes | The suit was filed about Nov 3, 2025. |
+| 54 | Indictment unsealed Jan 29, 2026 in Manhattan; both arrested in Ohio | DOJ | yes | |
+| 55 | Clayton: billions for First Brands, millions for themselves | IRS/DOJ release | yes | Clayton prefaced it with "As alleged". |
+| 56 | Nine counts incl. continuing financial crimes enterprise; up to life | DOJ | yes | Count One also carries a 10-year mandatory minimum. Edward faces 8 counts. |
+| 57 | Two former execs had *already* pleaded guilty (CFO and SVP finance Brumbergs) | DOJ; ttnews CFO plea | **no** | Only Brumbergs (former SVP of finance) had pleaded guilty before the unsealing, on Jan 26, 2026, under seal. Graham signed a cooperation deal on Feb 25 and pleaded guilty on March 2, 2026, after the unsealing. Suggested: "One former executive, senior vice president of finance Peter Brumbergs, had already quietly pleaded guilty and agreed to cooperate. In March, former finance chief Stephen Graham did the same." |
+| 58 | Brothers pleaded not guilty; $50M bond partly secured by Hamptons home | https://www.ttnews.com/articles/first-brands-founder-pleads ; https://www.ttnews.com/articles/first-brands-founder-bond | yes | The pleas were entered Feb 4, 2026. |
+| 60 | Jan 2026 wind-down of Autolite, Brake Parts Inc, Cardone (North America) | Wikipedia (First Brands) | yes | Jan 26, 2026. |
+| 61 | FRAM, Autolite, TRICO + about 9 other brands sold "as names only" to Premium Guard for $25M plus royalties | truckparts IP sale article; https://pulse2.com/premium-guard-completes-phase-2-acquisition-of-first-brands-group-assets/?noamp=mobile | partly / **no** on "names only" | There were 12 brands in total and the price was $25M plus 1.25% royalties capped at $8M. The deal covered intellectual property *and some assets and contracts*. In a Phase 2 (June 2026) Premium Guard also bought filter production lines, the FRAM Greenville equipment and inventory, and planned about 300 jobs. Suggested: "...were sold to Premium Guard: the brand rights for twenty-five million dollars plus royalties, and later some of the production lines." |
+| 62 | Company had paid $306M "for FRAM alone" | truckparts examiner article | unverified | The examiner cites $306M for the 2019 FRAM acquisition. Autolite came from the same seller (Rank Group) in the same 2019 deal, so "FRAM alone" is not supported. Suggested: "the company had paid three hundred and six million dollars for the FRAM deal." |
+| 63 | Raybestos to Friction One; Centric to MPA; last 38 Carter workers in Indiana laid off in April | https://thebrakereport.com/first-brands-chapter-7-liquidation-conversion/ ; https://www.slashgear.com/2245106/major-name-brands-owned-by-first-brands-group/ | yes | Carter's plant is in Logansport, Indiana. Carter is secondary-sourced (SlashGear). |
+| 64 | About 4,000 jobs; 17 plants; PBGC took 3 plans covering 1,630 people | https://www.just-auto.com/news/us-judge-rejects-first-brands-plan/ (citing FT); https://www.truckpartsandservice.com/business/article/15827896/federal-government-assumes-control-of-first-brands-pension-plans | yes | |
+| 65 | At least $245M in adviser fees by March | https://www.ttnews.com/articles/feds-trustee-first-brands | yes | |
+| 66 | Aug 24, 2026: judge rejected Chapter 11 plan, ordered Chapter 7; "There is nothing left to reorganize" | just-auto (citing FT and Reuters dated Aug 24); https://www.insurancejournal.com/news/national/2026/08/25/882767.htm | yes | The quote comes via the FT; Reuters and Bloomberg instead quote "Unfortunately, time was not on the debtor's side". TruckParts dates the ruling Tuesday Aug 25, but Reuters and Insurance Journal support Monday Aug 24. The formal conversion order was entered Sept 1. |
+| 67 | Presumed innocent; spokesperson "unequivocally denies all allegations and charges" | ttnews CFO plea | yes | |
+| 68 | Lawyers blame predatory lenders | https://news.bloomberglaw.com/bankruptcy-law/first-brands-founder-blames-predatory-lenders-for-bankruptcy | yes | "Without checking" is editorial. Keep it as a question. |
+| 69 | Jefferies "unequivocally did not engage in fraud"; sued by fund investors and Western Alliance | alternativecreditinvestor; https://www.bankingdive.com/news/western-alliance-sues-jefferies-unpaid-debt-first-brands/814064/ | yes | Western Alliance's suit was for $126.4M (March 2026). Jefferies countersued in July. |
+| 70 | "This autumn" filings: Patrick says "Ed alone organized"; Edward says Patrick ran it "with an iron grip" | https://www.ttnews.com/articles/james-brothers-blame-first-brands | yes | Both quotes are exact. The filings are dated Sept 4, 2026 (reported Oct 8). Suggested: "In court filings this September". |
+| 71 | Trial set for Feb 9, 2027, in Manhattan | https://innercitypress.com/sdny120ftorresfirstbrandjamesicp090326.html | yes | Set Sept 3, 2026 by Judge Torres. No later change found as of Dec 6. |
+| 72–75 | Outro and scenarios | n/a | opinion | Scene 74, "lenders who never looked", is editorial. Acceptable as a hypothetical. |
+
+## Missing or outdated (Nov 1 – Dec 6, 2026)
+- No severance ruling, trial-date change, new plea, new defendant or settlement found.
+- Dec 1, 2026: the bankruptcy court ordered that DIP lenders may sweep the estate's remaining cash, but this is on hold until the court rules on Evolution Credit's claim (elevenflo; secondary source). This is optional context for "most of the money is never found".
+- Since Sept 1 the case is run by a Chapter 7 trustee, Eva S. Engelhart.
+- Optional: Premium Guard's Phase 2 purchase (June 2026, about 300 jobs restored) softens the "fire sale" picture.
+
+## Legal / defamation flags
+- Scene 32: an allegation is stated as fact. Attribute it to the investors' lawsuit.
+- Scene 43: "admitted it" implies Graham confirmed the whole scheme as described. Use "admitted his part".
+- Scene 45: the examiner quote is applied to First Brands generally. Attribute it to "the network James built", and remember the examiner's findings are not court findings. The caveat in scene 48 helps.
+- Scene 44: add "according to the examiner" before "traced".
+- Scene 3: "was sold to lenders for" presents the allegation as a sale price. Use "passed off ... as worth".
+- Scene 57: the sequencing error falsely implies two cooperators existed at the time of the indictment.

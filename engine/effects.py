@@ -70,7 +70,7 @@ def doc(t, T, p, ctx):
     base.alpha_composite(hl)
     li0 = p.get("hl", [3])[0] if p.get("hl") else 3; cy = min(0.75, max(0.3, (70+190+li0*72)/base.height))
     z = 1.0+1.0*ease(t/1.5); cyy = 0.45+(cy-0.45)*ease(t/1.5)
-    return view(np.asarray(base.convert("RGB")), 0.56, cyy, z, rot=-1.5*ease(t/1.5)), empty()
+    return view(np.asarray(base.convert("RGB")), 0.5, cyy, z, rot=-1.5*ease(t/1.5)), empty()   # 0.5 statt 0.56: linker Textrand wurde bei Zoom 2x abgeschnitten (008)
 
 # ---------- redact: Schwärzung aufdecken ----------
 def redact(t, T, p, ctx):

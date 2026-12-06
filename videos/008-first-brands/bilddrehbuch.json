@@ -1,0 +1,2614 @@
+[
+ {
+  "satz": "The oil filter in your car.",
+  "zeigt": "Im Bild erscheint Roter Faden mit Inhalt [[\"OIL FILTER.\", \"oil filter\"], [\"SPARK PLUGS.\", \"spark plugs\"], [\"WIPER BLADES.\", \"wiper blades\"]]",
+  "animation": "Roter Faden",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 0,
+  "szene": 1
+ },
+ {
+  "satz": "The spark plugs.",
+  "zeigt": "2,5D-Bild mit Tiefe: a mechanic's gloved hand holding a new orange oil filter in a dim garage",
+  "animation": "Verdeckte Karte",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 0,
+  "szene": 1
+ },
+ {
+  "satz": "The wiper blades.",
+  "zeigt": "2,5D-Bild mit Tiefe: close-up of a new spark plug and a wiper blade on a workbench in a dark garage",
+  "animation": "Verdeckte Karte",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 0,
+  "szene": 1
+ },
+ {
+  "satz": "Three different brands.",
+  "zeigt": "2,5D-Bild mit Tiefe: close-up of a new spark plug and a wiper blade on a workbench in a dark garage",
+  "animation": "Verdeckte Karte",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 0,
+  "szene": 1
+ },
+ {
+  "satz": "One company behind them.",
+  "zeigt": "Im Bild erscheint Verdeckte Karte mit Inhalt \"ONE COMPANY.\"",
+  "animation": "Verdeckte Karte",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 0,
+  "szene": 1
+ },
+ {
+  "satz": "A company that collapsed in September 2025 with twelve million",
+  "zeigt": "Im Bild erscheint Diagramm baut sich auf mit Inhalt {\"title\": \"FIRST BRANDS · BANKRUPTCY FILING, SEPT 2025\", \"items\": [[\"CASH\", 0.012, \"$12M\"], [\"LIABILITIES\", 9, \"$9B+\"]],",
+  "animation": "Diagramm baut sich auf",
+  "inhalt": [
+   "zeit",
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 0,
+  "szene": 2
+ },
+ {
+  "satz": "dollars in the bank,",
+  "zeigt": "2,5D-Bild mit Tiefe: a nearly empty bank vault with a single small bundle of cash on a shelf",
+  "animation": "Foto erwacht",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 0,
+  "szene": 2
+ },
+ {
+  "satz": "and more than 9 billion dollars in liabilities.",
+  "zeigt": "2,5D-Bild mit Tiefe: a nearly empty bank vault with a single small bundle of cash on a shelf",
+  "animation": "Wand wächst",
+  "inhalt": [
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 0,
+  "szene": 2
+ },
+ {
+  "satz": "Prosecutors say one of its invoices, worth less than 9,000 dollars,",
+  "zeigt": "Im Bild erscheint Lupe mit Inhalt \"REAL INVOICE: $8,976.24\"",
+  "animation": "Lupe",
+  "inhalt": [
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "frage:invoice",
+  "kapitel": 0,
+  "szene": 3
+ },
+ {
+  "satz": "was passed off to a lender as worth 463,000 dollars.",
+  "zeigt": "Im Bild erscheint Lupe mit Inhalt \"PASSED OFF AS: $463,734.92\"",
+  "animation": "Lupe",
+  "inhalt": [
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 0,
+  "szene": 3
+ },
+ {
+  "satz": "Its founder now faces a federal fraud trial.",
+  "zeigt": "Im Bild erscheint Ort und Datum tippen mit Inhalt [\"FEDERAL FRAUD TRIAL\", \"MANHATTAN · FEB 2027\"]",
+  "animation": "Ort und Datum tippen",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 0,
+  "szene": 4
+ },
+ {
+  "satz": "He denies everything.",
+  "zeigt": "Im Bild erscheint Polaroid anpinnen mit Inhalt \"HE DENIES EVERYTHING.\"",
+  "animation": "Polaroid anpinnen",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 0,
+  "szene": 4
+ },
+ {
+  "satz": "By the end of this file,",
+  "zeigt": "2,5D-Bild mit Tiefe: a manila case file on a desk with a red string leading off the page to a cork board full of polaroids of car parts",
+  "animation": "Foto erwacht",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "frage:paid",
+  "kapitel": 0,
+  "szene": 5
+ },
+ {
+  "satz": "you'll know how the money allegedly moved, who got paid,",
+  "zeigt": "Im Bild erscheint Roter Faden mit Inhalt [[\"HOW THE MONEY MOVED.\", \"how the money\"], [\"WHO GOT PAID.\", \"who got paid\"], [\"WHAT HAPPENS TO YOUR PARTS.\", \"the part",
+  "animation": "Roter Faden",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 0,
+  "szene": 5
+ },
+ {
+  "satz": "and what happens to the parts in your garage.",
+  "zeigt": "2,5D-Bild mit Tiefe: a suburban home garage at dusk",
+  "animation": "Lampe schwenkt",
+  "inhalt": [
+   "gefuehl"
+  ],
+  "genauigkeit": "stimmung",
+  "neugier": "",
+  "kapitel": 0,
+  "szene": 5
+ },
+ {
+  "satz": "",
+  "sek": 4.4,
+  "zeigt": "Akte rutscht über den Tisch, Deckblatt zeigt THE FIRST BRANDS FILE",
+  "animation": "Akte wird zugeschoben",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 1
+ },
+ {
+  "satz": "This is the First Brands file.",
+  "zeigt": "2,5D-Bild mit Tiefe: a thick manila case file being slid across a dark desk under a lamp",
+  "animation": "Polaroid anpinnen",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 1,
+  "szene": 6
+ },
+ {
+  "satz": "September 15, 2025.",
+  "zeigt": "Im Bild erscheint Earth Zoom mit Inhalt {\"map\": \"oh_map.png\", \"pin\": [0.5, 0.5], \"label\": [\"CLEVELAND, OHIO\", \"SEPT 15, 2025\"], \"aerial\": \"dio/aerial\", \"room\": ",
+  "animation": "Earth Zoom",
+  "inhalt": [
+   "zeit",
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 1,
+  "szene": 7
+ },
+ {
+  "satz": "Cleveland, Ohio.",
+  "zeigt": "2,5D-Bild mit Tiefe: aerial view of a mid-sized American city on a great lake at dawn",
+  "animation": "Foto erwacht",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 1,
+  "szene": 7
+ },
+ {
+  "satz": "An ordinary Monday on the shores of Lake Erie.",
+  "zeigt": "2,5D-Bild mit Tiefe: aerial view of a mid-sized American city on a great lake at dawn",
+  "animation": "Wand wächst",
+  "inhalt": [
+   "gefuehl"
+  ],
+  "genauigkeit": "stimmung",
+  "neugier": "",
+  "kapitel": 1,
+  "szene": 7
+ },
+ {
+  "satz": "Somewhere in the company's finance office, a payment that should go out, doesn't.",
+  "zeigt": "Im Bild erscheint Polaroid anpinnen mit Inhalt \"PAYMENT: NOT SENT.\"",
+  "animation": "Polaroid anpinnen",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 1,
+  "szene": 8
+ },
+ {
+  "satz": "For years, First Brands had collected money from Walmart,",
+  "zeigt": "Im Bild erscheint Rekonstruktion im Polaroid mit Inhalt {\"clip\": \"dio/dock\", \"caption\": \"PARTS WAREHOUSE · RECONSTRUCTION\", \"stamp\": \"\", \"dur\": \"scene\", \"post\": {\"blur\": 0}}",
+  "animation": "Rekonstruktion im Polaroid",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 1,
+  "szene": 9
+ },
+ {
+  "satz": "AutoZone and other big retailers,",
+  "zeigt": "2,5D-Bild mit Tiefe: a ledger on a desk with columns of payments flowing out",
+  "animation": "Foto erwacht",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 1,
+  "szene": 9
+ },
+ {
+  "satz": "and passed it on to the funds that had bought its invoices.",
+  "zeigt": "2,5D-Bild mit Tiefe: a ledger on a desk with columns of payments flowing out",
+  "animation": "Lampe schwenkt",
+  "inhalt": [
+   "gefuehl"
+  ],
+  "genauigkeit": "stimmung",
+  "neugier": "",
+  "kapitel": 1,
+  "szene": 9
+ },
+ {
+  "satz": "That day, according to the investment bank Jefferies, the money stopped arriving.",
+  "zeigt": "Im Bild erscheint Polaroid anpinnen mit Inhalt \"PER JEFFERIES, OCT 7, 2025\"",
+  "animation": "Polaroid anpinnen",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "frage:why",
+  "kapitel": 1,
+  "szene": 10
+ },
+ {
+  "satz": "One of its funds was owed about 715 million dollars.",
+  "zeigt": "Im Bild erscheint Große Zahl (`motion` counter) mit Inhalt {\"comp\": \"counter\", \"props\": {\"label\": \"POINT BONITA FUND · EXPOSURE\", \"value\": 715, \"prefix\": \"$\", \"suffix\": \" M\", \"cap",
+  "animation": "Große Zahl (`motion` counter)",
+  "inhalt": [
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "frage:man",
+  "kapitel": 1,
+  "szene": 11
+ },
+ {
+  "satz": "Within 2 weeks, the whole company was in bankruptcy court.",
+  "zeigt": "Im Bild erscheint Polaroid anpinnen mit Inhalt \"13 DAYS LATER: BANKRUPT.\"",
+  "animation": "Polaroid anpinnen",
+  "inhalt": [
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 1,
+  "szene": 11
+ },
+ {
+  "satz": "",
+  "sek": 4.4,
+  "zeigt": "Akte rutscht über den Tisch, Deckblatt zeigt THE COLLECTOR",
+  "animation": "Akte wird zugeschoben",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 2
+ },
+ {
+  "satz": "To understand how, you have to go back to one man.",
+  "zeigt": "2,5D-Bild mit Tiefe: a single blank polaroid pinned to the centre of a cork board",
+  "animation": "Lampe schwenkt",
+  "inhalt": [
+   "gefuehl"
+  ],
+  "genauigkeit": "stimmung",
+  "neugier": "",
+  "kapitel": 2,
+  "szene": 12
+ },
+ {
+  "satz": "Patrick James.",
+  "zeigt": "Im Bild erscheint Lampe schwenkt mit Inhalt \"PATRICK JAMES.\"",
+  "animation": "Lampe schwenkt",
+  "inhalt": [
+   "gefuehl"
+  ],
+  "genauigkeit": "stimmung",
+  "neugier": "",
+  "kapitel": 2,
+  "szene": 12
+ },
+ {
+  "satz": "He was born in Kuala Lumpur, Malaysia, in 1964,",
+  "zeigt": "Im Bild erscheint Karte mit Fäden (`motion` map) mit Inhalt {\"comp\": \"map\", \"props\": {\"label\": \"PATRICK JAMES\", \"title\": \"KUALA LUMPUR → OHIO\", \"view\": \"world\", \"pins\": [{\"lonlat\":",
+  "animation": "Karte mit Fäden (`motion` map)",
+  "inhalt": [
+   "zeit",
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 2,
+  "szene": 13
+ },
+ {
+  "satz": "and came to Ohio to study at the College of Wooster.",
+  "zeigt": "2,5D-Bild mit Tiefe: a red-brick college campus in small-town Ohio in autumn",
+  "animation": "Foto erwacht",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "antwort:man",
+  "kapitel": 2,
+  "szene": 13
+ },
+ {
+  "satz": "Fun fact: at college, he managed the campus bar,",
+  "zeigt": "Im Bild erscheint Polaroid anpinnen mit Inhalt \"FUN FACT: HE RAN THE CAMPUS BAR.\"",
+  "animation": "Polaroid anpinnen",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 2,
+  "szene": 14
+ },
+ {
+  "satz": "and joined a student club that invested in stocks.",
+  "zeigt": "Im Bild erscheint Polaroid anpinnen mit Inhalt \"STUDENT STOCK CLUB.\"",
+  "animation": "Polaroid anpinnen",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 2,
+  "szene": 14
+ },
+ {
+  "satz": "Before First Brands, he ran smaller industrial companies in Ohio.",
+  "zeigt": "2,5D-Bild mit Tiefe: an old shuttered industrial plant in Ohio",
+  "animation": "Wand wächst",
+  "inhalt": [
+   "gefuehl"
+  ],
+  "genauigkeit": "stimmung",
+  "neugier": "",
+  "kapitel": 2,
+  "szene": 15
+ },
+ {
+  "satz": "Some ended in lawsuits with lenders and suppliers, several of which were settled.",
+  "zeigt": "Im Bild erscheint Polaroid anpinnen mit Inhalt \"LAWSUITS.\"",
+  "animation": "Polaroid anpinnen",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 2,
+  "szene": 15
+ },
+ {
+  "satz": "In 2013, he founded a new holding company, Crowne Group.",
+  "zeigt": "Im Bild erscheint Ort und Datum tippen mit Inhalt [\"2013\", \"CROWNE GROUP\"]",
+  "animation": "Ort und Datum tippen",
+  "inhalt": [
+   "zeit",
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 2,
+  "szene": 16
+ },
+ {
+  "satz": "Its strategy was simple.",
+  "zeigt": "2,5D-Bild mit Tiefe: a cork board with many blank company cards pinned in a growing grid",
+  "animation": "Foto erwacht",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 2,
+  "szene": 16
+ },
+ {
+  "satz": "Buy car-part makers.",
+  "zeigt": "2,5D-Bild mit Tiefe: a cork board with many blank company cards pinned in a growing grid",
+  "animation": "Lampe schwenkt",
+  "inhalt": [
+   "gefuehl"
+  ],
+  "genauigkeit": "stimmung",
+  "neugier": "",
+  "kapitel": 2,
+  "szene": 16
+ },
+ {
+  "satz": "Lots of them.",
+  "zeigt": "Im Bild erscheint Polaroid anpinnen mit Inhalt \"BUY. BUY. BUY.\"",
+  "animation": "Polaroid anpinnen",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 2,
+  "szene": 16
+ },
+ {
+  "satz": "In 2014, it bought Trico, a maker of windshield wipers,",
+  "zeigt": "Im Bild erscheint Ort und Datum tippen mit Inhalt [\"2014\", \"TRICO · WIPERS\"]",
+  "animation": "Ort und Datum tippen",
+  "inhalt": [
+   "zeit",
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 2,
+  "szene": 17
+ },
+ {
+  "satz": "with financing arranged by Jefferies.",
+  "zeigt": "Im Bild erscheint Polaroid anpinnen mit Inhalt \"FINANCING: JEFFERIES.\"",
+  "animation": "Polaroid anpinnen",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 2,
+  "szene": 17
+ },
+ {
+  "satz": "And as early as 2015,",
+  "zeigt": "Im Bild erscheint Ort und Datum tippen mit Inhalt [\"2015\", \"GREENSILL CAPITAL\"]",
+  "animation": "Ort und Datum tippen",
+  "inhalt": [
+   "zeit",
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 2,
+  "szene": 18
+ },
+ {
+  "satz": "a lender called Greensill Capital was already advancing money against its invoices.",
+  "zeigt": "2,5D-Bild mit Tiefe: a folder of invoices with a paper clip and a red stamp-shaped empty square on a desk",
+  "animation": "Polaroid anpinnen",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 2,
+  "szene": 18
+ },
+ {
+  "satz": "Greensill itself collapsed in 2021.",
+  "zeigt": "Im Bild erscheint Polaroid anpinnen mit Inhalt \"GREENSILL: COLLAPSED 2021.\"",
+  "animation": "Polaroid anpinnen",
+  "inhalt": [
+   "zeit",
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 2,
+  "szene": 18
+ },
+ {
+  "satz": "In 2019 came the big one.",
+  "zeigt": "Im Bild erscheint Ort und Datum tippen mit Inhalt [\"2019\", \"FRAM + AUTOLITE\"]",
+  "animation": "Ort und Datum tippen",
+  "inhalt": [
+   "zeit",
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 2,
+  "szene": 19
+ },
+ {
+  "satz": "The company bought FRAM, the orange oil filters, and Autolite spark plugs.",
+  "zeigt": "2,5D-Bild mit Tiefe: a spark plug factory line with polished metal parts",
+  "animation": "Foto erwacht",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 2,
+  "szene": 19
+ },
+ {
+  "satz": "A court examiner later put the price at 306 million dollars.",
+  "zeigt": "Im Bild erscheint Zahl auf Papier mit Inhalt [\"$\", 306, \"M\", \"FRAM DEAL (COURT EXAMINER)\"]",
+  "animation": "Zahl auf Papier",
+  "inhalt": [
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 2,
+  "szene": 19
+ },
+ {
+  "satz": "On August 18, 2020, it renamed itself First Brands Group,",
+  "zeigt": "Im Bild erscheint Ort und Datum tippen mit Inhalt [\"AUGUST 18, 2020\", \"FIRST BRANDS GROUP\"]",
+  "animation": "Ort und Datum tippen",
+  "inhalt": [
+   "zeit",
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 2,
+  "szene": 20
+ },
+ {
+  "satz": "and bought Raybestos brakes and the filter maker Champion Laboratories.",
+  "zeigt": "Im Bild erscheint Roter Faden mit Inhalt [[\"RAYBESTOS\", \"Raybestos\"], [\"CHAMPION LABS\", \"Champion Laboratories\"]]",
+  "animation": "Roter Faden",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 2,
+  "szene": 20
+ },
+ {
+  "satz": "Then came tow hitches from Horizon Global,",
+  "zeigt": "2,5D-Bild mit Tiefe: chrome tow hitches and trailer balls lined up on a workbench",
+  "animation": "Wand wächst",
+  "inhalt": [
+   "gefuehl"
+  ],
+  "genauigkeit": "stimmung",
+  "neugier": "",
+  "kapitel": 2,
+  "szene": 21
+ },
+ {
+  "satz": "bought for 175 cents a share.",
+  "zeigt": "Im Bild erscheint Zahl auf Papier mit Inhalt [\"$\", 1.75, \"\", \"PER SHARE · HORIZON GLOBAL (2023)\"]",
+  "animation": "Zahl auf Papier",
+  "inhalt": [
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 2,
+  "szene": 21
+ },
+ {
+  "satz": "By 2024,",
+  "zeigt": "Im Bild erscheint Große Zahl (`motion` counter) mit Inhalt {\"comp\": \"counter\", \"props\": {\"label\": \"FIRST BRANDS · 2024\", \"value\": 5, \"prefix\": \"$\", \"suffix\": \" BN+\", \"caption\": \"Y",
+  "animation": "Große Zahl (`motion` counter)",
+  "inhalt": [
+   "zeit",
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 2,
+  "szene": 22
+ },
+ {
+  "satz": "First Brands claimed more than 5 billion dollars in yearly sales,",
+  "zeigt": "2,5D-Bild mit Tiefe: a crowd of factory workers in safety vests at shift change",
+  "animation": "Foto erwacht",
+  "inhalt": [
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 2,
+  "szene": 22
+ },
+ {
+  "satz": "and around 26,000 employees worldwide.",
+  "zeigt": "2,5D-Bild mit Tiefe: a crowd of factory workers in safety vests at shift change",
+  "animation": "Lampe schwenkt",
+  "inhalt": [
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "antwort:why",
+  "kapitel": 2,
+  "szene": 22
+ },
+ {
+  "satz": "It was one of the biggest players in the auto-parts aisle.",
+  "zeigt": "2,5D-Bild mit Tiefe: an auto parts store aisle at night",
+  "animation": "Lampe schwenkt",
+  "inhalt": [
+   "gefuehl"
+  ],
+  "genauigkeit": "stimmung",
+  "neugier": "frage:pay",
+  "kapitel": 2,
+  "szene": 23
+ },
+ {
+  "satz": "And almost nobody outside the industry had heard its name.",
+  "zeigt": "Im Bild erscheint Lampe schwenkt mit Inhalt \"NOBODY KNEW THE NAME.\"",
+  "animation": "Lampe schwenkt",
+  "inhalt": [
+   "gefuehl"
+  ],
+  "genauigkeit": "stimmung",
+  "neugier": "",
+  "kapitel": 2,
+  "szene": 23
+ },
+ {
+  "satz": "Which raises the question.",
+  "zeigt": "2,5D-Bild mit Tiefe: a pile of unpaid purchase agreements on a desk under a lamp",
+  "animation": "Lampe schwenkt",
+  "inhalt": [
+   "gefuehl"
+  ],
+  "genauigkeit": "stimmung",
+  "neugier": "",
+  "kapitel": 2,
+  "szene": 23
+ },
+ {
+  "satz": "How do you pay for all of that?",
+  "zeigt": "Im Bild erscheint Lampe schwenkt mit Inhalt \"HOW DO YOU PAY FOR IT?\"",
+  "animation": "Lampe schwenkt",
+  "inhalt": [
+   "gefuehl"
+  ],
+  "genauigkeit": "stimmung",
+  "neugier": "",
+  "kapitel": 2,
+  "szene": 23
+ },
+ {
+  "satz": "",
+  "sek": 4.4,
+  "zeigt": "Akte rutscht über den Tisch, Deckblatt zeigt THE INVOICE",
+  "animation": "Akte wird zugeschoben",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 3
+ },
+ {
+  "satz": "The answer starts with something boring.",
+  "zeigt": "2,5D-Bild mit Tiefe: a single printed invoice lying on a dark desk",
+  "animation": "Wand wächst",
+  "inhalt": [
+   "gefuehl"
+  ],
+  "genauigkeit": "stimmung",
+  "neugier": "",
+  "kapitel": 3,
+  "szene": 24
+ },
+ {
+  "satz": "An invoice.",
+  "zeigt": "Im Bild erscheint Polaroid anpinnen mit Inhalt \"AN INVOICE.\"",
+  "animation": "Polaroid anpinnen",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 3,
+  "szene": 24
+ },
+ {
+  "satz": "When First Brands ships filters to a retailer,",
+  "zeigt": "2,5D-Bild mit Tiefe: boxes of oil filters being unloaded from a truck at a big retail distribution centre",
+  "animation": "Foto erwacht",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 3,
+  "szene": 25
+ },
+ {
+  "satz": "the retailer might not pay for months.",
+  "zeigt": "Im Bild erscheint Abreißkalender mit Inhalt {\"pages\": [\"DAY 1\", \"DAY 90\", \"DAY 180\"], \"last\": \"STILL UNPAID\"}",
+  "animation": "Abreißkalender",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 3,
+  "szene": 25
+ },
+ {
+  "satz": "So companies sell those unpaid invoices to a finance firm for cash today.",
+  "zeigt": "Im Bild erscheint Ablauf mit Fortschrittsbalken (`motion` flow) mit Inhalt {\"comp\": \"flow\", \"props\": {\"label\": \"FACTORING · HOW IT WORKS\", \"steps\": [\"Invoice\", \"Sold\", \"Cash today\"], \"packet\": \"d",
+  "animation": "Ablauf mit Fortschrittsbalken (`motion` flow)",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 3,
+  "szene": 26
+ },
+ {
+  "satz": "It's called factoring, and it's perfectly legal.",
+  "zeigt": "Im Bild erscheint Polaroid anpinnen mit Inhalt \"PERFECTLY LEGAL.\"",
+  "animation": "Polaroid anpinnen",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "antwort:pay",
+  "kapitel": 3,
+  "szene": 26
+ },
+ {
+  "satz": "And it looked safe.",
+  "zeigt": "2,5D-Bild mit Tiefe: a row of five blank store cards pinned on a cork board with green check marks",
+  "animation": "Lampe schwenkt",
+  "inhalt": [
+   "gefuehl"
+  ],
+  "genauigkeit": "stimmung",
+  "neugier": "",
+  "kapitel": 3,
+  "szene": 27
+ },
+ {
+  "satz": "Jefferies said its fund's First Brands invoices were almost entirely owed by Walmart,",
+  "zeigt": "Im Bild erscheint Raster (`motion` grid) mit Inhalt {\"comp\": \"grid\", \"props\": {\"label\": \"WHO OWED THE MONEY\", \"icon\": \"store\", \"value\": 5, \"suffix\": \"\", \"caption\": \"BLUE-CH",
+  "animation": "Raster (`motion` grid)",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 3,
+  "szene": 27
+ },
+ {
+  "satz": "AutoZone, NAPA, O'Reilly and Advance Auto Parts.",
+  "zeigt": "2,5D-Bild mit Tiefe: a glass of whisky on a banker's desk overlooking a city at night",
+  "animation": "Polaroid anpinnen",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 3,
+  "szene": 27
+ },
+ {
+  "satz": "Blue-chip customers.",
+  "zeigt": "2,5D-Bild mit Tiefe: a glass of whisky on a banker's desk overlooking a city at night",
+  "animation": "Foto erwacht",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 3,
+  "szene": 27
+ },
+ {
+  "satz": "What could go wrong?",
+  "zeigt": "Im Bild erscheint Polaroid anpinnen mit Inhalt \"WHAT COULD GO WRONG?\"",
+  "animation": "Polaroid anpinnen",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 3,
+  "szene": 27
+ },
+ {
+  "satz": "Here's what prosecutors say went wrong.",
+  "zeigt": "2,5D-Bild mit Tiefe: a single invoice under a magnifying glass",
+  "animation": "Wand wächst",
+  "inhalt": [
+   "gefuehl"
+  ],
+  "genauigkeit": "stimmung",
+  "neugier": "",
+  "kapitel": 3,
+  "szene": 28
+ },
+ {
+  "satz": "Take one real invoice, worth eight thousand,",
+  "zeigt": "Im Bild erscheint Zahl auf Papier mit Inhalt [\"$\", 8976.24, \"\", \"ONE REAL INVOICE (PROSECUTORS)\"]",
+  "animation": "Zahl auf Papier",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 3,
+  "szene": 28
+ },
+ {
+  "satz": "nine hundred and seventy-six dollars and twenty-four cents.",
+  "zeigt": "2,5D-Bild mit Tiefe: a single invoice under a magnifying glass",
+  "animation": "Foto erwacht",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 3,
+  "szene": 28
+ },
+ {
+  "satz": "According to the government,",
+  "zeigt": "2,5D-Bild mit Tiefe: a typewriter with an invoice sheet in it",
+  "animation": "Lampe schwenkt",
+  "inhalt": [
+   "gefuehl"
+  ],
+  "genauigkeit": "stimmung",
+  "neugier": "",
+  "kapitel": 3,
+  "szene": 29
+ },
+ {
+  "satz": "it was sold to one lender as seventeen thousand,",
+  "zeigt": "Im Bild erscheint Zahl auf Papier mit Inhalt [\"$\", 17826.26, \"\", \"SOLD TO LENDER 1 AS\"]",
+  "animation": "Zahl auf Papier",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 3,
+  "szene": 29
+ },
+ {
+  "satz": "eight hundred and twenty-six dollars.",
+  "zeigt": "2,5D-Bild mit Tiefe: a typewriter with an invoice sheet in it",
+  "animation": "Polaroid anpinnen",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 3,
+  "szene": 29
+ },
+ {
+  "satz": "3 days later, the same invoice was sold to a second lender.",
+  "zeigt": "Im Bild erscheint Akte dreht sich um (`motion` flip) mit Inhalt {\"comp\": \"flip\", \"props\": {\"teaser\": \"Three days later ...\", \"front\": {\"title\": \"$8,976.24\", \"icon\": \"doc\"}, \"back\": {\"t",
+  "animation": "Akte dreht sich um (`motion` flip)",
+  "inhalt": [
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 3,
+  "szene": 30
+ },
+ {
+  "satz": "This time as 463,734 dollars.",
+  "zeigt": "2,5D-Bild mit Tiefe: two identical invoices side by side on a desk",
+  "animation": "Foto erwacht",
+  "inhalt": [
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "antwort:invoice",
+  "kapitel": 3,
+  "szene": 30
+ },
+ {
+  "satz": "One invoice.",
+  "zeigt": "2,5D-Bild mit Tiefe: three copies of the same invoice pinned to a cork board",
+  "animation": "Wand wächst",
+  "inhalt": [
+   "gefuehl"
+  ],
+  "genauigkeit": "stimmung",
+  "neugier": "",
+  "kapitel": 3,
+  "szene": 31
+ },
+ {
+  "satz": "Three prices.",
+  "zeigt": "Im Bild erscheint Stempel mit Inhalt \"SOLD TWICE\"",
+  "animation": "Stempel",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 3,
+  "szene": 31
+ },
+ {
+  "satz": "Investors in Jefferies' fund say they were told the fund controlled the cash.",
+  "zeigt": "2,5D-Bild mit Tiefe: a mail room sorting incoming cheques into one locked box",
+  "animation": "Foto erwacht",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 3,
+  "szene": 32
+ },
+ {
+  "satz": "Instead, they allege, First Brands kept collecting it itself,",
+  "zeigt": "Im Bild erscheint Ablauf mit Fortschrittsbalken (`motion` flow) mit Inhalt {\"comp\": \"flow\", \"props\": {\"label\": \"WHO HELD THE CASH? (ALLEGED)\", \"steps\": [\"Retailer pays\", \"First Brands collects\", ",
+  "animation": "Ablauf mit Fortschrittsbalken (`motion` flow)",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 3,
+  "szene": 32
+ },
+ {
+  "satz": "which made it much harder to spot an invoice sold twice.",
+  "zeigt": "2,5D-Bild mit Tiefe: a locked metal cash box with a key on a dark desk",
+  "animation": "Lampe schwenkt",
+  "inhalt": [
+   "gefuehl"
+  ],
+  "genauigkeit": "stimmung",
+  "neugier": "",
+  "kapitel": 3,
+  "szene": 32
+ },
+ {
+  "satz": "By the time the company collapsed,",
+  "zeigt": "2,5D-Bild mit Tiefe: a mountain of invoices spilling off a desk onto the floor of a dark office",
+  "animation": "Polaroid anpinnen",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 3,
+  "szene": 33
+ },
+ {
+  "satz": "prosecutors say lenders held 2.7 billion dollars in fake receivables.",
+  "zeigt": "Im Bild erscheint Zahl auf Papier mit Inhalt [\"$\", 2.7, \"B\", \"FAKE RECEIVABLES (PROSECUTORS)\"]",
+  "animation": "Zahl auf Papier",
+  "inhalt": [
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 3,
+  "szene": 33
+ },
+ {
+  "satz": "There was a second channel.",
+  "zeigt": "2,5D-Bild mit Tiefe: a cargo truck with parts crates leaving a supplier factory at dawn",
+  "animation": "Foto erwacht",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 3,
+  "szene": 34
+ },
+ {
+  "satz": "Supply-chain finance.",
+  "zeigt": "Im Bild erscheint Ort und Datum tippen mit Inhalt [\"CHANNEL 2\", \"SUPPLY-CHAIN FINANCE\"]",
+  "animation": "Ort und Datum tippen",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 3,
+  "szene": 34
+ },
+ {
+  "satz": "Banks paid First Brands' suppliers early,",
+  "zeigt": "2,5D-Bild mit Tiefe: a bank wire transfer slip being stamped on a counter",
+  "animation": "Wand wächst",
+  "inhalt": [
+   "gefuehl"
+  ],
+  "genauigkeit": "stimmung",
+  "neugier": "",
+  "kapitel": 3,
+  "szene": 34
+ },
+ {
+  "satz": "and First Brands promised to repay them later.",
+  "zeigt": "2,5D-Bild mit Tiefe: a bank wire transfer slip being stamped on a counter",
+  "animation": "Foto erwacht",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 3,
+  "szene": 34
+ },
+ {
+  "satz": "Prosecutors say some of that money made what employees called round trips,",
+  "zeigt": "Im Bild erscheint Polaroid anpinnen mit Inhalt \"“ROUND TRIPS.”\"",
+  "animation": "Polaroid anpinnen",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 3,
+  "szene": 35
+ },
+ {
+  "satz": "back to First Brands to cover rent, leases and interest.",
+  "zeigt": "2,5D-Bild mit Tiefe: an anxious executive's hand gripping a phone in a dark office at night",
+  "animation": "Lampe schwenkt",
+  "inhalt": [
+   "gefuehl"
+  ],
+  "genauigkeit": "stimmung",
+  "neugier": "",
+  "kapitel": 3,
+  "szene": 35
+ },
+ {
+  "satz": "In 2021, one executive allegedly warned it was getting out of control.",
+  "zeigt": "Im Bild erscheint Beweis-Ausdruck mit Inhalt [\"“Getting out\", \"of control.”\", \"EXECUTIVE, 2021 (PER PROSECUTORS)\"]",
+  "animation": "Beweis-Ausdruck",
+  "inhalt": [
+   "zeit",
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 3,
+  "szene": 35
+ },
+ {
+  "satz": "And in July 2025,",
+  "zeigt": "Im Bild erscheint Ort und Datum tippen mit Inhalt [\"JULY 2025\", \"“NO OFF-BALANCE-SHEET FINANCING”\"]",
+  "animation": "Ort und Datum tippen",
+  "inhalt": [
+   "zeit",
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "frage:inventory",
+  "kapitel": 3,
+  "szene": 36
+ },
+ {
+  "satz": "prosecutors say a senior executive told a lender there was no off-balance-sheet financing,",
+  "zeigt": "2,5D-Bild mit Tiefe: a conference call speaker on a dark boardroom table",
+  "animation": "Polaroid anpinnen",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 3,
+  "szene": 36
+ },
+ {
+  "satz": "while about 2 billion dollars of it existed.",
+  "zeigt": "Im Bild erscheint Zahl auf Papier mit Inhalt [\"~$\", 2, \"B\", \"EXISTED (PROSECUTORS)\"]",
+  "animation": "Zahl auf Papier",
+  "inhalt": [
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 3,
+  "szene": 36
+ },
+ {
+  "satz": "",
+  "sek": 4.4,
+  "zeigt": "Akte rutscht über den Tisch, Deckblatt zeigt THE SHADOW COMPANIES",
+  "animation": "Akte wird zugeschoben",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 4
+ },
+ {
+  "satz": "But invoices were only half the story.",
+  "zeigt": "2,5D-Bild mit Tiefe: a vast dim warehouse full of pallets of boxed car parts",
+  "animation": "Schattenriss",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 4,
+  "szene": 37
+ },
+ {
+  "satz": "The other half was inventory.",
+  "zeigt": "Im Bild erscheint Schattenriss mit Inhalt \"INVENTORY.\"",
+  "animation": "Schattenriss",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 4,
+  "szene": 37
+ },
+ {
+  "satz": "According to prosecutors,",
+  "zeigt": "2,5D-Bild mit Tiefe: a row of empty office suites with blank nameplates on the doors in a dark corridor",
+  "animation": "Wand wächst",
+  "inhalt": [
+   "gefuehl"
+  ],
+  "genauigkeit": "stimmung",
+  "neugier": "",
+  "kapitel": 4,
+  "szene": 38
+ },
+ {
+  "satz": "entities wholly owned by Patrick James bought First Brands inventory using",
+  "zeigt": "Im Bild erscheint Schwärzung mit Inhalt {\"top\": \"WHO OWNED THE BUYERS?  ·  U.S. ATTORNEY SDNY, JAN 2026\", \"name\": \"PATRICK JAMES\", \"bottom\": \"ENTITIES WHOLLY OW",
+  "animation": "Schwärzung",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 4,
+  "szene": 38
+ },
+ {
+  "satz": "loans from specialist lenders.",
+  "zeigt": "2,5D-Bild mit Tiefe: a company registration certificate with the name blacked out on a desk",
+  "animation": "Foto erwacht",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 4,
+  "szene": 38
+ },
+ {
+  "satz": "But the goods stayed with First Brands.",
+  "zeigt": "Im Bild erscheint Vorher/Nachher mit Inhalt {\"left_img\": \"39\", \"right_img\": \"39_b\", \"left\": \"LENDER A\", \"right\": \"LENDER B\", \"left_sub\": \"SAME GOODS\", \"right_sub\": ",
+  "animation": "Vorher/Nachher",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 4,
+  "szene": 39
+ },
+ {
+  "satz": "And prosecutors say they were already pledged to other lenders.",
+  "zeigt": "2,5D-Bild mit Tiefe: a lender's collateral ledger open on a desk listing the same pallet numbers twice",
+  "animation": "Lampe schwenkt",
+  "inhalt": [
+   "gefuehl"
+  ],
+  "genauigkeit": "stimmung",
+  "neugier": "antwort:inventory",
+  "kapitel": 4,
+  "szene": 39
+ },
+ {
+  "satz": "The FBI put it this way.",
+  "zeigt": "Im Bild erscheint Textmarker mit Inhalt {\"title\": \"FBI NEW YORK  —  JAN 29, 2026\", \"lines\": [\"James C. Barnacle Jr., FBI:\", \"\", \"\\\"These executives allegedly\", ",
+  "animation": "Textmarker",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 4,
+  "szene": 40
+ },
+ {
+  "satz": "The executives allegedly inflated invoices, and double and triple pledged collateral.",
+  "zeigt": "2,5D-Bild mit Tiefe: a printed press statement on a desk with one line highlighted in yellow",
+  "animation": "Polaroid anpinnen",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 4,
+  "szene": 40
+ },
+ {
+  "satz": "The IRS investigators went further.",
+  "zeigt": "2,5D-Bild mit Tiefe: a circle of dominoes on a dark desk about to fall",
+  "animation": "Foto erwacht",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 4,
+  "szene": 41
+ },
+ {
+  "satz": "They called it a Ponzi scheme, where new loans paid back old lenders.",
+  "zeigt": "Im Bild erscheint Stempel mit Inhalt \"“PONZI”\"",
+  "animation": "Stempel",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 4,
+  "szene": 41
+ },
+ {
+  "satz": "Inside the company, prosecutors say, staff kept what were called bridge files,",
+  "zeigt": "Im Bild erscheint Beweis-Ausdruck mit Inhalt {\"files\": [\"BRIDGE_FILE_01\", \"BRIDGE_FILE_02\", \"TARGETS\"], \"open\": 0, \"title\": \"“BRIDGE FILES” · PER INDICTMENT\", \"lines",
+  "animation": "Beweis-Ausdruck",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 4,
+  "szene": 42
+ },
+ {
+  "satz": "spreadsheets that turned the real numbers into the numbers Patrick James wanted.",
+  "zeigt": "2,5D-Bild mit Tiefe: a laptop spreadsheet on a dark desk",
+  "animation": "Wand wächst",
+  "inhalt": [
+   "gefuehl"
+  ],
+  "genauigkeit": "stimmung",
+  "neugier": "",
+  "kapitel": 4,
+  "szene": 42
+ },
+ {
+  "satz": "The company's own CFO, Stephen Graham, later admitted his part in court.",
+  "zeigt": "Im Bild erscheint Polaroid anpinnen mit Inhalt \"EX-CFO STEPHEN GRAHAM: GUILTY PLEA.\"",
+  "animation": "Polaroid anpinnen",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "frage:collapse",
+  "kapitel": 4,
+  "szene": 43
+ },
+ {
+  "satz": "He pleaded guilty and said,",
+  "zeigt": "2,5D-Bild mit Tiefe: a court transcript page on a desk with one passage highlighted",
+  "animation": "Foto erwacht",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 4,
+  "szene": 43
+ },
+ {
+  "satz": "I knew that the financial statements issued to First Brands' lenders",
+  "zeigt": "2,5D-Bild mit Tiefe: a court transcript page on a desk with one passage highlighted",
+  "animation": "Lampe schwenkt",
+  "inhalt": [
+   "gefuehl"
+  ],
+  "genauigkeit": "stimmung",
+  "neugier": "",
+  "kapitel": 4,
+  "szene": 43
+ },
+ {
+  "satz": "contained false and misleading information.",
+  "zeigt": "Im Bild erscheint Beweis-Ausdruck mit Inhalt [\"“...contained false and\", \"misleading information.”\", \"STEPHEN GRAHAM · MARCH 2026\"]",
+  "animation": "Beweis-Ausdruck",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 4,
+  "szene": 43
+ },
+ {
+  "satz": "So where did the money go?",
+  "zeigt": "2,5D-Bild mit Tiefe: a hand drawing red lines between bank statements pinned on a cork board",
+  "animation": "Polaroid anpinnen",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 4,
+  "szene": 44
+ },
+ {
+  "satz": "According to a court-appointed examiner,",
+  "zeigt": "2,5D-Bild mit Tiefe: a stack of bank statements with transfers highlighted in yellow",
+  "animation": "Foto erwacht",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 4,
+  "szene": 44
+ },
+ {
+  "satz": "it traced about 720 million dollars in 36",
+  "zeigt": "Im Bild erscheint Raster (`motion` grid) mit Inhalt {\"comp\": \"grid\", \"props\": {\"label\": \"TRANSFERS TO JAMES OR HIS ENTITIES\", \"icon\": \"money\", \"value\": 720, \"prefix\": \"$\", ",
+  "animation": "Raster (`motion` grid)",
+  "inhalt": [
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 4,
+  "szene": 44
+ },
+ {
+  "satz": "transfers to Patrick James or his entities between 2021 and 2025.",
+  "zeigt": "2,5D-Bild mit Tiefe: a stack of bank statements with transfers highlighted in yellow",
+  "animation": "Wand wächst",
+  "inhalt": [
+   "zeit",
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "antwort:paid",
+  "kapitel": 4,
+  "szene": 44
+ },
+ {
+  "satz": "The examiner described the web of companies James built as a",
+  "zeigt": "2,5D-Bild mit Tiefe: an examiner's report bound in blue with a paper clip on a desk",
+  "animation": "Foto erwacht",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 4,
+  "szene": 45
+ },
+ {
+  "satz": "liquidity generating and value extracting enterprise.",
+  "zeigt": "Im Bild erscheint Beweis-Ausdruck mit Inhalt [\"“A liquidity generating and\", \"value extracting enterprise.”\", \"COURT EXAMINER · APRIL 2026\"]",
+  "animation": "Beweis-Ausdruck",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 4,
+  "szene": 45
+ },
+ {
+  "satz": "Fun fact: the examiner's work stopped for a time when its",
+  "zeigt": "Im Bild erscheint Polaroid anpinnen mit Inhalt \"FUN FACT: THE EXAMINER RAN OUT OF BUDGET.\"",
+  "animation": "Polaroid anpinnen",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 4,
+  "szene": 45
+ },
+ {
+  "satz": "own budget ran out.",
+  "zeigt": "2,5D-Bild mit Tiefe: an empty office at night with banker boxes and the lights switched off",
+  "animation": "Lampe schwenkt",
+  "inhalt": [
+   "gefuehl"
+  ],
+  "genauigkeit": "stimmung",
+  "neugier": "",
+  "kapitel": 4,
+  "szene": 45
+ },
+ {
+  "satz": "The company's lawsuit against him lists 17 exotic cars,",
+  "zeigt": "Im Bild erscheint Roter Faden mit Inhalt [[\"17 EXOTIC CARS.\", \"seventeen exotic cars\"], [\"$500K PRIVATE CHEF.\", \"private chef\"], [\"$3M TOWNHOUSE RENT.\", \"in rent",
+  "animation": "Roter Faden",
+  "inhalt": [
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 4,
+  "szene": 46
+ },
+ {
+  "satz": "a 500,000 dollar private chef,",
+  "zeigt": "2,5D-Bild mit Tiefe: a Manhattan townhouse facade at night with warm windows",
+  "animation": "Polaroid anpinnen",
+  "inhalt": [
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 4,
+  "szene": 46
+ },
+ {
+  "satz": "and 3 million dollars in rent for a New York townhouse.",
+  "zeigt": "2,5D-Bild mit Tiefe: a Manhattan townhouse facade at night with warm windows",
+  "animation": "Foto erwacht",
+  "inhalt": [
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 4,
+  "szene": 46
+ },
+ {
+  "satz": "In 2021,",
+  "zeigt": "Im Bild erscheint Polaroid anpinnen mit Inhalt {\"dur\": \"scene\"}",
+  "animation": "Polaroid anpinnen",
+  "inhalt": [
+   "zeit",
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 4,
+  "szene": 47
+ },
+ {
+  "satz": "he had bought a home in the Hamptons for eighteen point",
+  "zeigt": "Im Bild erscheint Ort und Datum tippen mit Inhalt [\"THE HAMPTONS · 2021\", \"$18.75 MILLION\"]",
+  "animation": "Ort und Datum tippen",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 4,
+  "szene": 47
+ },
+ {
+  "satz": "seven five million dollars.",
+  "zeigt": "2,5D-Bild mit Tiefe: a large shingled beach house in the Hamptons at dusk behind tall hedges",
+  "animation": "Wand wächst",
+  "inhalt": [
+   "gefuehl"
+  ],
+  "genauigkeit": "stimmung",
+  "neugier": "",
+  "kapitel": 4,
+  "szene": 47
+ },
+ {
+  "satz": "His side calls the lawsuit baseless, and the examiner's report one-sided.",
+  "zeigt": "2,5D-Bild mit Tiefe: a lawyer's briefcase and legal pad on a courthouse bench",
+  "animation": "Foto erwacht",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 4,
+  "szene": 48
+ },
+ {
+  "satz": "None of this has been proven in court.",
+  "zeigt": "Im Bild erscheint Stempel mit Inhalt \"NOT PROVEN\"",
+  "animation": "Stempel",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 4,
+  "szene": 48
+ },
+ {
+  "satz": "",
+  "sek": 4.4,
+  "zeigt": "Akte rutscht über den Tisch, Deckblatt zeigt THE COLLAPSE",
+  "animation": "Akte wird zugeschoben",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 5
+ },
+ {
+  "satz": "Back to September 2025.",
+  "zeigt": "Im Bild erscheint Abreißkalender mit Inhalt {\"pages\": [\"SEPT 15, 2025\", \"SEPT 22, 2025\", \"SEPT 28, 2025\"], \"last\": \"BANKRUPTCY\"}",
+  "animation": "Abreißkalender",
+  "inhalt": [
+   "zeit",
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 5,
+  "szene": 49
+ },
+ {
+  "satz": "Once the cash stopped flowing to lenders, it fell apart in days.",
+  "zeigt": "2,5D-Bild mit Tiefe: a row of dominoes falling on a dark desk",
+  "animation": "Lampe schwenkt",
+  "inhalt": [
+   "gefuehl"
+  ],
+  "genauigkeit": "stimmung",
+  "neugier": "",
+  "kapitel": 5,
+  "szene": 49
+ },
+ {
+  "satz": "Around September 28, First Brands filed for bankruptcy in Houston, Texas.",
+  "zeigt": "Im Bild erscheint Ort und Datum tippen mit Inhalt [\"HOUSTON, TEXAS\", \"CHAPTER 11\"]",
+  "animation": "Ort und Datum tippen",
+  "inhalt": [
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 5,
+  "szene": 50
+ },
+ {
+  "satz": "It had about 5 billion dollars in annual sales,",
+  "zeigt": "2,5D-Bild mit Tiefe: a single folded twelve-million-dollar cheque-like paper on an empty desk",
+  "animation": "Polaroid anpinnen",
+  "inhalt": [
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 5,
+  "szene": 50
+ },
+ {
+  "satz": "and just 12 million dollars in cash.",
+  "zeigt": "Im Bild erscheint Polaroid anpinnen mit Inhalt \"CASH: $12 MILLION.\"",
+  "animation": "Polaroid anpinnen",
+  "inhalt": [
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 5,
+  "szene": 50
+ },
+ {
+  "satz": "Lenders started counting.",
+  "zeigt": "2,5D-Bild mit Tiefe: an empty vault room with open safe-deposit drawers",
+  "animation": "Foto erwacht",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "frage:parts",
+  "kapitel": 5,
+  "szene": 51
+ },
+ {
+  "satz": "The finance firm Raistone told the court that as much as",
+  "zeigt": "2,5D-Bild mit Tiefe: an empty vault room with open safe-deposit drawers",
+  "animation": "Wand wächst",
+  "inhalt": [
+   "gefuehl"
+  ],
+  "genauigkeit": "stimmung",
+  "neugier": "",
+  "kapitel": 5,
+  "szene": 51
+ },
+ {
+  "satz": "2.3 billion dollars had simply vanished.",
+  "zeigt": "Im Bild erscheint Polaroid anpinnen mit Inhalt \"“VANISHED.”\"",
+  "animation": "Polaroid anpinnen",
+  "inhalt": [
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 5,
+  "szene": 51
+ },
+ {
+  "satz": "That was its claim, not a finding.",
+  "zeigt": "Im Bild erscheint Polaroid anpinnen mit Inhalt \"A CLAIM, NOT A FINDING.\"",
+  "animation": "Polaroid anpinnen",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 5,
+  "szene": 51
+ },
+ {
+  "satz": "UBS funds had more than 500 million dollars at stake.",
+  "zeigt": "Im Bild erscheint Diagramm baut sich auf mit Inhalt {\"title\": \"EXPOSED TO FIRST BRANDS\", \"items\": [[\"JEFFERIES FUND\", 715, \"$715M\"], [\"UBS FUNDS\", 500, \"$500M+\"]], \"hl\": 0,",
+  "animation": "Diagramm baut sich auf",
+  "inhalt": [
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 5,
+  "szene": 52
+ },
+ {
+  "satz": "Raistone got about 80 percent of its revenue from First Brands.",
+  "zeigt": "2,5D-Bild mit Tiefe: office workers carrying cardboard boxes out of a glass building",
+  "animation": "Foto erwacht",
+  "inhalt": [
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 5,
+  "szene": 52
+ },
+ {
+  "satz": "It shut down in January 2026.",
+  "zeigt": "Im Bild erscheint Polaroid anpinnen mit Inhalt \"RAISTONE: SHUT DOWN.\"",
+  "animation": "Polaroid anpinnen",
+  "inhalt": [
+   "zeit",
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 5,
+  "szene": 52
+ },
+ {
+  "satz": "On October 13, Patrick James resigned as chief executive.",
+  "zeigt": "Im Bild erscheint Ort und Datum tippen mit Inhalt [\"OCTOBER 13, 2025\", \"CEO RESIGNS\"]",
+  "animation": "Ort und Datum tippen",
+  "inhalt": [
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 5,
+  "szene": 53
+ },
+ {
+  "satz": "Weeks later, the company sued its own founder.",
+  "zeigt": "Im Bild erscheint Polaroid anpinnen mit Inhalt \"COMPANY v. FOUNDER.\"",
+  "animation": "Polaroid anpinnen",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "antwort:collapse",
+  "kapitel": 5,
+  "szene": 53
+ },
+ {
+  "satz": "On January 29, 2026,",
+  "zeigt": "Im Bild erscheint Ort und Datum tippen mit Inhalt [\"JANUARY 29, 2026\", \"INDICTMENT UNSEALED\"]",
+  "animation": "Ort und Datum tippen",
+  "inhalt": [
+   "zeit",
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 5,
+  "szene": 54
+ },
+ {
+  "satz": "prosecutors in Manhattan unsealed an indictment against Patrick James and his brother Edward.",
+  "zeigt": "Im Bild erscheint Karte mit Fäden (`motion` map) mit Inhalt {\"comp\": \"map\", \"props\": {\"label\": \"UNITED STATES v. JAMES\", \"title\": \"OHIO → MANHATTAN\", \"view\": [-78, 41, 1600], \"pins",
+  "animation": "Karte mit Fäden (`motion` map)",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 5,
+  "szene": 54
+ },
+ {
+  "satz": "Both were arrested in Ohio.",
+  "zeigt": "2,5D-Bild mit Tiefe: a federal courthouse in lower Manhattan with columns at dawn",
+  "animation": "Lampe schwenkt",
+  "inhalt": [
+   "gefuehl"
+  ],
+  "genauigkeit": "stimmung",
+  "neugier": "",
+  "kapitel": 5,
+  "szene": 54
+ },
+ {
+  "satz": "U.S.",
+  "zeigt": "2,5D-Bild mit Tiefe: a podium with microphones in an empty press room",
+  "animation": "Polaroid anpinnen",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 5,
+  "szene": 55
+ },
+ {
+  "satz": "Attorney Jay Clayton said the brothers obtained billions for First Brands,",
+  "zeigt": "Im Bild erscheint Beweis-Ausdruck mit Inhalt [\"“Billions for First Brands —\", \"and millions for themselves.”\", \"U.S. ATTORNEY JAY CLAYTON\"]",
+  "animation": "Beweis-Ausdruck",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 5,
+  "szene": 55
+ },
+ {
+  "satz": "and millions for themselves.",
+  "zeigt": "2,5D-Bild mit Tiefe: a podium with microphones in an empty press room",
+  "animation": "Foto erwacht",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 5,
+  "szene": 55
+ },
+ {
+  "satz": "Patrick James faces 9 counts, including running a continuing financial crimes enterprise.",
+  "zeigt": "Im Bild erscheint Zahl auf Papier mit Inhalt [\"\", 9, \" COUNTS\", \"PATRICK JAMES · INDICTMENT\"]",
+  "animation": "Zahl auf Papier",
+  "inhalt": [
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 5,
+  "szene": 56
+ },
+ {
+  "satz": "That one alone carries up to life in prison.",
+  "zeigt": "Im Bild erscheint Stempel mit Inhalt \"UP TO LIFE\"",
+  "animation": "Stempel",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 5,
+  "szene": 56
+ },
+ {
+  "satz": "One former executive, senior vice president of finance Peter Brumbergs,",
+  "zeigt": "Im Bild erscheint Aktenstapel (`motion` stack) mit Inhalt {\"comp\": \"stack\", \"props\": {\"label\": \"GUILTY PLEAS\", \"cards\": [[\"JAN 26, 2026\", \"Peter Brumbergs · SVP finance\"], [\"MAR ",
+  "animation": "Aktenstapel (`motion` stack)",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 5,
+  "szene": 57
+ },
+ {
+  "satz": "had already quietly pleaded guilty and agreed to cooperate.",
+  "zeigt": "2,5D-Bild mit Tiefe: two closed case folders on a desk with paper clips",
+  "animation": "Wand wächst",
+  "inhalt": [
+   "gefuehl"
+  ],
+  "genauigkeit": "stimmung",
+  "neugier": "",
+  "kapitel": 5,
+  "szene": 57
+ },
+ {
+  "satz": "In March, former finance chief Stephen Graham did the same.",
+  "zeigt": "2,5D-Bild mit Tiefe: two closed case folders on a desk with paper clips",
+  "animation": "Foto erwacht",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 5,
+  "szene": 57
+ },
+ {
+  "satz": "The brothers pleaded not guilty.",
+  "zeigt": "Im Bild erscheint Polaroid anpinnen mit Inhalt \"NOT GUILTY.\"",
+  "animation": "Polaroid anpinnen",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 5,
+  "szene": 58
+ },
+ {
+  "satz": "Patrick's bond was set at 50 million dollars,",
+  "zeigt": "Im Bild erscheint Zahl auf Papier mit Inhalt [\"$\", 50, \"M\", \"BOND · PARTLY SECURED BY HAMPTONS HOME\"]",
+  "animation": "Zahl auf Papier",
+  "inhalt": [
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 5,
+  "szene": 58
+ },
+ {
+  "satz": "partly secured by his Hamptons home.",
+  "zeigt": "2,5D-Bild mit Tiefe: an ankle monitor box and a bond document on a lawyer's desk",
+  "animation": "Lampe schwenkt",
+  "inhalt": [
+   "gefuehl"
+  ],
+  "genauigkeit": "stimmung",
+  "neugier": "",
+  "kapitel": 5,
+  "szene": 58
+ },
+ {
+  "satz": "",
+  "sek": 4.4,
+  "zeigt": "Akte rutscht über den Tisch, Deckblatt zeigt YOUR PARTS",
+  "animation": "Akte wird zugeschoben",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 6
+ },
+ {
+  "satz": "So what happens to the parts in your car?",
+  "zeigt": "Im Bild erscheint Polaroid anpinnen mit Inhalt \"YOUR CAR?\"",
+  "animation": "Polaroid anpinnen",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 6,
+  "szene": 59
+ },
+ {
+  "satz": "In January 2026, First Brands began winding down Autolite,",
+  "zeigt": "Im Bild erscheint Rekonstruktion im Polaroid mit Inhalt {\"clip\": \"dio/line\", \"caption\": \"FILTER LINE · 2026 · RECONSTRUCTION\", \"stamp\": \"WOUND DOWN\", \"dur\": \"scene\", \"post\": {\"",
+  "animation": "Rekonstruktion im Polaroid",
+  "inhalt": [
+   "zeit",
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 6,
+  "szene": 60
+ },
+ {
+  "satz": "Brake Parts Inc and Cardone in North America.",
+  "zeigt": "2,5D-Bild mit Tiefe: a factory floor with machines switched off and covered with plastic sheets",
+  "animation": "Polaroid anpinnen",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 6,
+  "szene": 60
+ },
+ {
+  "satz": "Then came the fire sale.",
+  "zeigt": "Im Bild erscheint Polaroid anpinnen mit Inhalt \"FIRE SALE.\"",
+  "animation": "Polaroid anpinnen",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "frage:fair",
+  "kapitel": 6,
+  "szene": 61
+ },
+ {
+  "satz": "FRAM, Autolite, TRICO and about 9 other brands were sold to Premium Guard.",
+  "zeigt": "2,5D-Bild mit Tiefe: a gavel resting on a pile of product boxes with blank labels",
+  "animation": "Foto erwacht",
+  "inhalt": [
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 6,
+  "szene": 61
+ },
+ {
+  "satz": "The brand rights went for 25 million dollars plus royalties.",
+  "zeigt": "Im Bild erscheint Zahl auf Papier mit Inhalt [\"$\", 25, \"M\", \"12 BRANDS' RIGHTS + ROYALTIES\"]",
+  "animation": "Zahl auf Papier",
+  "inhalt": [
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 6,
+  "szene": 61
+ },
+ {
+  "satz": "Some production lines followed later.",
+  "zeigt": "2,5D-Bild mit Tiefe: a gavel resting on a pile of product boxes with blank labels",
+  "animation": "Wand wächst",
+  "inhalt": [
+   "gefuehl"
+  ],
+  "genauigkeit": "stimmung",
+  "neugier": "",
+  "kapitel": 6,
+  "szene": 61
+ },
+ {
+  "satz": "Fun fact: the company had paid three hundred and six million",
+  "zeigt": "Im Bild erscheint Diagramm baut sich auf mit Inhalt {\"title\": \"BOUGHT VS. SOLD\", \"items\": [[\"2019: FRAM DEAL\", 306, \"$306M\"], [\"2026: 12 BRANDS' RIGHTS\", 25, \"$25M\"]], \"hl\"",
+  "animation": "Diagramm baut sich auf",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 6,
+  "szene": 62
+ },
+ {
+  "satz": "dollars for the FRAM deal alone.",
+  "zeigt": "2,5D-Bild mit Tiefe: a balance scale with a heavy stack of money on one side and a single small coin on the other",
+  "animation": "Foto erwacht",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "antwort:parts",
+  "kapitel": 6,
+  "szene": 62
+ },
+ {
+  "satz": "Raybestos went to Friction One.",
+  "zeigt": "Im Bild erscheint Roter Faden mit Inhalt [[\"RAYBESTOS → FRICTION ONE\", \"Raybestos\"], [\"CENTRIC → MPA\", \"Centric\"]]",
+  "animation": "Roter Faden",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 6,
+  "szene": 63
+ },
+ {
+  "satz": "Centric brakes went to Motorcar Parts of America.",
+  "zeigt": "2,5D-Bild mit Tiefe: a factory time clock with punch cards and an empty rack",
+  "animation": "Lampe schwenkt",
+  "inhalt": [
+   "gefuehl"
+  ],
+  "genauigkeit": "stimmung",
+  "neugier": "",
+  "kapitel": 6,
+  "szene": 63
+ },
+ {
+  "satz": "In April,",
+  "zeigt": "Im Bild erscheint Ort und Datum tippen mit Inhalt [\"APRIL 2026\", \"INDIANA · LAST 38 WORKERS\"]",
+  "animation": "Ort und Datum tippen",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 6,
+  "szene": 63
+ },
+ {
+  "satz": "the last 38 workers at the Carter fuel pump plant in",
+  "zeigt": "2,5D-Bild mit Tiefe: a factory time clock with punch cards and an empty rack",
+  "animation": "Polaroid anpinnen",
+  "inhalt": [
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 6,
+  "szene": 63
+ },
+ {
+  "satz": "Indiana were laid off.",
+  "zeigt": "2,5D-Bild mit Tiefe: a factory time clock with punch cards and an empty rack",
+  "animation": "Foto erwacht",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 6,
+  "szene": 63
+ },
+ {
+  "satz": "About 4,000 jobs gone.",
+  "zeigt": "Im Bild erscheint Raster (`motion` grid) mit Inhalt {\"comp\": \"grid\", \"props\": {\"label\": \"THE HUMAN COST\", \"icon\": \"factory\", \"value\": 17, \"suffix\": \" PLANTS\", \"caption\": \"C",
+  "animation": "Raster (`motion` grid)",
+  "inhalt": [
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 6,
+  "szene": 64
+ },
+ {
+  "satz": "17 plants closed.",
+  "zeigt": "2,5D-Bild mit Tiefe: an elderly person's hands holding a pension letter at a kitchen table",
+  "animation": "Wand wächst",
+  "inhalt": [
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 6,
+  "szene": 64
+ },
+ {
+  "satz": "And the federal pension insurer took over 3 pension plans covering",
+  "zeigt": "2,5D-Bild mit Tiefe: an elderly person's hands holding a pension letter at a kitchen table",
+  "animation": "Foto erwacht",
+  "inhalt": [
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 6,
+  "szene": 64
+ },
+ {
+  "satz": "1,630 people.",
+  "zeigt": "Im Bild erscheint Polaroid anpinnen mit Inhalt \"1,630 PENSIONS TAKEN OVER.\"",
+  "animation": "Polaroid anpinnen",
+  "inhalt": [
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 6,
+  "szene": 64
+ },
+ {
+  "satz": "Meanwhile, by March,",
+  "zeigt": "2,5D-Bild mit Tiefe: a long boardroom table covered with legal binders and expensive pens",
+  "animation": "Lampe schwenkt",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 6,
+  "szene": 65
+ },
+ {
+  "satz": "advisers in the bankruptcy had been paid at least two hundred",
+  "zeigt": "2,5D-Bild mit Tiefe: a long boardroom table covered with legal binders and expensive pens",
+  "animation": "Polaroid anpinnen",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 6,
+  "szene": 65
+ },
+ {
+  "satz": "and forty-five million dollars in fees.",
+  "zeigt": "2,5D-Bild mit Tiefe: a long boardroom table covered with legal binders and expensive pens",
+  "animation": "Foto erwacht",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 6,
+  "szene": 65
+ },
+ {
+  "satz": "On August 24, 2026,",
+  "zeigt": "Im Bild erscheint Ort und Datum tippen mit Inhalt [\"AUGUST 24, 2026\", \"HOUSTON · CHAPTER 7\"]",
+  "animation": "Ort und Datum tippen",
+  "inhalt": [
+   "zeit",
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 6,
+  "szene": 66
+ },
+ {
+  "satz": "the judge in Houston rejected the plan to wind it down in Chapter eleven,",
+  "zeigt": "2,5D-Bild mit Tiefe: a wooden gavel resting on its block in a dim courtroom",
+  "animation": "Wand wächst",
+  "inhalt": [
+   "gefuehl"
+  ],
+  "genauigkeit": "stimmung",
+  "neugier": "",
+  "kapitel": 6,
+  "szene": 66
+ },
+ {
+  "satz": "and moved the case to a Chapter seven liquidation.",
+  "zeigt": "2,5D-Bild mit Tiefe: a wooden gavel resting on its block in a dim courtroom",
+  "animation": "Foto erwacht",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 6,
+  "szene": 66
+ },
+ {
+  "satz": "As the Financial Times reported his words, there is nothing left to reorganize.",
+  "zeigt": "Im Bild erscheint Stempel mit Inhalt \"NOTHING LEFT\"",
+  "animation": "Stempel",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 6,
+  "szene": 66
+ },
+ {
+  "satz": "",
+  "sek": 4.4,
+  "zeigt": "Akte rutscht über den Tisch, Deckblatt zeigt THE CATCH",
+  "animation": "Akte wird zugeschoben",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 7
+ },
+ {
+  "satz": "Now, the other side.",
+  "zeigt": "2,5D-Bild mit Tiefe: the scales of justice statue in a dim courthouse hall",
+  "animation": "Lampe schwenkt",
+  "inhalt": [
+   "gefuehl"
+  ],
+  "genauigkeit": "stimmung",
+  "neugier": "",
+  "kapitel": 7,
+  "szene": 67
+ },
+ {
+  "satz": "Patrick and Edward James are presumed innocent.",
+  "zeigt": "Im Bild erscheint Polaroid anpinnen mit Inhalt \"PRESUMED INNOCENT.\"",
+  "animation": "Polaroid anpinnen",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 7,
+  "szene": 67
+ },
+ {
+  "satz": "Patrick's spokesperson says he unequivocally denies all allegations and charges.",
+  "zeigt": "Im Bild erscheint Polaroid anpinnen mit Inhalt \"DENIES ALL CHARGES.\"",
+  "animation": "Polaroid anpinnen",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 7,
+  "szene": 67
+ },
+ {
+  "satz": "His lawyers blame predatory lenders.",
+  "zeigt": "Im Bild erscheint Lampe schwenkt mit Inhalt \"“PREDATORY LENDERS.”\"",
+  "animation": "Lampe schwenkt",
+  "inhalt": [
+   "gefuehl"
+  ],
+  "genauigkeit": "stimmung",
+  "neugier": "",
+  "kapitel": 7,
+  "szene": 68
+ },
+ {
+  "satz": "And there's a fair question.",
+  "zeigt": "2,5D-Bild mit Tiefe: bankers' empty chairs around a glass table with untouched due-diligence binders",
+  "animation": "Lampe schwenkt",
+  "inhalt": [
+   "gefuehl"
+  ],
+  "genauigkeit": "stimmung",
+  "neugier": "",
+  "kapitel": 7,
+  "szene": 68
+ },
+ {
+  "satz": "How did some of the world's smartest financiers keep lending for years without checking?",
+  "zeigt": "Im Bild erscheint Lampe schwenkt mit Inhalt \"WHY DIDN'T THEY CHECK?\"",
+  "animation": "Lampe schwenkt",
+  "inhalt": [
+   "gefuehl"
+  ],
+  "genauigkeit": "stimmung",
+  "neugier": "",
+  "kapitel": 7,
+  "szene": 68
+ },
+ {
+  "satz": "Jefferies says it unequivocally did not engage in fraud.",
+  "zeigt": "2,5D-Bild mit Tiefe: a stack of lawsuit papers on a desk with a red ribbon",
+  "animation": "Foto erwacht",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 7,
+  "szene": 69
+ },
+ {
+  "satz": "But it's now being sued by investors in its own fund,",
+  "zeigt": "Im Bild erscheint Aktenstapel (`motion` stack) mit Inhalt {\"comp\": \"stack\", \"props\": {\"label\": \"THE LENDERS IN COURT\", \"cards\": [[\"FEB 2026\", \"Fund investors v. Jefferies\"], [\"MA",
+  "animation": "Aktenstapel (`motion` stack)",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 7,
+  "szene": 69
+ },
+ {
+  "satz": "and by a bank, Western Alliance.",
+  "zeigt": "2,5D-Bild mit Tiefe: a stack of lawsuit papers on a desk with a red ribbon",
+  "animation": "Wand wächst",
+  "inhalt": [
+   "gefuehl"
+  ],
+  "genauigkeit": "stimmung",
+  "neugier": "",
+  "kapitel": 7,
+  "szene": 69
+ },
+ {
+  "satz": "And the brothers have turned on each other.",
+  "zeigt": "Im Bild erscheint Vorher/Nachher mit Inhalt {\"left_img\": \"70\", \"right_img\": \"70_b\", \"left\": \"PATRICK'S LAWYERS\", \"right\": \"EDWARD'S LAWYERS\", \"left_sub\": \"“ED ALONE",
+  "animation": "Vorher/Nachher",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 7,
+  "szene": 70
+ },
+ {
+  "satz": "In court filings this September,",
+  "zeigt": "2,5D-Bild mit Tiefe: two empty chairs back to back in a dark interrogation room",
+  "animation": "Foto erwacht",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 7,
+  "szene": 70
+ },
+ {
+  "satz": "Patrick's lawyers said Ed alone organized the alleged fraud.",
+  "zeigt": "2,5D-Bild mit Tiefe: two empty chairs back to back in a dark interrogation room",
+  "animation": "Lampe schwenkt",
+  "inhalt": [
+   "gefuehl"
+  ],
+  "genauigkeit": "stimmung",
+  "neugier": "",
+  "kapitel": 7,
+  "szene": 70
+ },
+ {
+  "satz": "Edward's lawyers said Patrick ran it with an iron grip.",
+  "zeigt": "2,5D-Bild mit Tiefe: two empty chairs back to back in a dark interrogation room",
+  "animation": "Polaroid anpinnen",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "antwort:fair",
+  "kapitel": 7,
+  "szene": 70
+ },
+ {
+  "satz": "The trial is set for February 9, 2027, in Manhattan.",
+  "zeigt": "Im Bild erscheint Zeitstrahl am Faden mit Inhalt {\"title\": \"UNITED STATES v. JAMES\", \"steps\": [[\"JUL 13, 2026\", \"TRIAL (FIRST DATE)\", \"x\"], [\"FEB 9, 2027\", \"TRIAL\", \"ok\"",
+  "animation": "Zeitstrahl am Faden",
+  "inhalt": [
+   "zeit",
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "frage:end",
+  "kapitel": 7,
+  "szene": 71
+ },
+ {
+  "satz": "",
+  "sek": 4.4,
+  "zeigt": "Akte rutscht über den Tisch, Deckblatt zeigt THE VERDICT",
+  "animation": "Akte wird zugeschoben",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 8
+ },
+ {
+  "satz": "Remember the oil filter?",
+  "zeigt": "Im Bild erscheint Wand wächst mit Inhalt \"THE OIL FILTER.\"",
+  "animation": "Wand wächst",
+  "inhalt": [
+   "gefuehl"
+  ],
+  "genauigkeit": "stimmung",
+  "neugier": "",
+  "kapitel": 8,
+  "szene": 72
+ },
+ {
+  "satz": "Follow its string,",
+  "zeigt": "2,5D-Bild mit Tiefe: a pull-back view of a whole cork board covered with polaroids",
+  "animation": "Wand wächst",
+  "inhalt": [
+   "gefuehl"
+  ],
+  "genauigkeit": "stimmung",
+  "neugier": "",
+  "kapitel": 8,
+  "szene": 72
+ },
+ {
+  "satz": "and you end up at a pile of invoices that, prosecutors say,",
+  "zeigt": "2,5D-Bild mit Tiefe: a pull-back view of a whole cork board covered with polaroids",
+  "animation": "Wand wächst",
+  "inhalt": [
+   "gefuehl"
+  ],
+  "genauigkeit": "stimmung",
+  "neugier": "",
+  "kapitel": 8,
+  "szene": 72
+ },
+ {
+  "satz": "were worth far less than anyone was told.",
+  "zeigt": "Im Bild erscheint Wand wächst mit Inhalt \"WORTH FAR LESS.\"",
+  "animation": "Wand wächst",
+  "inhalt": [
+   "gefuehl"
+  ],
+  "genauigkeit": "stimmung",
+  "neugier": "",
+  "kapitel": 8,
+  "szene": 72
+ },
+ {
+  "satz": "So where does this go?",
+  "zeigt": "2,5D-Bild mit Tiefe: a jury box in a dim courtroom with twelve empty chairs",
+  "animation": "Foto erwacht",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 8,
+  "szene": 73
+ },
+ {
+  "satz": "Scenario one: a jury convicts,",
+  "zeigt": "Im Bild erscheint Polaroid anpinnen mit Inhalt \"SCENARIO 1: CONVICTED.\"",
+  "animation": "Polaroid anpinnen",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 8,
+  "szene": 73
+ },
+ {
+  "satz": "and lenders spend years chasing the money through the courts.",
+  "zeigt": "2,5D-Bild mit Tiefe: a jury box in a dim courtroom with twelve empty chairs",
+  "animation": "Lampe schwenkt",
+  "inhalt": [
+   "gefuehl"
+  ],
+  "genauigkeit": "stimmung",
+  "neugier": "",
+  "kapitel": 8,
+  "szene": 73
+ },
+ {
+  "satz": "Scenario two: the brothers are acquitted,",
+  "zeigt": "Im Bild erscheint Polaroid anpinnen mit Inhalt \"SCENARIO 2: ACQUITTED.\"",
+  "animation": "Polaroid anpinnen",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 8,
+  "szene": 74
+ },
+ {
+  "satz": "and the blame shifts to the lenders who never looked.",
+  "zeigt": "2,5D-Bild mit Tiefe: a courthouse door swinging open onto bright daylight",
+  "animation": "Polaroid anpinnen",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 8,
+  "szene": 74
+ },
+ {
+  "satz": "Scenario three: the trial drags on,",
+  "zeigt": "Im Bild erscheint Polaroid anpinnen mit Inhalt \"SCENARIO 3: NEVER FOUND.\"",
+  "animation": "Polaroid anpinnen",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 8,
+  "szene": 75
+ },
+ {
+  "satz": "the brands live on under new owners,",
+  "zeigt": "2,5D-Bild mit Tiefe: an orange oil filter on a shelf in an auto parts store",
+  "animation": "Foto erwacht",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 8,
+  "szene": 75
+ },
+ {
+  "satz": "and most of the money is simply never found.",
+  "zeigt": "Im Bild erscheint Stempel mit Inhalt \"CASE OPEN\"",
+  "animation": "Stempel",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "antwort:end",
+  "kapitel": 8,
+  "szene": 75
+ },
+ {
+  "satz": "Which scenario do you think is most likely?",
+  "zeigt": "Im Bild erscheint Aktenstapel (`motion` stack) mit Inhalt {\"question\": \"Which scenario is most likely?\", \"dur\": \"scene\"}",
+  "animation": "Aktenstapel (`motion` stack)",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 8,
+  "szene": 76
+ },
+ {
+  "satz": "Tell us in the comments.",
+  "zeigt": "2,5D-Bild mit Tiefe: a dark investigative desk with a closed case file and a lamp",
+  "animation": "Wand wächst",
+  "inhalt": [
+   "gefuehl"
+  ],
+  "genauigkeit": "stimmung",
+  "neugier": "",
+  "kapitel": 8,
+  "szene": 76
+ },
+ {
+  "satz": "And subscribe and hit the bell so you don't miss the next investigation.",
+  "zeigt": "2,5D-Bild mit Tiefe: a dark investigative desk with a closed case file and a lamp",
+  "animation": "Foto erwacht",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 8,
+  "szene": 76
+ }
+]
