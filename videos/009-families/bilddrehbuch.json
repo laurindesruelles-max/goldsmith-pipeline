@@ -1,0 +1,2461 @@
+[
+ {
+  "satz": "Your shopping cart.",
+  "zeigt": "2,5D-Bild mit Tiefe: a shopping cart on a dark evidence table under a lamp",
+  "animation": "Verdeckte Karte",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 0,
+  "szene": 1
+ },
+ {
+  "satz": "Paper towels.",
+  "zeigt": "Im Bild erscheint Roter Faden mit Inhalt [[\"PAPER TOWELS.\", \"Paper towels\"], [\"CHOCOLATE.\", \"Chocolate candy\"], [\"ZIPPER BAGS.\", \"Zipper bags\"], [\"DOG FOOD.\", \"D",
+  "animation": "Roter Faden",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 0,
+  "szene": 1
+ },
+ {
+  "satz": "Chocolate candy.",
+  "zeigt": "2,5D-Bild mit Tiefe: a shopping cart rolling down a bright supermarket aisle at night",
+  "animation": "Verdeckte Karte",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 0,
+  "szene": 1
+ },
+ {
+  "satz": "Zipper bags.",
+  "zeigt": "2,5D-Bild mit Tiefe: a shopping cart rolling down a bright supermarket aisle at night",
+  "animation": "Verdeckte Karte",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 0,
+  "szene": 1
+ },
+ {
+  "satz": "Dog food.",
+  "zeigt": "2,5D-Bild mit Tiefe: a shopping cart rolling down a bright supermarket aisle at night",
+  "animation": "Verdeckte Karte",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 0,
+  "szene": 1
+ },
+ {
+  "satz": "And a chicken sandwich for the drive home.",
+  "zeigt": "2,5D-Bild mit Tiefe: a shopping cart rolling down a bright supermarket aisle at night",
+  "animation": "Verdeckte Karte",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 0,
+  "szene": 1
+ },
+ {
+  "satz": "5 different brands.",
+  "zeigt": "Im Bild erscheint Verdeckte Karte mit Inhalt \"FIVE BRANDS.\"",
+  "animation": "Verdeckte Karte",
+  "inhalt": [
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 0,
+  "szene": 2
+ },
+ {
+  "satz": "And behind them, not just anonymous shareholders, but a handful of families.",
+  "zeigt": "Im Bild erscheint Verdeckte Karte mit Inhalt \"A HANDFUL OF FAMILIES.\"",
+  "animation": "Verdeckte Karte",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 0,
+  "szene": 2
+ },
+ {
+  "satz": "According to Forbes,",
+  "zeigt": "Im Bild erscheint Große Zahl (`motion` counter) mit Inhalt {\"comp\": \"counter\", \"props\": {\"label\": \"AMERICA'S 54 RICHEST FAMILIES\", \"value\": 1.9, \"dec\": 1, \"prefix\": \"$\", \"suffix\":",
+  "animation": "Große Zahl (`motion` counter)",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "frage:secret",
+  "kapitel": 0,
+  "szene": 3
+ },
+ {
+  "satz": "America's 54 richest families are worth about 1.9 trillion dollars.",
+  "zeigt": "2,5D-Bild mit Tiefe: an empty slot in a filing cabinet labelled only with a blank tab",
+  "animation": "Foto erwacht",
+  "inhalt": [
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 0,
+  "szene": 3
+ },
+ {
+  "satz": "Several of their companies don't have to publish quarterly reports at all.",
+  "zeigt": "Im Bild erscheint Polaroid anpinnen mit Inhalt \"NO QUARTERLY REPORTS.\"",
+  "animation": "Polaroid anpinnen",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 0,
+  "szene": 3
+ },
+ {
+  "satz": "By the end of this file, you'll know who gets your money,",
+  "zeigt": "Im Bild erscheint Roter Faden mit Inhalt [[\"WHO GETS YOUR MONEY.\", \"who gets your money\"], [\"HOW THEY KEPT CONTROL.\", \"kept control\"], [\"WHY ONE CLOSES ON SUNDAY",
+  "animation": "Roter Faden",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "frage:sunday",
+  "kapitel": 0,
+  "szene": 4
+ },
+ {
+  "satz": "how they kept control for generations,",
+  "zeigt": "2,5D-Bild mit Tiefe: a restaurant door with a closed sign hanging on it on a quiet sunny morning",
+  "animation": "Lampe schwenkt",
+  "inhalt": [
+   "gefuehl"
+  ],
+  "genauigkeit": "stimmung",
+  "neugier": "",
+  "kapitel": 0,
+  "szene": 4
+ },
+ {
+  "satz": "and why one of them closes every Sunday.",
+  "zeigt": "2,5D-Bild mit Tiefe: a restaurant door with a closed sign hanging on it on a quiet sunny morning",
+  "animation": "Polaroid anpinnen",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 0,
+  "szene": 4
+ },
+ {
+  "satz": "",
+  "sek": 4.4,
+  "zeigt": "Akte rutscht über den Tisch, Deckblatt zeigt THE FAMILY FILE",
+  "animation": "Akte wird zugeschoben",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 1
+ },
+ {
+  "satz": "This is the family file.",
+  "zeigt": "2,5D-Bild mit Tiefe: a thick manila case file being slid across a dark desk under a lamp",
+  "animation": "Foto erwacht",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 1,
+  "szene": 5
+ },
+ {
+  "satz": "July 2, 1962.",
+  "zeigt": "Im Bild erscheint Earth Zoom mit Inhalt {\"map\": \"ar_map.png\", \"pin\": [0.5, 0.5], \"label\": [\"ROGERS, ARKANSAS\", \"JULY 2, 1962\"], \"aerial\": \"dio/aerial\", \"room\": ",
+  "animation": "Earth Zoom",
+  "inhalt": [
+   "zeit",
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 1,
+  "szene": 6
+ },
+ {
+  "satz": "Rogers, Arkansas.",
+  "zeigt": "2,5D-Bild mit Tiefe: aerial view of a small American town in the Ozark hills in summer 1962",
+  "animation": "Wand wächst",
+  "inhalt": [
+   "gefuehl"
+  ],
+  "genauigkeit": "stimmung",
+  "neugier": "",
+  "kapitel": 1,
+  "szene": 6
+ },
+ {
+  "satz": "A small town in the Ozarks, in the middle of summer.",
+  "zeigt": "2,5D-Bild mit Tiefe: aerial view of a small American town in the Ozark hills in summer 1962",
+  "animation": "Foto erwacht",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 1,
+  "szene": 6
+ },
+ {
+  "satz": "A 44-year-old shopkeeper named Sam Walton opens a new kind of discount store.",
+  "zeigt": "Im Bild erscheint Polaroid anpinnen mit Inhalt \"SAM WALTON, 44.\"",
+  "animation": "Polaroid anpinnen",
+  "inhalt": [
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 1,
+  "szene": 7
+ },
+ {
+  "satz": "8 years later, Walmart went public.",
+  "zeigt": "Im Bild erscheint Ort und Datum tippen mit Inhalt [\"1970\", \"WALMART GOES PUBLIC\"]",
+  "animation": "Ort und Datum tippen",
+  "inhalt": [
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 1,
+  "szene": 8
+ },
+ {
+  "satz": "The first share sold for 1,650 cents.",
+  "zeigt": "Im Bild erscheint Zahl auf Papier mit Inhalt [\"$\", 16.5, \"\", \"FIRST SHARE PRICE\"]",
+  "animation": "Zahl auf Papier",
+  "inhalt": [
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 1,
+  "szene": 8
+ },
+ {
+  "satz": "Today,",
+  "zeigt": "Echter Clip im Polaroid an der Pinnwand: Pixabay 20910",
+  "animation": "Foto erwacht",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 1,
+  "szene": 9
+ },
+ {
+  "satz": "about 280 million customers and members shop at",
+  "zeigt": "Im Bild erscheint Zahl auf Papier mit Inhalt [\"~\", 280, \"M\", \"CUSTOMERS & MEMBERS EVERY WEEK\"]",
+  "animation": "Zahl auf Papier",
+  "inhalt": [
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 1,
+  "szene": 9
+ },
+ {
+  "satz": "its stores and websites every single week.",
+  "zeigt": "2,5D-Bild mit Tiefe: an endless supermarket parking lot full of cars at golden hour",
+  "animation": "Lampe schwenkt",
+  "inhalt": [
+   "gefuehl"
+  ],
+  "genauigkeit": "stimmung",
+  "neugier": "",
+  "kapitel": 1,
+  "szene": 9
+ },
+ {
+  "satz": "Last fiscal year, the company took in 713 billion dollars.",
+  "zeigt": "Im Bild erscheint Große Zahl (`motion` counter) mit Inhalt {\"comp\": \"counter\", \"props\": {\"label\": \"WALMART · FISCAL 2026 REVENUE\", \"value\": 713, \"prefix\": \"$\", \"suffix\": \" BN\", \"c",
+  "animation": "Große Zahl (`motion` counter)",
+  "inhalt": [
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 1,
+  "szene": 10
+ },
+ {
+  "satz": "And on February 3, 2026,",
+  "zeigt": "Im Bild erscheint Ort und Datum tippen mit Inhalt [\"FEB 3, 2026\", \"$1 TRILLION MARKET VALUE\"]",
+  "animation": "Ort und Datum tippen",
+  "inhalt": [
+   "zeit",
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 1,
+  "szene": 10
+ },
+ {
+  "satz": "it became the first retailer ever worth 1 trillion dollars on the stock market.",
+  "zeigt": "2,5D-Bild mit Tiefe: mountains of shrink-wrapped pallets of goods in a gigantic distribution centre",
+  "animation": "Polaroid anpinnen",
+  "inhalt": [
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 1,
+  "szene": 10
+ },
+ {
+  "satz": "",
+  "sek": 4.4,
+  "zeigt": "Akte rutscht über den Tisch, Deckblatt zeigt THE STORE",
+  "animation": "Akte wird zugeschoben",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 2
+ },
+ {
+  "satz": "So technically, Walmart belongs to the public.",
+  "zeigt": "Im Bild erscheint Polaroid anpinnen mit Inhalt \"PUBLIC COMPANY.\"",
+  "animation": "Polaroid anpinnen",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "frage:owner",
+  "kapitel": 2,
+  "szene": 11
+ },
+ {
+  "satz": "You can buy a share tomorrow.",
+  "zeigt": "Im Bild erscheint Polaroid anpinnen mit Inhalt \"ANYONE CAN BUY IN.\"",
+  "animation": "Polaroid anpinnen",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 2,
+  "szene": 11
+ },
+ {
+  "satz": "But according to Bloomberg, Sam's family still owns about 44 percent of it.",
+  "zeigt": "Im Bild erscheint Diagramm baut sich auf mit Inhalt {\"title\": \"WHO OWNS WALMART? · BLOOMBERG, DEC 2025\", \"items\": [[\"WALTON FAMILY\", 44, \"~44%\"], [\"EVERYONE ELSE\", 56, \"~56",
+  "animation": "Diagramm baut sich auf",
+  "inhalt": [
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "antwort:owner",
+  "kapitel": 2,
+  "szene": 12
+ },
+ {
+  "satz": "That stake helps make the Waltons the richest family in the world,",
+  "zeigt": "Im Bild erscheint Schwärzung mit Inhalt {\"top\": \"RICHEST FAMILY IN THE WORLD  ·  BLOOMBERG, DEC 2025\", \"name\": \"THE WALTONS\", \"bottom\": \"EST. FORTUNE: $520 BILL",
+  "animation": "Schwärzung",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 2,
+  "szene": 13
+ },
+ {
+  "satz": "according to Bloomberg.",
+  "zeigt": "2,5D-Bild mit Tiefe: a quiet tree-lined street in a small Arkansas town at dusk with a modest brick building",
+  "animation": "Foto erwacht",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 2,
+  "szene": 13
+ },
+ {
+  "satz": "Forbes estimates their fortune at about 520 billion dollars.",
+  "zeigt": "2,5D-Bild mit Tiefe: a quiet tree-lined street in a small Arkansas town at dusk with a modest brick building",
+  "animation": "Wand wächst",
+  "inhalt": [
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 2,
+  "szene": 13
+ },
+ {
+  "satz": "That's up an estimated 253 billion dollars in just 2 years.",
+  "zeigt": "Im Bild erscheint Zahl auf Papier mit Inhalt [\"+$\", 253, \"B\", \"IN TWO YEARS (FORBES EST.)\"]",
+  "animation": "Zahl auf Papier",
+  "inhalt": [
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 2,
+  "szene": 14
+ },
+ {
+  "satz": "In 1983, the first Sam's Club opened in Midwest City, Oklahoma.",
+  "zeigt": "Im Bild erscheint Ort und Datum tippen mit Inhalt [\"1983\", \"MIDWEST CITY, OKLAHOMA\"]",
+  "animation": "Ort und Datum tippen",
+  "inhalt": [
+   "zeit",
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 2,
+  "szene": 15
+ },
+ {
+  "satz": "Today the company runs more than 10,900 stores.",
+  "zeigt": "Im Bild erscheint Zahl auf Papier mit Inhalt [\"\", 10900, \"+\", \"STORES WORLDWIDE\"]",
+  "animation": "Zahl auf Papier",
+  "inhalt": [
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 2,
+  "szene": 15
+ },
+ {
+  "satz": "How do you keep a fortune that size together for 3 generations?",
+  "zeigt": "Im Bild erscheint Lampe schwenkt mit Inhalt \"3 GENERATIONS.\"",
+  "animation": "Lampe schwenkt",
+  "inhalt": [
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "frage:keep",
+  "kapitel": 2,
+  "szene": 16
+ },
+ {
+  "satz": "Part of the answer is legal paperwork.",
+  "zeigt": "Im Bild erscheint Lampe schwenkt mit Inhalt \"LEGAL PAPERWORK.\"",
+  "animation": "Lampe schwenkt",
+  "inhalt": [
+   "gefuehl"
+  ],
+  "genauigkeit": "stimmung",
+  "neugier": "",
+  "kapitel": 2,
+  "szene": 16
+ },
+ {
+  "satz": "Citing a Bloomberg investigation,",
+  "zeigt": "Im Bild erscheint Textmarker mit Inhalt {\"title\": \"PROPUBLICA  —  SEPT 28, 2021\", \"lines\": [\"ProPublica, citing a\", \"Bloomberg series:\", \"\", \"\\\"... families suc",
+  "animation": "Textmarker",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 2,
+  "szene": 17
+ },
+ {
+  "satz": "ProPublica reported that families like the Waltons perfected a legal estate-planning",
+  "zeigt": "2,5D-Bild mit Tiefe: a tax form folded inside an envelope sliding into a safe deposit box",
+  "animation": "Foto erwacht",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 2,
+  "szene": 17
+ },
+ {
+  "satz": "tool called a GRAT,",
+  "zeigt": "2,5D-Bild mit Tiefe: a tax form folded inside an envelope sliding into a safe deposit box",
+  "animation": "Lampe schwenkt",
+  "inhalt": [
+   "gefuehl"
+  ],
+  "genauigkeit": "stimmung",
+  "neugier": "",
+  "kapitel": 2,
+  "szene": 17
+ },
+ {
+  "satz": "a special trust that can pass wealth on with little or no estate tax.",
+  "zeigt": "Im Bild erscheint Polaroid anpinnen mit Inhalt \"LEGAL. LITTLE OR NO ESTATE TAX.\"",
+  "animation": "Polaroid anpinnen",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "antwort:keep",
+  "kapitel": 2,
+  "szene": 17
+ },
+ {
+  "satz": "Fun fact: in December 2025,",
+  "zeigt": "Im Bild erscheint Polaroid anpinnen mit Inhalt \"FUN FACT\"",
+  "animation": "Polaroid anpinnen",
+  "inhalt": [
+   "zeit",
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 2,
+  "szene": 18
+ },
+ {
+  "satz": "Walmart moved its stock listing from the New York Stock Exchange to Nasdaq.",
+  "zeigt": "2,5D-Bild mit Tiefe: a glowing digital stock tower in Times Square at night",
+  "animation": "Polaroid anpinnen",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 2,
+  "szene": 18
+ },
+ {
+  "satz": "But Walmart is the family you can see.",
+  "zeigt": "Im Bild erscheint Lampe schwenkt mit Inhalt \"THE VISIBLE ONE.\"",
+  "animation": "Lampe schwenkt",
+  "inhalt": [
+   "gefuehl"
+  ],
+  "genauigkeit": "stimmung",
+  "neugier": "frage:invisible",
+  "kapitel": 2,
+  "szene": 19
+ },
+ {
+  "satz": "The next one built an empire on staying invisible.",
+  "zeigt": "Im Bild erscheint Lampe schwenkt mit Inhalt \"THE INVISIBLE ONE.\"",
+  "animation": "Lampe schwenkt",
+  "inhalt": [
+   "gefuehl"
+  ],
+  "genauigkeit": "stimmung",
+  "neugier": "",
+  "kapitel": 2,
+  "szene": 19
+ },
+ {
+  "satz": "",
+  "sek": 4.4,
+  "zeigt": "Akte rutscht über den Tisch, Deckblatt zeigt THE CANDY BAR",
+  "animation": "Akte wird zugeschoben",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 3
+ },
+ {
+  "satz": "1911.",
+  "zeigt": "Im Bild erscheint Rekonstruktion im Polaroid mit Inhalt {\"clip\": \"dio/kitchen\", \"caption\": \"TACOMA, WASHINGTON · 1911 · RECONSTRUCTION\", \"stamp\": \"\", \"dur\": \"scene\", \"post\": {\"",
+  "animation": "Rekonstruktion im Polaroid",
+  "inhalt": [
+   "zeit",
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 3,
+  "szene": 20
+ },
+ {
+  "satz": "Tacoma, Washington.",
+  "zeigt": "2,5D-Bild mit Tiefe: an early 1900s home kitchen with a copper pot of candy on a wood stove",
+  "animation": "Foto erwacht",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 3,
+  "szene": 20
+ },
+ {
+  "satz": "A man named Frank Mars starts selling buttercream candies,",
+  "zeigt": "2,5D-Bild mit Tiefe: an early 1900s home kitchen with a copper pot of candy on a wood stove",
+  "animation": "Wand wächst",
+  "inhalt": [
+   "gefuehl"
+  ],
+  "genauigkeit": "stimmung",
+  "neugier": "",
+  "kapitel": 3,
+  "szene": 20
+ },
+ {
+  "satz": "made in his home kitchen.",
+  "zeigt": "2,5D-Bild mit Tiefe: an early 1900s home kitchen with a copper pot of candy on a wood stove",
+  "animation": "Foto erwacht",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 3,
+  "szene": 20
+ },
+ {
+  "satz": "His son, Forrest,",
+  "zeigt": "Im Bild erscheint Polaroid anpinnen mit Inhalt \"FORREST MARS.\"",
+  "animation": "Polaroid anpinnen",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 3,
+  "szene": 21
+ },
+ {
+  "satz": "would turn that kitchen into one of the largest private companies in America.",
+  "zeigt": "Im Bild erscheint Polaroid anpinnen mit Inhalt \"ONE OF THE LARGEST PRIVATE COMPANIES.\"",
+  "animation": "Polaroid anpinnen",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 3,
+  "szene": 21
+ },
+ {
+  "satz": "Fortune magazine wrote in 1967 that Forrest Mars was as",
+  "zeigt": "2,5D-Bild mit Tiefe: a man in a 1960s suit seen only as a silhouette behind a frosted glass office door",
+  "animation": "Schattenriss",
+  "inhalt": [
+   "zeit",
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 3,
+  "szene": 22
+ },
+ {
+  "satz": "deliberately anonymous as a business leader with his wealth and power can be.",
+  "zeigt": "Im Bild erscheint Beweis-Ausdruck mit Inhalt [\"“As deliberately anonymous\", \"as a business leader ... can be.”\", \"FORTUNE MAGAZINE, 1967\"]",
+  "animation": "Beweis-Ausdruck",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "antwort:invisible",
+  "kapitel": 3,
+  "szene": 22
+ },
+ {
+  "satz": "The same article reports he once knelt down at an executive",
+  "zeigt": "2,5D-Bild mit Tiefe: a 1960s corporate boardroom with a long wooden table and empty leather chairs",
+  "animation": "Polaroid anpinnen",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 3,
+  "szene": 23
+ },
+ {
+  "satz": "meeting and prayed out loud.",
+  "zeigt": "Im Bild erscheint Polaroid anpinnen mit Inhalt \"PRAYED OUT LOUD.\"",
+  "animation": "Polaroid anpinnen",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 3,
+  "szene": 23
+ },
+ {
+  "satz": "For Milky Way.",
+  "zeigt": "Im Bild erscheint Polaroid anpinnen mit Inhalt \"“I PRAY FOR MILKY WAY ...”\"",
+  "animation": "Polaroid anpinnen",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 3,
+  "szene": 23
+ },
+ {
+  "satz": "For Snickers.",
+  "zeigt": "2,5D-Bild mit Tiefe: a 1960s corporate boardroom with a long wooden table and empty leather chairs",
+  "animation": "Foto erwacht",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 3,
+  "szene": 23
+ },
+ {
+  "satz": "Fun fact: those two letters on your candy, M and M,",
+  "zeigt": "Im Bild erscheint Akte dreht sich um (`motion` flip) mit Inhalt {\"comp\": \"flip\", \"props\": {\"teaser\": \"Fun fact: what does M & M stand for ...\", \"front\": {\"title\": \"M & M\", \"icon\": \"doc",
+  "animation": "Akte dreht sich um (`motion` flip)",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 3,
+  "szene": 24
+ },
+ {
+  "satz": "stand for two men.",
+  "zeigt": "2,5D-Bild mit Tiefe: two vintage typewritten letters M side by side on old paper on a desk",
+  "animation": "Wand wächst",
+  "inhalt": [
+   "gefuehl"
+  ],
+  "genauigkeit": "stimmung",
+  "neugier": "",
+  "kapitel": 3,
+  "szene": 24
+ },
+ {
+  "satz": "Mars, and Bruce Murrie, the son of a Hershey executive.",
+  "zeigt": "2,5D-Bild mit Tiefe: two vintage typewritten letters M side by side on old paper on a desk",
+  "animation": "Foto erwacht",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 3,
+  "szene": 24
+ },
+ {
+  "satz": "The candy was patented in 1941,",
+  "zeigt": "Im Bild erscheint Ort und Datum tippen mit Inhalt [\"MARCH 3, 1941\", \"PATENT\"]",
+  "animation": "Ort und Datum tippen",
+  "inhalt": [
+   "zeit",
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 3,
+  "szene": 25
+ },
+ {
+  "satz": "and American soldiers carried it in their rations during World War Two.",
+  "zeigt": "Im Bild erscheint Polaroid anpinnen mit Inhalt \"WORLD WAR II RATIONS.\"",
+  "animation": "Polaroid anpinnen",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 3,
+  "szene": 25
+ },
+ {
+  "satz": "Today, the family's company makes Snickers, Twix, Skittles, and Ben's Original rice.",
+  "zeigt": "Im Bild erscheint Roter Faden mit Inhalt [[\"SNICKERS.\", \"Snickers\"], [\"TWIX.\", \"Twix\"], [\"SKITTLES.\", \"Skittles\"], [\"BEN'S ORIGINAL.\", \"Ben's Original\"]]",
+  "animation": "Roter Faden",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 3,
+  "szene": 26
+ },
+ {
+  "satz": "In 2008, it bought Wrigley, the chewing gum company,",
+  "zeigt": "Im Bild erscheint Ort und Datum tippen mit Inhalt [\"2008\", \"WRIGLEY · CHEWING GUM\"]",
+  "animation": "Ort und Datum tippen",
+  "inhalt": [
+   "zeit",
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 3,
+  "szene": 27
+ },
+ {
+  "satz": "for about 23 billion dollars,",
+  "zeigt": "Im Bild erscheint Zahl auf Papier mit Inhalt [\"~$\", 23, \"B\", \"WRIGLEY DEAL\"]",
+  "animation": "Zahl auf Papier",
+  "inhalt": [
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 3,
+  "szene": 27
+ },
+ {
+  "satz": "with financing help from Warren Buffett's Berkshire Hathaway.",
+  "zeigt": "Im Bild erscheint Polaroid anpinnen mit Inhalt \"+ BERKSHIRE HATHAWAY MONEY.\"",
+  "animation": "Polaroid anpinnen",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 3,
+  "szene": 27
+ },
+ {
+  "satz": "Then Mars did something nobody expected from a candy company.",
+  "zeigt": "2,5D-Bild mit Tiefe: a modern veterinary clinic reception at night",
+  "animation": "Lampe schwenkt",
+  "inhalt": [
+   "gefuehl"
+  ],
+  "genauigkeit": "stimmung",
+  "neugier": "frage:vet",
+  "kapitel": 3,
+  "szene": 28
+ },
+ {
+  "satz": "It went to the vet.",
+  "zeigt": "Im Bild erscheint Polaroid anpinnen mit Inhalt \"IT WENT TO THE VET.\"",
+  "animation": "Polaroid anpinnen",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 3,
+  "szene": 28
+ },
+ {
+  "satz": "Pedigree, Whiskas, Royal Canin.",
+  "zeigt": "Im Bild erscheint Roter Faden mit Inhalt [[\"PEDIGREE.\", \"Pedigree\"], [\"WHISKAS.\", \"Whiskas\"], [\"ROYAL CANIN.\", \"Royal Canin\"]]",
+  "animation": "Roter Faden",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 3,
+  "szene": 29
+ },
+ {
+  "satz": "And clinics.",
+  "zeigt": "2,5D-Bild mit Tiefe: a veterinarian's hands in gloves examining a calm golden retriever on a steel table",
+  "animation": "Polaroid anpinnen",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 3,
+  "szene": 29
+ },
+ {
+  "satz": "According to Fortune, Mars runs about 3,000 veterinary clinics and hospitals.",
+  "zeigt": "Im Bild erscheint Raster (`motion` grid) mit Inhalt {\"comp\": \"grid\", \"props\": {\"label\": \"MARS VETERINARY HEALTH\", \"icon\": \"store\", \"value\": 3000, \"prefix\": \"~\", \"suffix\": \"",
+  "animation": "Raster (`motion` grid)",
+  "inhalt": [
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 3,
+  "szene": 29
+ },
+ {
+  "satz": "In 2017,",
+  "zeigt": "Im Bild erscheint Ort und Datum tippen mit Inhalt [\"2017\", \"VCA ANIMAL HOSPITALS\"]",
+  "animation": "Ort und Datum tippen",
+  "inhalt": [
+   "zeit",
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 3,
+  "szene": 30
+ },
+ {
+  "satz": "it bought the VCA animal hospital chain for 9.1 billion dollars.",
+  "zeigt": "Im Bild erscheint Zahl auf Papier mit Inhalt [\"$\", 9.1, \"B\", \"VCA DEAL\"]",
+  "animation": "Zahl auf Papier",
+  "inhalt": [
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "antwort:vet",
+  "kapitel": 3,
+  "szene": 30
+ },
+ {
+  "satz": "So the company that sells you the chocolate may also be treating your dog.",
+  "zeigt": "Im Bild erscheint Vorher/Nachher mit Inhalt {\"left_img\": \"31\", \"right_img\": \"31_b\", \"left\": \"THE CHOCOLATE\", \"right\": \"YOUR DOG\", \"left_sub\": \"SAME COMPANY\", \"right",
+  "animation": "Vorher/Nachher",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 3,
+  "szene": 31
+ },
+ {
+  "satz": "And in 2024, Mars announced its biggest deal ever.",
+  "zeigt": "Im Bild erscheint Ort und Datum tippen mit Inhalt [\"AUG 14, 2024\", \"MARS + KELLANOVA\"]",
+  "animation": "Ort und Datum tippen",
+  "inhalt": [
+   "zeit",
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 3,
+  "szene": 32
+ },
+ {
+  "satz": "Kellanova, the maker of Pringles, Cheez-It and Pop-Tarts,",
+  "zeigt": "Im Bild erscheint Große Zahl (`motion` counter) mit Inhalt {\"comp\": \"counter\", \"props\": {\"label\": \"MARS BUYS KELLANOVA\", \"value\": 35.9, \"dec\": 1, \"prefix\": \"$\", \"suffix\": \" BN\", \"",
+  "animation": "Große Zahl (`motion` counter)",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 3,
+  "szene": 32
+ },
+ {
+  "satz": "for 35.9 billion dollars, including debt.",
+  "zeigt": "2,5D-Bild mit Tiefe: a merger contract with two signature lines on a dark desk",
+  "animation": "Foto erwacht",
+  "inhalt": [
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 3,
+  "szene": 32
+ },
+ {
+  "satz": "Getting every regulator to sign off took more than a year.",
+  "zeigt": "Im Bild erscheint Zeitstrahl am Faden mit Inhalt {\"title\": \"MARS + KELLANOVA\", \"steps\": [[\"AUG 14, 2024\", \"DEAL ANNOUNCED\", \"ok\"], [\"DEC 8, 2025\", \"LAST APPROVAL (EU)\", ",
+  "animation": "Zeitstrahl am Faden",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 3,
+  "szene": 33
+ },
+ {
+  "satz": "The last approval, from the European Commission, came on December 8, 2025.",
+  "zeigt": "2,5D-Bild mit Tiefe: a rubber stamp hovering over an approval document on a desk",
+  "animation": "Wand wächst",
+  "inhalt": [
+   "zeit",
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 3,
+  "szene": 33
+ },
+ {
+  "satz": "Together,",
+  "zeigt": "2,5D-Bild mit Tiefe: a vast grocery distribution warehouse with towering shelves of snack boxes",
+  "animation": "Foto erwacht",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 3,
+  "szene": 34
+ },
+ {
+  "satz": "the two had more than 65 billion dollars in sales last year,",
+  "zeigt": "Im Bild erscheint Zahl auf Papier mit Inhalt [\"$\", 65, \"B+\", \"2025 SALES, COMBINED\"]",
+  "animation": "Zahl auf Papier",
+  "inhalt": [
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 3,
+  "szene": 34
+ },
+ {
+  "satz": "and over 130 brands.",
+  "zeigt": "Im Bild erscheint Polaroid anpinnen mit Inhalt \"130+ BRANDS.\"",
+  "animation": "Polaroid anpinnen",
+  "inhalt": [
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 3,
+  "szene": 34
+ },
+ {
+  "satz": "Forbes puts the Mars family fortune at about 129 billion dollars.",
+  "zeigt": "Im Bild erscheint Zahl auf Papier mit Inhalt [\"~$\", 129, \"B\", \"MARS FAMILY (FORBES EST.)\"]",
+  "animation": "Zahl auf Papier",
+  "inhalt": [
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 3,
+  "szene": 35
+ },
+ {
+  "satz": "The company says it is now led by a fifth generation of the family.",
+  "zeigt": "Im Bild erscheint Polaroid anpinnen mit Inhalt \"5TH GENERATION.\"",
+  "animation": "Polaroid anpinnen",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 3,
+  "szene": 35
+ },
+ {
+  "satz": "But here's the twist.",
+  "zeigt": "Im Bild erscheint Polaroid anpinnen mit Inhalt \"THE TWIST.\"",
+  "animation": "Polaroid anpinnen",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "frage:cereal",
+  "kapitel": 3,
+  "szene": 36
+ },
+ {
+  "satz": "Your Frosted Flakes didn't come with the deal.",
+  "zeigt": "Im Bild erscheint Polaroid anpinnen mit Inhalt \"YOUR CEREAL?\"",
+  "animation": "Polaroid anpinnen",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 3,
+  "szene": 36
+ },
+ {
+  "satz": "Kellogg's American cereal business had already been split off, into a separate company.",
+  "zeigt": "Im Bild erscheint Polaroid anpinnen mit Inhalt \"SPLIT OFF.\"",
+  "animation": "Polaroid anpinnen",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 3,
+  "szene": 37
+ },
+ {
+  "satz": "And in September 2025, it was bought by another family.",
+  "zeigt": "Im Bild erscheint Ort und Datum tippen mit Inhalt [\"SEPT 2025\", \"WK KELLOGG CO: SOLD\"]",
+  "animation": "Ort und Datum tippen",
+  "inhalt": [
+   "zeit",
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 3,
+  "szene": 37
+ },
+ {
+  "satz": "The Ferrero family of Italy.",
+  "zeigt": "Im Bild erscheint Karte mit Fäden (`motion` map) mit Inhalt {\"comp\": \"map\", \"props\": {\"label\": \"YOUR BREAKFAST\", \"title\": \"TWO DYNASTIES\", \"view\": \"world\", \"pins\": [{\"lonlat\": [-77",
+  "animation": "Karte mit Fäden (`motion` map)",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 3,
+  "szene": 38
+ },
+ {
+  "satz": "The makers of Nutella.",
+  "zeigt": "2,5D-Bild mit Tiefe: a kitchen table with a jar of chocolate hazelnut spread and a cereal bowl",
+  "animation": "Lampe schwenkt",
+  "inhalt": [
+   "gefuehl"
+  ],
+  "genauigkeit": "stimmung",
+  "neugier": "",
+  "kapitel": 3,
+  "szene": 38
+ },
+ {
+  "satz": "Your breakfast, split between two dynasties.",
+  "zeigt": "2,5D-Bild mit Tiefe: a kitchen table with a jar of chocolate hazelnut spread and a cereal bowl",
+  "animation": "Polaroid anpinnen",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "antwort:cereal",
+  "kapitel": 3,
+  "szene": 38
+ },
+ {
+  "satz": "",
+  "sek": 4.4,
+  "zeigt": "Akte rutscht über den Tisch, Deckblatt zeigt THE PAPER TOWELS",
+  "animation": "Akte wird zugeschoben",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 4
+ },
+ {
+  "satz": "Now pick up the paper towels.",
+  "zeigt": "2,5D-Bild mit Tiefe: a roll of paper towels on a dark evidence table with a red string running from it off the frame",
+  "animation": "Foto erwacht",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "frage:towels",
+  "kapitel": 4,
+  "szene": 39
+ },
+ {
+  "satz": "Follow that string, and it leads to Wichita, Kansas.",
+  "zeigt": "Im Bild erscheint Ort und Datum tippen mit Inhalt [\"WICHITA, KANSAS\", \"THE PAPER TOWELS\"]",
+  "animation": "Ort und Datum tippen",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 4,
+  "szene": 39
+ },
+ {
+  "satz": "Brawny, Angel Soft, Quilted Northern, Dixie cups.",
+  "zeigt": "Im Bild erscheint Roter Faden mit Inhalt [[\"BRAWNY.\", \"Brawny\"], [\"ANGEL SOFT.\", \"Angel Soft\"], [\"QUILTED NORTHERN.\", \"Quilted Northern\"], [\"DIXIE.\", \"Dixie cups",
+  "animation": "Roter Faden",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 4,
+  "szene": 40
+ },
+ {
+  "satz": "All made by Georgia-Pacific.",
+  "zeigt": "Im Bild erscheint Polaroid anpinnen mit Inhalt \"GEORGIA-PACIFIC.\"",
+  "animation": "Polaroid anpinnen",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 4,
+  "szene": 40
+ },
+ {
+  "satz": "And Georgia-Pacific belongs to Koch, a company most shoppers have never thought about.",
+  "zeigt": "Im Bild erscheint Roter Faden mit Inhalt [[\"GEORGIA-PACIFIC\", \"Georgia-Pacific\"], [\"KOCH\", \"Koch\"]]",
+  "animation": "Roter Faden",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "antwort:towels",
+  "kapitel": 4,
+  "szene": 41
+ },
+ {
+  "satz": "It was founded in 1940 by a chemical engineer named Fred Koch.",
+  "zeigt": "Im Bild erscheint Ort und Datum tippen mit Inhalt [\"1940\", \"FRED KOCH · WICHITA\"]",
+  "animation": "Ort und Datum tippen",
+  "inhalt": [
+   "zeit",
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 4,
+  "szene": 42
+ },
+ {
+  "satz": "Years earlier, he had helped build oil refineries in the Soviet Union.",
+  "zeigt": "Im Bild erscheint Polaroid anpinnen mit Inhalt \"EARLIER: REFINERIES IN THE SOVIET UNION.\"",
+  "animation": "Polaroid anpinnen",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 4,
+  "szene": 42
+ },
+ {
+  "satz": "In 2005, Koch bought Georgia-Pacific for about 21 billion dollars,",
+  "zeigt": "Im Bild erscheint Ort und Datum tippen mit Inhalt [\"2005\", \"KOCH BUYS GEORGIA-PACIFIC\"]",
+  "animation": "Ort und Datum tippen",
+  "inhalt": [
+   "zeit",
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 4,
+  "szene": 43
+ },
+ {
+  "satz": "including debt.",
+  "zeigt": "2,5D-Bild mit Tiefe: a 2005 merger document on a glass desk with a pen and reading glasses",
+  "animation": "Wand wächst",
+  "inhalt": [
+   "gefuehl"
+  ],
+  "genauigkeit": "stimmung",
+  "neugier": "",
+  "kapitel": 4,
+  "szene": 43
+ },
+ {
+  "satz": "Today, Forbes calls Koch the second-largest private company in America,",
+  "zeigt": "Im Bild erscheint Große Zahl (`motion` counter) mit Inhalt {\"comp\": \"counter\", \"props\": {\"label\": \"KOCH · YEARLY REVENUE\", \"value\": 125, \"prefix\": \"$\", \"suffix\": \" BN\", \"caption\":",
+  "animation": "Große Zahl (`motion` counter)",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 4,
+  "szene": 44
+ },
+ {
+  "satz": "with about 125 billion dollars in yearly revenue.",
+  "zeigt": "2,5D-Bild mit Tiefe: an industrial network of pipelines",
+  "animation": "Foto erwacht",
+  "inhalt": [
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 4,
+  "szene": 44
+ },
+ {
+  "satz": "Because it's private, there are no quarterly earnings calls,",
+  "zeigt": "Im Bild erscheint Beweis-Ausdruck mit Inhalt {\"files\": [\"KOCH_QUARTERLY_REPORT\", \"KOCH_EARNINGS_CALL\", \"KOCH_SHAREHOLDERS\"], \"open\": 0, \"title\": \"SEARCH: KOCH QUARTE",
+  "animation": "Beweis-Ausdruck",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 4,
+  "szene": 45
+ },
+ {
+  "satz": "and no public shareholders to answer to.",
+  "zeigt": "2,5D-Bild mit Tiefe: a closed heavy wooden door to a boardroom with light under it",
+  "animation": "Lampe schwenkt",
+  "inhalt": [
+   "gefuehl"
+  ],
+  "genauigkeit": "stimmung",
+  "neugier": "antwort:secret",
+  "kapitel": 4,
+  "szene": 45
+ },
+ {
+  "satz": "Charles Koch has run it since 1967.",
+  "zeigt": "Im Bild erscheint Ort und Datum tippen mit Inhalt [\"1967\", \"CHARLES KOCH TAKES OVER\"]",
+  "animation": "Ort und Datum tippen",
+  "inhalt": [
+   "zeit",
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 4,
+  "szene": 46
+ },
+ {
+  "satz": "Now 91, he is still chairman and co-CEO,",
+  "zeigt": "Im Bild erscheint Polaroid anpinnen mit Inhalt \"AGE 91: STILL CO-CEO.\"",
+  "animation": "Polaroid anpinnen",
+  "inhalt": [
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 4,
+  "szene": 46
+ },
+ {
+  "satz": "and his son Chase is an executive vice president.",
+  "zeigt": "Im Bild erscheint Polaroid anpinnen mit Inhalt \"SON CHASE: EXECUTIVE VP.\"",
+  "animation": "Polaroid anpinnen",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 4,
+  "szene": 46
+ },
+ {
+  "satz": "Forbes estimates the Koch family's fortune at about 157 billion dollars.",
+  "zeigt": "Im Bild erscheint Diagramm baut sich auf mit Inhalt {\"title\": \"FAMILY FORTUNES · FORBES, JUNE 2026 (EST.)\", \"items\": [[\"WALTON\", 520, \"$520B\"], [\"KOCH\", 157, \"$157B\"], [\"MA",
+  "animation": "Diagramm baut sich auf",
+  "inhalt": [
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 4,
+  "szene": 47
+ },
+ {
+  "satz": "That's now ahead of Mars.",
+  "zeigt": "2,5D-Bild mit Tiefe: two stacks of gold coins on a desk",
+  "animation": "Polaroid anpinnen",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 4,
+  "szene": 47
+ },
+ {
+  "satz": "Fun fact: in 2024,",
+  "zeigt": "Im Bild erscheint Polaroid anpinnen mit Inhalt \"FUN FACT\"",
+  "animation": "Polaroid anpinnen",
+  "inhalt": [
+   "zeit",
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 4,
+  "szene": 48
+ },
+ {
+  "satz": "Koch Industries changed its name for the first time since 1968.",
+  "zeigt": "Im Bild erscheint Polaroid anpinnen mit Inhalt \"FIRST NAME CHANGE SINCE 1968.\"",
+  "animation": "Polaroid anpinnen",
+  "inhalt": [
+   "zeit",
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 4,
+  "szene": 48
+ },
+ {
+  "satz": "It's now just Koch.",
+  "zeigt": "2,5D-Bild mit Tiefe: a brass company nameplate being unscrewed from a dark wood door",
+  "animation": "Foto erwacht",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 4,
+  "szene": 48
+ },
+ {
+  "satz": "Back to the cart.",
+  "zeigt": "Im Bild erscheint Roter Faden mit Inhalt [[\"BACK TO THE CART.\", \"Back to the cart\"], [\"3 TRACED.\", \"Three strings traced\"], [\"2 TO GO.\", \"Two to go\"]]",
+  "animation": "Roter Faden",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 4,
+  "szene": 49
+ },
+ {
+  "satz": "3 strings traced.",
+  "zeigt": "2,5D-Bild mit Tiefe: the shopping cart on the evidence table",
+  "animation": "Wand wächst",
+  "inhalt": [
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 4,
+  "szene": 49
+ },
+ {
+  "satz": "2 to go.",
+  "zeigt": "2,5D-Bild mit Tiefe: the shopping cart on the evidence table",
+  "animation": "Foto erwacht",
+  "inhalt": [
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 4,
+  "szene": 49
+ },
+ {
+  "satz": "",
+  "sek": 4.4,
+  "zeigt": "Akte rutscht über den Tisch, Deckblatt zeigt THE ZIPPER BAG",
+  "animation": "Akte wird zugeschoben",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 5
+ },
+ {
+  "satz": "Next item.",
+  "zeigt": "2,5D-Bild mit Tiefe: a box of plastic zipper bags on a dark evidence table",
+  "animation": "Lampe schwenkt",
+  "inhalt": [
+   "gefuehl"
+  ],
+  "genauigkeit": "stimmung",
+  "neugier": "frage:zip",
+  "kapitel": 5,
+  "szene": 50
+ },
+ {
+  "satz": "The box of zipper bags.",
+  "zeigt": "Echter Clip im Polaroid an der Pinnwand: Pixabay 38716",
+  "animation": "Foto erwacht",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 5,
+  "szene": 50
+ },
+ {
+  "satz": "That string ends in Racine, Wisconsin.",
+  "zeigt": "Im Bild erscheint Ort und Datum tippen mit Inhalt [\"RACINE, WISCONSIN\", \"THE ZIPPER BAGS\"]",
+  "animation": "Ort und Datum tippen",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 5,
+  "szene": 50
+ },
+ {
+  "satz": "In 1886, Samuel Curtis Johnson started a business there selling parquet flooring.",
+  "zeigt": "Im Bild erscheint Ort und Datum tippen mit Inhalt [\"1886\", \"PARQUET FLOORING\"]",
+  "animation": "Ort und Datum tippen",
+  "inhalt": [
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 5,
+  "szene": 51
+ },
+ {
+  "satz": "2 years later, he began selling floor wax.",
+  "zeigt": "Im Bild erscheint Polaroid anpinnen mit Inhalt \"1888: FLOOR WAX.\"",
+  "animation": "Polaroid anpinnen",
+  "inhalt": [
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 5,
+  "szene": 51
+ },
+ {
+  "satz": "That family business became S.C.",
+  "zeigt": "2,5D-Bild mit Tiefe: a household cleaning cupboard with spray bottles",
+  "animation": "Polaroid anpinnen",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 5,
+  "szene": 52
+ },
+ {
+  "satz": "Johnson.",
+  "zeigt": "2,5D-Bild mit Tiefe: a household cleaning cupboard with spray bottles",
+  "animation": "Foto erwacht",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 5,
+  "szene": 52
+ },
+ {
+  "satz": "Ziploc, Windex, Glade, Raid, OFF!, Pledge, Scrubbing Bubbles.",
+  "zeigt": "Im Bild erscheint Polaroid anpinnen mit Inhalt [\"Ziploc\", \"Windex\", \"Glade\", \"Raid\", \"OFF!\", \"Pledge\", \"Scrubbing Bubbles\", \"Method\", \"Mrs. Meyer's\"]",
+  "animation": "Polaroid anpinnen",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 5,
+  "szene": 52
+ },
+ {
+  "satz": "Even Method and Mrs.",
+  "zeigt": "2,5D-Bild mit Tiefe: a household cleaning cupboard with spray bottles",
+  "animation": "Wand wächst",
+  "inhalt": [
+   "gefuehl"
+  ],
+  "genauigkeit": "stimmung",
+  "neugier": "",
+  "kapitel": 5,
+  "szene": 52
+ },
+ {
+  "satz": "Meyer's soaps belong to the family.",
+  "zeigt": "2,5D-Bild mit Tiefe: a household cleaning cupboard with spray bottles",
+  "animation": "Foto erwacht",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "antwort:zip",
+  "kapitel": 5,
+  "szene": 52
+ },
+ {
+  "satz": "5 generations of Johnsons have led it.",
+  "zeigt": "Im Bild erscheint Zeitstrahl am Faden mit Inhalt {\"title\": \"S.C. JOHNSON · FIVE GENERATIONS\", \"steps\": [[\"1886\", \"SAMUEL CURTIS JOHNSON\", \"ok\"], [\"TODAY\", \"FISK JOHNSON\"",
+  "animation": "Zeitstrahl am Faden",
+  "inhalt": [
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 5,
+  "szene": 53
+ },
+ {
+  "satz": "Today, it's run by Fisk Johnson, the founder's great-great-grandson.",
+  "zeigt": "2,5D-Bild mit Tiefe: a hallway of five framed silhouettes on a wall in an old family company headquarters",
+  "animation": "Lampe schwenkt",
+  "inhalt": [
+   "gefuehl"
+  ],
+  "genauigkeit": "stimmung",
+  "neugier": "",
+  "kapitel": 5,
+  "szene": 53
+ },
+ {
+  "satz": "The company says it plainly.",
+  "zeigt": "Im Bild erscheint Textmarker mit Inhalt {\"title\": \"S.C. JOHNSON  —  COMPANY FACT SHEET\", \"lines\": [\"S.C. Johnson:\", \"\", \"\\\"One of the greatest\", \"benefits of be",
+  "animation": "Textmarker",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 5,
+  "szene": 54
+ },
+ {
+  "satz": "One of the greatest benefits of being a private family company",
+  "zeigt": "2,5D-Bild mit Tiefe: a printed company statement on a desk with one sentence highlighted in yellow marker",
+  "animation": "Polaroid anpinnen",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 5,
+  "szene": 54
+ },
+ {
+  "satz": "is that we aren't beholden to Wall Street.",
+  "zeigt": "2,5D-Bild mit Tiefe: a printed company statement on a desk with one sentence highlighted in yellow marker",
+  "animation": "Foto erwacht",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 5,
+  "szene": 54
+ },
+ {
+  "satz": "Forbes estimates the Johnson family's fortune at about 39 billion dollars.",
+  "zeigt": "Im Bild erscheint Zahl auf Papier mit Inhalt [\"~$\", 39, \"B\", \"JOHNSON FAMILY (FORBES EST.)\"]",
+  "animation": "Zahl auf Papier",
+  "inhalt": [
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 5,
+  "szene": 55
+ },
+ {
+  "satz": "Fun fact: its headquarters was designed by Frank Lloyd Wright.",
+  "zeigt": "Im Bild erscheint Polaroid anpinnen mit Inhalt \"FRANK LLOYD WRIGHT.\"",
+  "animation": "Polaroid anpinnen",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 5,
+  "szene": 56
+ },
+ {
+  "satz": "The columns are just 9 inches wide at the base,",
+  "zeigt": "Im Bild erscheint Polaroid anpinnen mit Inhalt \"9 INCHES AT THE BASE.\"",
+  "animation": "Polaroid anpinnen",
+  "inhalt": [
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 5,
+  "szene": 56
+ },
+ {
+  "satz": "and open up to 18.5 feet at the top.",
+  "zeigt": "Im Bild erscheint Polaroid anpinnen mit Inhalt \"18.5 FEET AT THE TOP.\"",
+  "animation": "Polaroid anpinnen",
+  "inhalt": [
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 5,
+  "szene": 56
+ },
+ {
+  "satz": "And you can tour it for free.",
+  "zeigt": "Im Bild erscheint Polaroid anpinnen mit Inhalt \"FREE TOURS.\"",
+  "animation": "Polaroid anpinnen",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 5,
+  "szene": 57
+ },
+ {
+  "satz": "",
+  "sek": 4.4,
+  "zeigt": "Akte rutscht über den Tisch, Deckblatt zeigt THE SANDWICH",
+  "animation": "Akte wird zugeschoben",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 6
+ },
+ {
+  "satz": "Last item.",
+  "zeigt": "2,5D-Bild mit Tiefe: a wrapped chicken sandwich in plain white paper on a dark evidence table",
+  "animation": "Lampe schwenkt",
+  "inhalt": [
+   "gefuehl"
+  ],
+  "genauigkeit": "stimmung",
+  "neugier": "frage:rival",
+  "kapitel": 6,
+  "szene": 58
+ },
+ {
+  "satz": "The chicken sandwich.",
+  "zeigt": "Im Bild erscheint Lampe schwenkt mit Inhalt \"THE SANDWICH.\"",
+  "animation": "Lampe schwenkt",
+  "inhalt": [
+   "gefuehl"
+  ],
+  "genauigkeit": "stimmung",
+  "neugier": "",
+  "kapitel": 6,
+  "szene": 58
+ },
+ {
+  "satz": "And this is the family that does something no rival would.",
+  "zeigt": "Im Bild erscheint Lampe schwenkt mit Inhalt \"NO RIVAL WOULD.\"",
+  "animation": "Lampe schwenkt",
+  "inhalt": [
+   "gefuehl"
+  ],
+  "genauigkeit": "stimmung",
+  "neugier": "",
+  "kapitel": 6,
+  "szene": 58
+ },
+ {
+  "satz": "1946.",
+  "zeigt": "Im Bild erscheint Rekonstruktion im Polaroid mit Inhalt {\"clip\": \"dio/grill\", \"caption\": \"HAPEVILLE, GEORGIA · 1946 · RECONSTRUCTION\", \"stamp\": \"\", \"dur\": \"scene\", \"post\": {\"bl",
+  "animation": "Rekonstruktion im Polaroid",
+  "inhalt": [
+   "zeit",
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 6,
+  "szene": 59
+ },
+ {
+  "satz": "Hapeville, Georgia.",
+  "zeigt": "2,5D-Bild mit Tiefe: a tiny 1946 roadside diner at night in Georgia",
+  "animation": "Foto erwacht",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 6,
+  "szene": 59
+ },
+ {
+  "satz": "Truett Cathy and his brother Ben open a tiny diner near the Atlanta airport.",
+  "zeigt": "2,5D-Bild mit Tiefe: a tiny 1946 roadside diner at night in Georgia",
+  "animation": "Lampe schwenkt",
+  "inhalt": [
+   "gefuehl"
+  ],
+  "genauigkeit": "stimmung",
+  "neugier": "",
+  "kapitel": 6,
+  "szene": 59
+ },
+ {
+  "satz": "They called it the Dwarf Grill, because it was so small.",
+  "zeigt": "Im Bild erscheint Polaroid anpinnen mit Inhalt {\"dur\": \"scene\"}",
+  "animation": "Polaroid anpinnen",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 6,
+  "szene": 60
+ },
+ {
+  "satz": "The first restaurant with the name Chick-fil-A opened in 1967,",
+  "zeigt": "Im Bild erscheint Ort und Datum tippen mit Inhalt [\"1967\", \"ATLANTA · FIRST CHICK-FIL-A\"]",
+  "animation": "Ort und Datum tippen",
+  "inhalt": [
+   "zeit",
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 6,
+  "szene": 61
+ },
+ {
+  "satz": "inside an Atlanta shopping mall.",
+  "zeigt": "2,5D-Bild mit Tiefe: a 1960s shopping mall food court with a small counter restaurant",
+  "animation": "Polaroid anpinnen",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 6,
+  "szene": 61
+ },
+ {
+  "satz": "Last year, the chain's U.S.",
+  "zeigt": "Im Bild erscheint Große Zahl (`motion` counter) mit Inhalt {\"comp\": \"counter\", \"props\": {\"label\": \"CHICK-FIL-A · 2025 U.S. SALES\", \"value\": 23.9, \"dec\": 1, \"prefix\": \"$\", \"suffix\"",
+  "animation": "Große Zahl (`motion` counter)",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 6,
+  "szene": 62
+ },
+ {
+  "satz": "system-wide sales were about 23.9 billion dollars.",
+  "zeigt": "2,5D-Bild mit Tiefe: a long line of cars at a fast-food drive-thru at sunset",
+  "animation": "Foto erwacht",
+  "inhalt": [
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 6,
+  "szene": 62
+ },
+ {
+  "satz": "At the end of last year,",
+  "zeigt": "Im Bild erscheint Raster (`motion` grid) mit Inhalt {\"comp\": \"grid\", \"props\": {\"label\": \"CHICK-FIL-A RESTAURANTS · END OF 2025\", \"icon\": \"store\", \"value\": 2863, \"suffix\": \"",
+  "animation": "Raster (`motion` grid)",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 6,
+  "szene": 63
+ },
+ {
+  "satz": "there were about 2008 hundred and sixty-three Chick-fil-A restaurants,",
+  "zeigt": "2,5D-Bild mit Tiefe: a map of the United States on a desk covered with hundreds of small red pins",
+  "animation": "Wand wächst",
+  "inhalt": [
+   "zeit",
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 6,
+  "szene": 63
+ },
+ {
+  "satz": "plus more than 400 licensed locations.",
+  "zeigt": "2,5D-Bild mit Tiefe: a map of the United States on a desk covered with hundreds of small red pins",
+  "animation": "Foto erwacht",
+  "inhalt": [
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 6,
+  "szene": 63
+ },
+ {
+  "satz": "And it did that while closing on Sundays.",
+  "zeigt": "Im Bild erscheint Stempel mit Inhalt \"CLOSED SUNDAYS\"",
+  "animation": "Stempel",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "antwort:rival",
+  "kapitel": 6,
+  "szene": 64
+ },
+ {
+  "satz": "Truett Cathy had worked 7 days a week in restaurants open 24 hours.",
+  "zeigt": "Im Bild erscheint Polaroid anpinnen mit Inhalt \"7 DAYS A WEEK.\"",
+  "animation": "Polaroid anpinnen",
+  "inhalt": [
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "frage:fee",
+  "kapitel": 6,
+  "szene": 65
+ },
+ {
+  "satz": "He decided his staff would get one day off.",
+  "zeigt": "Im Bild erscheint Polaroid anpinnen mit Inhalt \"ONE DAY OFF.\"",
+  "animation": "Polaroid anpinnen",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "antwort:sunday",
+  "kapitel": 6,
+  "szene": 65
+ },
+ {
+  "satz": "Analysts estimated in 2019 that Sundays cost the chain at",
+  "zeigt": "2,5D-Bild mit Tiefe: a calendar page with every Sunday circled in red marker on a desk",
+  "animation": "Lampe schwenkt",
+  "inhalt": [
+   "zeit",
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 6,
+  "szene": 66
+ },
+ {
+  "satz": "least 1.2 billion dollars a year.",
+  "zeigt": "Im Bild erscheint Zahl auf Papier mit Inhalt [\"$\", 1.2, \"B+\", \"PER YEAR (ANALYSTS, 2019)\"]",
+  "animation": "Zahl auf Papier",
+  "inhalt": [
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 6,
+  "szene": 66
+ },
+ {
+  "satz": "Asked if he'd ever calculated the loss, CEO Andrew Cathy said,",
+  "zeigt": "2,5D-Bild mit Tiefe: a calculator on a desk with its display switched off",
+  "animation": "Polaroid anpinnen",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 6,
+  "szene": 66
+ },
+ {
+  "satz": "I never have.",
+  "zeigt": "Im Bild erscheint Beweis-Ausdruck mit Inhalt [\"“I never have.”\", \"\", \"ANDREW CATHY, CEO\"]",
+  "animation": "Beweis-Ausdruck",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 6,
+  "szene": 66
+ },
+ {
+  "satz": "Fun fact: the franchise fee is just 10,000 dollars.",
+  "zeigt": "Im Bild erscheint Polaroid anpinnen mit Inhalt \"FRANCHISE FEE: $10,000.\"",
+  "animation": "Polaroid anpinnen",
+  "inhalt": [
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 6,
+  "szene": 67
+ },
+ {
+  "satz": "But one operator said on a podcast, as reported by Fox Five,",
+  "zeigt": "Im Bild erscheint Raster (`motion` grid) mit Inhalt {\"comp\": \"grid\", \"props\": {\"label\": \"WHO GETS A RESTAURANT?\", \"icon\": \"person\", \"value\": 200, \"prefix\": \"~\", \"suffix\": \"",
+  "animation": "Raster (`motion` grid)",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 6,
+  "szene": 67
+ },
+ {
+  "satz": "that about 100,000 people apply every year,",
+  "zeigt": "2,5D-Bild mit Tiefe: a huge stack of job application folders on a desk with only a few pulled out",
+  "animation": "Foto erwacht",
+  "inhalt": [
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 6,
+  "szene": 67
+ },
+ {
+  "satz": "for roughly 200 spots.",
+  "zeigt": "2,5D-Bild mit Tiefe: a huge stack of job application folders on a desk with only a few pulled out",
+  "animation": "Wand wächst",
+  "inhalt": [
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 6,
+  "szene": 67
+ },
+ {
+  "satz": "Forbes estimates the Cathy family's fortune at about 40 billion dollars.",
+  "zeigt": "Im Bild erscheint Zahl auf Papier mit Inhalt [\"~$\", 40, \"B\", \"CATHY FAMILY (FORBES EST.)\"]",
+  "animation": "Zahl auf Papier",
+  "inhalt": [
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 6,
+  "szene": 68
+ },
+ {
+  "satz": "",
+  "sek": 4.4,
+  "zeigt": "Akte rutscht über den Tisch, Deckblatt zeigt THE CATCH",
+  "animation": "Akte wird zugeschoben",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 7
+ },
+ {
+  "satz": "So, is this a problem?",
+  "zeigt": "Im Bild erscheint Lampe schwenkt mit Inhalt \"IS THIS A PROBLEM?\"",
+  "animation": "Lampe schwenkt",
+  "inhalt": [
+   "gefuehl"
+  ],
+  "genauigkeit": "stimmung",
+  "neugier": "frage:problem",
+  "kapitel": 7,
+  "szene": 69
+ },
+ {
+  "satz": "It depends on who you ask.",
+  "zeigt": "Im Bild erscheint Lampe schwenkt mit Inhalt \"IT DEPENDS.\"",
+  "animation": "Lampe schwenkt",
+  "inhalt": [
+   "gefuehl"
+  ],
+  "genauigkeit": "stimmung",
+  "neugier": "antwort:fee",
+  "kapitel": 7,
+  "szene": 69
+ },
+ {
+  "satz": "Supporters say family ownership means thinking in decades, not quarters.",
+  "zeigt": "Im Bild erscheint Polaroid anpinnen mit Inhalt \"DECADES, NOT QUARTERS.\"",
+  "animation": "Polaroid anpinnen",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 7,
+  "szene": 70
+ },
+ {
+  "satz": "S.C.",
+  "zeigt": "2,5D-Bild mit Tiefe: an old family dinner table with many plates",
+  "animation": "Foto erwacht",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 7,
+  "szene": 70
+ },
+ {
+  "satz": "Johnson says it makes decisions as if the consequences will sit",
+  "zeigt": "2,5D-Bild mit Tiefe: an old family dinner table with many plates",
+  "animation": "Lampe schwenkt",
+  "inhalt": [
+   "gefuehl"
+  ],
+  "genauigkeit": "stimmung",
+  "neugier": "",
+  "kapitel": 7,
+  "szene": 70
+ },
+ {
+  "satz": "with the family at the dinner table for years.",
+  "zeigt": "Im Bild erscheint Polaroid anpinnen mit Inhalt \"“...AT THE DINNER TABLE.”\"",
+  "animation": "Polaroid anpinnen",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 7,
+  "szene": 70
+ },
+ {
+  "satz": "Critics point to the costs.",
+  "zeigt": "2,5D-Bild mit Tiefe: a supermarket break room at night with an empty table and lockers",
+  "animation": "Polaroid anpinnen",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 7,
+  "szene": 71
+ },
+ {
+  "satz": "In 2020,",
+  "zeigt": "Im Bild erscheint Ort und Datum tippen mit Inhalt [\"2020\", \"GAO REPORT\"]",
+  "animation": "Ort und Datum tippen",
+  "inhalt": [
+   "zeit",
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 7,
+  "szene": 71
+ },
+ {
+  "satz": "government auditors at the GAO found Walmart among the top employers",
+  "zeigt": "2,5D-Bild mit Tiefe: a government report binder with tabs lying on a desk under a lamp",
+  "animation": "Foto erwacht",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 7,
+  "szene": 71
+ },
+ {
+  "satz": "of workers on food stamps and Medicaid in several states they studied.",
+  "zeigt": "Im Bild erscheint Polaroid anpinnen mit Inhalt \"WORKERS ON SNAP + MEDICAID.\"",
+  "animation": "Polaroid anpinnen",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 7,
+  "szene": 71
+ },
+ {
+  "satz": "At the time,",
+  "zeigt": "2,5D-Bild mit Tiefe: a supermarket stock room with a worker's vest hanging on a hook",
+  "animation": "Wand wächst",
+  "inhalt": [
+   "gefuehl"
+  ],
+  "genauigkeit": "stimmung",
+  "neugier": "",
+  "kapitel": 7,
+  "szene": 72
+ },
+ {
+  "satz": "Walmart said it supports efforts to raise the minimum wage,",
+  "zeigt": "Im Bild erscheint Beweis-Ausdruck mit Inhalt [\"“We support efforts to\", \"raise the minimum wage ...”\", \"WALMART SPOKESPERSON, 2020\"]",
+  "animation": "Beweis-Ausdruck",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 7,
+  "szene": 72
+ },
+ {
+  "satz": "while it continues to invest in its workers.",
+  "zeigt": "2,5D-Bild mit Tiefe: a supermarket stock room with a worker's vest hanging on a hook",
+  "animation": "Foto erwacht",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 7,
+  "szene": 72
+ },
+ {
+  "satz": "A child-labor lawsuit over cocoa against Mars, Hershey,",
+  "zeigt": "Echter Clip im Polaroid an der Pinnwand: Pixabay 24293",
+  "animation": "Foto erwacht",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 7,
+  "szene": 73
+ },
+ {
+  "satz": "Nestlé and others was dismissed,",
+  "zeigt": "Im Bild erscheint Stempel mit Inhalt \"DISMISSED\"",
+  "animation": "Stempel",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 7,
+  "szene": 73
+ },
+ {
+  "satz": "and an appeals court upheld that dismissal in 2020-five.",
+  "zeigt": "2,5D-Bild mit Tiefe: a federal appeals courtroom with an empty bench and a wooden gavel",
+  "animation": "Lampe schwenkt",
+  "inhalt": [
+   "zeit",
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 7,
+  "szene": 73
+ },
+ {
+  "satz": "The companies were never found liable.",
+  "zeigt": "Im Bild erscheint Polaroid anpinnen mit Inhalt \"NEVER FOUND LIABLE.\"",
+  "animation": "Polaroid anpinnen",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 7,
+  "szene": 73
+ },
+ {
+  "satz": "And because these companies are private,",
+  "zeigt": "Echter Clip im Polaroid an der Pinnwand: Pixabay 143861",
+  "animation": "Foto erwacht",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 7,
+  "szene": 74
+ },
+ {
+  "satz": "outsiders often see only what the families choose to show.",
+  "zeigt": "Im Bild erscheint Polaroid anpinnen mit Inhalt \"ONLY WHAT THEY CHOOSE TO SHOW.\"",
+  "animation": "Polaroid anpinnen",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "antwort:problem",
+  "kapitel": 7,
+  "szene": 74
+ },
+ {
+  "satz": "",
+  "sek": 4.4,
+  "zeigt": "Akte rutscht über den Tisch, Deckblatt zeigt THE VERDICT",
+  "animation": "Akte wird zugeschoben",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 8
+ },
+ {
+  "satz": "Remember the shopping cart?",
+  "zeigt": "2,5D-Bild mit Tiefe: a pull-back view of a whole cork board covered with polaroids of groceries and red strings converging on five face-up family polaroids",
+  "animation": "Wand wächst",
+  "inhalt": [
+   "gefuehl"
+  ],
+  "genauigkeit": "stimmung",
+  "neugier": "",
+  "kapitel": 8,
+  "szene": 75
+ },
+ {
+  "satz": "5 items.",
+  "zeigt": "Im Bild erscheint Roter Faden mit Inhalt [[\"5 ITEMS.\", \"Five items\"], [\"5 STRINGS.\", \"Five strings\"], [\"5 FAMILIES.\", \"Five families\"]]",
+  "animation": "Roter Faden",
+  "inhalt": [
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 8,
+  "szene": 75
+ },
+ {
+  "satz": "5 strings.",
+  "zeigt": "2,5D-Bild mit Tiefe: a pull-back view of a whole cork board covered with polaroids of groceries and red strings converging on five face-up family polaroids",
+  "animation": "Wand wächst",
+  "inhalt": [
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 8,
+  "szene": 75
+ },
+ {
+  "satz": "5 families.",
+  "zeigt": "2,5D-Bild mit Tiefe: a pull-back view of a whole cork board covered with polaroids of groceries and red strings converging on five face-up family polaroids",
+  "animation": "Wand wächst",
+  "inhalt": [
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 8,
+  "szene": 75
+ },
+ {
+  "satz": "So where does this go?",
+  "zeigt": "2,5D-Bild mit Tiefe: a tall closed oak door with an old brass lock in a dark corridor",
+  "animation": "Foto erwacht",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "frage:future",
+  "kapitel": 8,
+  "szene": 76
+ },
+ {
+  "satz": "Scenario one: they stay private for another hundred years,",
+  "zeigt": "Im Bild erscheint Polaroid anpinnen mit Inhalt \"SCENARIO 1: STAY PRIVATE.\"",
+  "animation": "Polaroid anpinnen",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 8,
+  "szene": 76
+ },
+ {
+  "satz": "and you never hear their names.",
+  "zeigt": "2,5D-Bild mit Tiefe: a tall closed oak door with an old brass lock in a dark corridor",
+  "animation": "Lampe schwenkt",
+  "inhalt": [
+   "gefuehl"
+  ],
+  "genauigkeit": "stimmung",
+  "neugier": "",
+  "kapitel": 8,
+  "szene": 76
+ },
+ {
+  "satz": "Scenario two: the empires get split up, like Kellogg's did,",
+  "zeigt": "Im Bild erscheint Polaroid anpinnen mit Inhalt \"SCENARIO 2: SPLIT UP.\"",
+  "animation": "Polaroid anpinnen",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 8,
+  "szene": 77
+ },
+ {
+  "satz": "and sold piece by piece to the highest bidder.",
+  "zeigt": "2,5D-Bild mit Tiefe: a cardboard box of cereal cut cleanly in half on a dark desk",
+  "animation": "Polaroid anpinnen",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 8,
+  "szene": 77
+ },
+ {
+  "satz": "Scenario three: the next generation fights over control,",
+  "zeigt": "Im Bild erscheint Polaroid anpinnen mit Inhalt \"SCENARIO 3: FAMILY FIGHT.\"",
+  "animation": "Polaroid anpinnen",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 8,
+  "szene": 78
+ },
+ {
+  "satz": "and the family business becomes a family drama.",
+  "zeigt": "Im Bild erscheint Stempel mit Inhalt \"CASE OPEN\"",
+  "animation": "Stempel",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 8,
+  "szene": 78
+ },
+ {
+  "satz": "Which family surprised you the most?",
+  "zeigt": "Im Bild erscheint Aktenstapel (`motion` stack) mit Inhalt {\"question\": \"Which family surprised you most?\", \"dur\": \"scene\"}",
+  "animation": "Aktenstapel (`motion` stack)",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 8,
+  "szene": 79
+ },
+ {
+  "satz": "Tell us in the comments.",
+  "zeigt": "2,5D-Bild mit Tiefe: a dark investigative desk with a closed case file and a lamp",
+  "animation": "Foto erwacht",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 8,
+  "szene": 79
+ },
+ {
+  "satz": "And subscribe and hit the bell so you don't miss the next investigation.",
+  "zeigt": "2,5D-Bild mit Tiefe: a dark investigative desk with a closed case file and a lamp",
+  "animation": "Wand wächst",
+  "inhalt": [
+   "gefuehl"
+  ],
+  "genauigkeit": "stimmung",
+  "neugier": "antwort:future",
+  "kapitel": 8,
+  "szene": 79
+ }
+]
